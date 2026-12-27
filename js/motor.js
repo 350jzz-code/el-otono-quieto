@@ -49,7 +49,7 @@ function escena(id){
   window.scrollTo(0,0);
 }
 function mapa(){
-  app.innerHTML=`<h1>Mapa</h1><p class="small">El árbol es un país. Cada parte es una región.</p>`+PARTES.map(p=>`<div class="parte ${p.estado==="pronto"?"cerrada":""}"><b>${esc(p.titulo)}</b><br><span class="small">${esc(p.lugar)} · ${p.estado==="pronto"?"próximamente":"en prueba"}</span></div>`).join("")+rasgos();
+  app.innerHTML=`<h1>Mapa</h1><p class="small">El árbol es un país. Cada parte es una región.</p>`+PARTES.map(p=>`<div class="parte ${p.estado==="pronto"?"cerrada":""}"><b>${esc(p.titulo)}</b><br><span class="small">${esc(p.lugar)} · ${p.estado==="pronto"?"próximamente":(p.estado==="estructura"?"estructura provisional":"en prueba")}</span></div>`).join("")+rasgos();
 }
 function cuaderno(){
   const n=Object.values(S.notas).filter(Boolean);
