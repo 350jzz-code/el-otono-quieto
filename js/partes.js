@@ -1727,7 +1727,14 @@ window.PARTES=[
      }
     ],
     "tam": "S",
-    "fin": true
+    "fin": true,
+    "ch": [
+     {
+      "l": "Pasar a la parte siguiente",
+      "to": "p4_01",
+      "main": 1
+     }
+    ]
    }
   }
  },
@@ -1735,7 +1742,512 @@ window.PARTES=[
   "id": "p4",
   "titulo": "IV · Las ramas se abren",
   "lugar": "La Copa",
-  "estado": "pronto"
+  "inicio": "p4_01",
+  "estado": "escrita",
+  "escenas": {
+   "p4_01": {
+    "t": "La subida",
+    "txt": [
+     "Lo último que se deja atrás es la niebla. Llevas días dentro de ella y no te habías dado cuenta, igual que no se nota el ruido de una nevera hasta que se apaga. Un recodo de la repisa, un tramo de cuerda más empinado que los otros, y de pronto el aire es otro: más ligero, que se te mete en el pecho con prisa y sale despacio.",
+     "Sales a la Copa.",
+     "No es lo que imaginabas. Esperabas ramas, hojas; el árbol sigue sin hojas. Lo que hay es una meseta, un suelo ancho, ondulado, de corteza y musgo, que cabalga sobre las primeras ramas del tronco, tan gruesas que cada una es un camino. Entre ellas, huecos con viento. Y el viento: es lo primero que te recibe, de lado, con un puñado de frío que te quita el pelo de la frente.",
+     "Aquí no hay muros. Se ve el cielo. Tiene un color de casa vieja, un blanco sucio con una luz detrás, y debajo se extiende, enorme y sin bordes, el bosque con sus hojas colgando. Desde arriba parecen un tapiz de cobre. No se mueve ninguna, ni con este viento.",
+     "Das tres pasos y el cuerpo se detiene.",
+     "No ha sido un mareo. Ha sido una cosa más antigua, un frío en la planta de los pies y en la parte interna de los muslos, una advertencia de animal: *no más*. Te agachas sin pensarlo. Pones las manos en el suelo. Lo que quieres es agarrarte a algo que no se mueva, y el suelo es el único sitio que no se mueve.",
+     "—Eso es el vértigo —dice Lin, a tu espalda. Ha subido más despacio que tú y se apoya en la escoba—. No es miedo a caerte. Es el cuerpo que se ha dado cuenta de lo lejos que está del suelo, y que no le han avisado.",
+     "—¿Se pasa?",
+     "—Se pasa o se aprende a andar con él. No hay otra.",
+     "Te quedas a cuatro patas, respirando. Alto, otra vez. Con la boca. El viento te sopla en la nuca. Por detrás, Lin dice algo que no oyes, y por delante tienes un insecto que sube por una brizna de musgo con una calma que ya quisieras.",
+     "Te incorporas. Tardas. Cuando lo haces, las rodillas ya no son tuyas, pero el cielo sí, de golpe, entero, como una página en blanco que alguien te enseña sin avisar."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_02": {
+    "t": "Cuatro cosas, arriba",
+    "txt": [
+     "Hay cuatro caminos que salen de la meseta, cada uno por una rama. Los marcan cuatro piedras apiladas con un trozo de tela atado. Lin dice que arriba cada cosa es más delicada, que esta vez va a estar más cerca de ti de lo que acostumbra, y que una de las cuatro, la última, no la hará nadie sin ella delante. Tú tampoco."
+    ],
+    "tam": "S",
+    "hub": {
+     "min": 2,
+     "sale": "p4_03",
+     "raices": [
+      {
+       "id": "atencion",
+       "l": "La rama larga",
+       "to": "p4_02a"
+      },
+      {
+       "id": "frio",
+       "l": "La laguna helada",
+       "to": "p4_02b"
+      },
+      {
+       "id": "suenos",
+       "l": "Los sueños",
+       "to": "p4_02c"
+      },
+      {
+       "id": "quien",
+       "l": "¿Quién observa?",
+       "to": "p4_02d"
+      }
+     ]
+    }
+   },
+   "p4_02a": {
+    "t": "La rama larga",
+    "txt": [
+     "La rama larga es un camino de tres metros de ancho que avanza hacia el vacío, a lo largo de una pared de nubes. Sobre ella, a mitad de recorrido, una mujer está sentada con las piernas cruzadas. No se mueve. A su lado hay un hueco de la misma anchura que su cuerpo.",
+     "Te sientas en él. No te lo ha dicho.",
+     "—Se empieza por lo que respira —dice ella. Tiene una voz grave y unos ojos sin prisa—. No para cambiarlo. Para verlo. Cuando te distraigas, y te distraerás, vuelves. Es todo el trabajo: volver.",
+     "Te explica sin explicar. Primero la respiración, que ya conoces: el aire que sube, el que baja. Después el cuerpo, de abajo a arriba o como te salga, notando lo que hay: el peso del culo en la rama, la presión de los brazos, el picor detrás de una oreja. Después los sonidos, que no se buscan; llegan. El viento. Una cuerda que golpea. Un pájaro, lejos, que nunca has visto. Después, lo último, las ideas, que pasan como carros por una calle: no se corre tras ellas ni se las para; se las deja ir.",
+     "Pasan diez minutos. A los tres, la cabeza se te va a la lista de cosas sin hacer, que tienes aunque estés en un árbol. A los cinco, a una conversación de hace un año. A los siete, a un coche que no existe. Vuelves. Vuelves. A veces es tan fácil como volver a la respiración, y a veces vuelves a algo que ni siquiera es la respiración, sino el hecho de que has vuelto.",
+     "Cuando se acaba, la mujer abre los ojos.",
+     "—Hay quien dice —empieza— que si lo haces diez años, aparecen cosas: luces, presencias, conocimientos. Lo dicen con mucha seguridad. Yo llevo mucho más que diez años y no las he visto. Si las vieras, no sabrías si son tuyas o de lo que has leído. Hay otra gente que sí las ve, y lo respeto, pero no me atrevería a ponerlas en ninguna piedra que no fuera la roja.",
+     "—¿Y entonces?",
+     "—Entonces te sentarás aquí un rato cada día y notarás cómo respiras. Con eso me conformo. —Se queda mirando las nubes—. Es poco. Pero es más de lo que hace la mayoría."
+    ],
+    "tam": "L",
+    "e": {
+     "atencion": 1,
+     "aliento": 1
+    },
+    "pausa": {
+     "t": "Atención sostenida",
+     "min": 10,
+     "txt": "Sentado o de pie, ojos abiertos o cerrados. Observa la respiración, luego el cuerpo, luego los sonidos, luego los pensamientos que pasan, sin perseguirlos ni echarlos. Sin retener el aire ni forzarlo. Si algo se vuelve incómodo, abre los ojos y para."
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_02b": {
+    "t": "La laguna helada",
+    "txt": [
+     "La segunda rama acaba en un hueco, y en el hueco hay una laguna del tamaño de un patio. El agua es negra y quieta y tiene una cáscara fina de hielo en los bordes. Aquí arriba, donde el aire es tibio, no debería haber hielo. Hay.",
+     "Hay una figura en la orilla, de pie, con los brazos cruzados. Una persona delgada, envuelta en una manta, de la que apenas se le ven los ojos. Habla a un chico que se está desvistiendo.",
+     "El chico tiene tu edad. Es la primera vez que lo ves. Va descalzo, con la piel de gallina, y tiembla de una manera que ya parece más de excitación que de frío.",
+     "—Es muy sencillo —dice la figura, con una voz tranquila y firme—. Haces lo que te digo con la respiración. Muchas veces. Y luego entras. Dentro, el cuerpo hace el resto. Cuando salgas, no volverás a tener miedo.",
+     "Lo que le pide al chico es respirar de una manera que aquí no se cuenta, muchas veces seguidas, y luego meterse en un agua que quita el aliento.",
+     "Lin está a tu lado. Ni siquiera se ha movido.",
+     "—La Mirada del Frío —dice, en voz baja—. Hay quien la practica con cuidado, con gente, con límites. Algo hay: estudios pequeños, resultados modestos. Y hay quien ve a un chico delgado, lo mete en un agua helada y lo deja solo. No es una cosa ni la otra: es las dos. Hoy, aquí, es la segunda.",
+     "El chico respira. Las manos le tiemblan y se le ponen pálidas. Mira el agua con una cara que reconoces, la tuya del primer día en el Claro, con otro nombre. Da un paso hacia el borde."
+    ],
+    "tam": "L",
+    "ch": [
+     {
+      "l": "Detenerlo antes de que entre",
+      "to": "p4_02b1",
+      "e": {
+       "criterio": 1
+      }
+     },
+     {
+      "l": "Sacarlo del agua",
+      "to": "p4_02b2",
+      "e": {
+       "relacion": 1
+      }
+     },
+     {
+      "l": "Quedarte mirando",
+      "to": "p4_02b3"
+     }
+    ]
+   },
+   "p4_02b1": {
+    "t": "Detenerlo",
+    "txt": [
+     "—Espera.",
+     "Es una voz que te sale más fuerte de lo que esperabas. El chico no se gira. La figura sí.",
+     "—No interrumpas. Se rompe el ritmo.",
+     "—¿Quién lo ha comprobado?",
+     "—Miles de personas.",
+     "—¿Con nombre?",
+     "—...",
+     "—¿Quién gana si entra?",
+     "La figura calla. Hay un silencio de cálculo. Tienes el corazón en las orejas y las piernas de gelatina, pero sigues de pie. El chico, mientras, ha parado de respirar de esa manera. Está mirando el agua con una cara a la que ha vuelto el color a ratos.",
+     "—No tiene por qué entrar hoy —dices—. Ni solo. Ni así.",
+     "—¿Y tú quién eres?",
+     "—Alguien que llegó aquí con la mandíbula apretada, como él.",
+     "El chico se sienta en la orilla. Se pone la manta sobre los hombros. Y mientras tanto la figura recoge sus cosas, que son pocas, sin una palabra, y se va por la rama con un paso medido que no es de huida, aunque lo parece.",
+     "El chico te mira.",
+     "—Gracias —dice. Y luego, más bajo—. No sé por qué iba a hacerlo.",
+     "Te quedas un momento sin saber qué hacer con las manos. Lin pasa a tu lado y te las coge un segundo, una sola vez, y las suelta."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_02b2": {
+    "t": "Sacarlo",
+    "txt": [
+     "No llegas a tiempo de pararlo. Entra.",
+     "El chico mete los pies, las rodillas, y de pronto lo ves quedarse quieto, con la boca abierta y los ojos sin foco, y caer de lado con un ruido corto, y el agua se lo traga hasta los hombros. No grita. Es lo peor. No hay un grito.",
+     "Estás dentro antes de pensarlo. El frío es una cosa física, un golpe plano en el pecho que te vacía los pulmones de golpe. Lo agarras por debajo de las axilas. Pesa. Tiene la cabeza torcida. Los dientes no le castañetean: están apretados, la mandíbula rígida como un cepo. Tiras. Resbalas. El cuerpo no te responde como quieres, las manos no sienten, las piernas están lejos.",
+     "Lin entra por el otro lado, con el delantal pegado al cuerpo, y entre los dos lo sacan.",
+     "Lo tumban de lado sobre la corteza. Respira. Tose. Respira. Tiene la piel gris y los labios amoratados y una expresión absoluta de no haber entendido nada. Le ponéis mantas, y la figura de la manta, que no se ha movido, se queda de pie con los brazos cruzados.",
+     "—Se ha desmayado —dice Lin, sin mirarla—. Se desmaya la gente. Pasa. Y a veces, si nadie lo ve, se ahoga.",
+     "El chico abre los ojos. Tarda un rato en saber dónde está. Lo primero que hace es mirarte las manos mojadas, que le han agarrado.",
+     "Tú tiemblas toda la tarde. Duermes mal. Dos días después sigues notándote los pulmones como bolsas de papel."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_02b3": {
+    "t": "Mirar",
+    "txt": [
+     "No te mueves. Algo en ti sabe que debería, y otra parte observa. Mira cómo el chico entra al agua, cómo da dos pasos más, cómo se detiene. Se queda mucho rato sin hacer nada y luego, con una lentitud extraña, se sienta en el hielo del borde.",
+     "No ha pasado nada grave. Lin se ha acercado a él y le habla sin que lo oigas. La figura de la manta se va por la rama con las manos en los bolsillos.",
+     "Tú sigues en el mismo sitio. Te das cuenta de que has contenido la respiración tanto rato que te duele el pecho. No ha pasado nada y sin embargo el cuerpo está agotado de haber estado, de la manera en que se está cuando uno no hace nada y todo se mueve."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_02c": {
+    "t": "Los sueños",
+    "txt": [
+     "La tercera rama no lleva a ningún sitio: es un nido. Una concavidad grande, de corteza, forrada de lana vieja, donde una mujer joven duerme, o hace que duerme, con un cuaderno abierto sobre el pecho. Cuando te acercas abre un ojo.",
+     "—Ocupa un hueco —dice—. Duérmete. No hace falta que sea bueno.",
+     "Hace calor en el nido. Lo huele todo a lana y a madera. Cierras los ojos y, cuando los abres, estás soñando.",
+     "Es un sueño de pasillos. Estás dentro del árbol, y desde dentro es una casa de anillos, círculos concéntricos de madera con un pasillo en cada uno. Hay luz. Sale de la propia madera, de unos nudos que brillan como lámparas. Andas por el pasillo y los anillos van estrechándose hasta un centro del tamaño de una habitación, y en la habitación hay una mesa larga, de cocina, con un teléfono encima que vibra. Se mueve en la madera como un insecto, una y otra vez, y tú intentas cogerlo y los dedos no responden, y cuando por fin lo tienes, no hay pantalla.",
+     "Despiertas con la mano cerrada.",
+     "La soñadora no te mira. Mira el techo.",
+     "—Escribe lo que recuerdes —dice—. No pienses todavía qué significa. Los sueños no predicen nada, que quede claro: a mí me han dicho muchas cosas que no se han cumplido. Se escriben para ver con qué se mueve uno por dentro. Es un material, no un oráculo.",
+     "Le contestas con el cuaderno. Una línea basta.",
+     "—Tienes la mano cerrada —dice ella.",
+     "La abres. No tenías nada."
+    ],
+    "tam": "M",
+    "e": {
+     "atencion": 1
+    },
+    "pausa": {
+     "t": "Diario de sueños",
+     "min": 0,
+     "txt": "Al despertar, escribe una línea con lo que recuerdes de lo que has soñado. Sin interpretarlo todavía.",
+     "cuaderno": true
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_02d": {
+    "t": "¿Quién observa?",
+    "txt": [
+     "La cuarta rama lleva a un saliente de roca. Allí hay una figura con la espalda a la niebla, sentada de frente al hueco, que ni te mira.",
+     "—Ahí no se entra solo —dice Lin, a tu lado. La voz no es la de siempre: va más baja y más cuidadosa—. Lo que hay aquí se hace con alguien delante. Conmigo, si me dejas. Si no, no.",
+     "—¿Qué es?",
+     "—Una pregunta. Una sola. —Hace una pausa—. Hay una cosa que debes saber antes: esto mueve cosas que uno cree firmes. Sobre quién eres y quién lleva el volante. Es una Mirada muy honrada, pero también la que más cuidado pide. A quien está de duelo, o muy hundido, o con ideas de hacerse daño, no se le hace. Se le acompaña de otra manera, con otra gente, con un profesional. Y a quien lo hace, tampoco se le deja solo. ¿Me entiendes?",
+     "Asientes.",
+     "—Te lo digo una sola vez. Si ahora hay algo de eso, lo dices y lo dejamos. Y no pasa nada."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Hacerlo con ella delante",
+      "to": "p4_02d1",
+      "si": {
+       "lin": 2
+      }
+     },
+     {
+      "l": "Decir que todavía no",
+      "to": "p4_02dp",
+      "si": {
+       "lin": 2
+      }
+     },
+     {
+      "l": "Esperar",
+      "to": "p4_02dp",
+      "no": {
+       "lin": 2
+      }
+     }
+    ]
+   },
+   "p4_02d1": {
+    "t": "Quién",
+    "txt": [
+     "Lin se sienta a tu lado, a un palmo. Pone las manos sobre las rodillas, abiertas, a la vista, y te mira un segundo para que sepas que está.",
+     "—Trato —dice—. Si algo se vuelve raro, si el suelo se va o las cosas parecen de mentira, abres los ojos y me miras a mí. Y yo te digo cinco cosas que veo. Es todo el trato.",
+     "La figura de espaldas a la niebla no se vuelve. Habla de cara al vacío, una voz seca y suave:",
+     "—Una sola pregunta. No hay que contestarla. Solo hay que mirar.",
+     "Hay un viento flojo. Lin respira a tu lado de una manera que se oye.",
+     "—¿Quién observa?",
+     "Al principio es un juego. Tú. Claro. Tú, que miras. Pero la figura no ha dicho «qué»; ha dicho «quién», y al mirar para encontrar a quien mira, lo que sale al paso es siempre otra cosa que se mira: la mandíbula, la respiración, una frase hecha, un recuerdo. Las vas viendo pasar como carros. Y detrás de todas, ninguna sala con ningún inquilino. Un lugar donde debería haber alguien y hay ruido de fondo.",
+     "Por un momento el suelo se te va. No mucho. Es como cuando, en un tren parado, el de al lado arranca y crees que eres tú.",
+     "Abres los ojos. Lin ya está diciéndolo.",
+     "—Tu pie izquierdo, apoyado. La roca amarilla de allí. El viento en tu oreja. Mis manos. El agua en una grieta, a tu derecha.",
+     "Cinco. Vuelves. Tiemblas un poco, no mucho. Cierras los ojos otra vez, porque ha llegado a ti, antes que el vértigo, una curiosidad extraña de saber qué hay.",
+     "Y entonces ves a alguien.",
+     "No es el que mira. Es otro, más pequeño, que está en una especie de ventanilla, de mostrador, y que tiene una sola tarea: contestar. Alguien viene y pregunta, y él contesta con una frase que ya está hecha. Estoy bien. Ahora no puedo. Luego te llamo. Todo bien. Estoy bien.",
+     "Lleva meses ahí. Tiene la cara cansada de quien lleva el turno de noche de toda una vida. No miente por maldad. Miente porque, si dejara de hacerlo, tendría que cerrar la ventanilla, y no sabe qué hay detrás.",
+     "Lo ves con claridad, y eso es lo difícil. Contesta a una madre que llama los domingos. A un jefe. A un compañero de piso. A una voz de una amiga, que lleva diez meses preguntando lo mismo con distintas palabras. Y se contesta a sí mismo, sobre todo a sí mismo, cada mañana, delante del espejo del ascensor.",
+     "No hay nadie más. No hay un yo que mire detrás de ese. Hay un oficio.",
+     "Abres los ojos. Lin tiene los suyos puestos en ti, quieta, con las manos abiertas. No dice nada. Hace tiempo que sabe que no hay que decir nada.",
+     "Lloras, de un modo que no es de cine: sin ruido, con las lágrimas que bajan por los lados de la nariz y que no te molestas en secarte. No es pena. No sabes qué es. Pasa.",
+     "—¿Vale? —dice, por fin.",
+     "—No sé.",
+     "—Vale también.",
+     "La figura sigue de espaldas. Cuando habla, lo hace con el mismo tono seco, y por primera vez te parece cansada.",
+     "—Es un buen ejercicio. Lo digo yo, que lo vendo. Pero se me olvida avisar de que desmonta cosas: hay gente que lo hace sin nadie al lado y se queda sin suelo durante semanas. No es para todos, ni para todos los días. Que no se lo hagan a nadie solo.",
+     "Lo dice una sola vez. No la vuelves a oír."
+    ],
+    "tam": "L",
+    "m": {
+     "quien": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_02dp": {
+    "t": "Todavía no",
+    "txt": [
+     "Lin asiente, como si hubiera sabido la respuesta antes de que la dieras.",
+     "—Vale. Otro día. Si no es hoy, es otro. Esto no tiene prisa, y la pregunta tampoco se va a ir a ningún sitio.",
+     "No te lo reprocha. Pone una piedra pequeña en el saliente, para saber dónde ha quedado. Te coge del codo con dos dedos, y volvéis por la rama."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p4_02"
+     }
+    ]
+   },
+   "p4_03": {
+    "t": "El hombre de las estrellas",
+    "txt": [
+     "Aparece de noche, que aquí arriba es cuando el cielo se vuelve más grande. La chaqueta es negra, cerrada hasta el cuello, con puntitos bordados de plata en los hombros que, cuando se mueve, hacen un dibujo. No lo has visto sonreír de lejos. Cuando llegas hasta él, ya lo ha hecho.",
+     "—Has llegado alto —dice. Tiene la voz más lenta que otras veces, más cálida, de predicador que ha aprendido a bajar—. Casi nadie llega. Y justo aquí, que tienes el cielo entero, te falta una sola cosa. Ver.",
+     "Señala hacia arriba. Hay estrellas, muchas, más de las que habías visto en la vida.",
+     "—No las estás viendo —dice—. Ves puntos. Las estrellas son otra cosa. Se pueden ver de verdad, por dentro, una noche entera sin dormir, mirando una llama, con la respiración que sabes. Entonces se ven. Se ve lo que hay detrás de ti mismo. Lo que lleva meses detrás.",
+     "Te toca la sien con un dedo, un segundo. El dedo está frío.",
+     "—Una sola noche. Y lo que huyes, lo ves. No tienes que aguantarlo más.",
+     "No ha dicho nada que pueda salir mal. Y ha dicho justo lo que no podías oír sin que se te encogiera el estómago. *Lo que lleva meses detrás.* Esta vez ha acertado más que nunca.",
+     "Detrás de ti, desde un poco lejos, Lin no dice nada. Tiene el rostro hacia otro lado. Ha empezado a barrer una piedra."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Aceptar",
+      "to": "p4_03a",
+      "m": {
+       "atajo": 1
+      }
+     },
+     {
+      "l": "Preguntarle quién lo ha comprobado",
+      "to": "p4_03b",
+      "e": {
+       "criterio": 1
+      }
+     },
+     {
+      "l": "Irte",
+      "to": "p4_03c",
+      "e": {
+       "atencion": 1
+      }
+     }
+    ]
+   },
+   "p4_03a": {
+    "t": "Una noche entera",
+    "txt": [
+     "Te sientas frente a una llama. Respiras como te indica. Pasan horas. A la tercera, una especie de euforia; a la quinta, una tos seca y los ojos como arena. Ves luces, claro: luces que son el resultado de mirar fijo una llama muchas horas con la cabeza vacía de sueño. No son estrellas. Son lo que pasa en un cuerpo al que se lo has quitado todo.",
+     "Amanece con una resaca de la mente. Estás más lejos de ti que la noche anterior. El hombre se ha ido antes del alba, sin despedirse, con la discreción de quien ya ha cobrado."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p4_04"
+     }
+    ]
+   },
+   "p4_03b": {
+    "t": "Quién lo ha comprobado",
+    "txt": [
+     "—¿Quién lo ha comprobado?",
+     "—Todos los que lo han hecho.",
+     "—¿Y cuántos se han quedado peor?",
+     "La sonrisa se le queda tiesa. No le habías preguntado eso a nadie.",
+     "—Pocos.",
+     "—¿Cuántos son pocos?",
+     "El hombre te mira de una manera nueva: no con rabia, sino con interés, como se mira a alguien que acaba de decir la frase que él tenía preparada para sí mismo. Después se encoge de hombros, muy suavemente, y se va por la rama con los hombros bordados de plata.",
+     "Lin, a lo lejos, deja de barrer la piedra."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p4_04"
+     }
+    ]
+   },
+   "p4_03c": {
+    "t": "Irte",
+    "txt": [
+     "—Gracias —dices—. Esta noche duermo.",
+     "Es una frase absurda. Sale sola. El hombre abre la boca, no tiene respuesta, y por un segundo ves en su cara a una persona sin chaqueta.",
+     "Duermes. Es lo mejor que hiciste en toda la semana."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p4_04"
+     }
+    ]
+   },
+   "p4_04": {
+    "t": "La cima",
+    "txt": [
+     "Hay un sitio, al final de todos los caminos de la Copa, donde la meseta se acaba y empieza el cielo. No es un precipicio; es una punta ancha de corteza que sobresale, plana, con un reborde de musgo. Lin se queda atrás, a unos diez pasos, con la escoba al hombro.",
+     "Vas hasta el borde sin nadie. No tienes miedo a caerte. Es raro: aquí, que es lo más alto, el vértigo ha desaparecido.",
+     "Sacas el teléfono.",
+     "No lo habías sacado desde que llegaste. Es un rectángulo negro, con un rasguño en una esquina que no recordabas, y la pantalla te devuelve un trozo de cielo y una cara. Estás a punto de no reconocerla. Es más delgada de lo que pensabas. Tiene la mandíbula apretada hasta en reposo.",
+     "Sin batería. Pero lo sabes todo lo que lleva dentro.",
+     "Lo sabes porque, antes de que se apagara, durante meses, las notificaciones llegaban y tú leías la primera línea sin abrir. Para no dejar rastro. Para que la otra persona no viera que lo habías leído, porque habrías tenido que contestar. «¿Comemos el jueves?» «Oye, ¿estás bien?» «No hace falta que me cuentes, dime solo que has llegado a casa.» «Estoy aquí, ¿vale?» «Te echo de menos, tonto» —o «tonta», o lo que Noa te llamara— y una vez, solo una, un mensaje en mayúsculas con un signo de interrogación: «¿HE HECHO ALGO?»",
+     "Sesenta y uno. Sesenta y un mensajes de Noa, de la misma persona, que lleva desde los quince años a tu lado y que no te ha hecho nada. Diez meses.",
+     "Y tú, que a cada llamada y a cada mensaje contestabas lo mismo. *Estoy bien. Ahora no puedo. Luego te llamo.* Una frase que sonaba normal. Una frase que dices a todo el mundo. Una frase que, repetida, es una puerta cerrada con muy buenos modales.",
+     "Seguías queriéndola. Contestarle de verdad habría sido parar, y parar era caerse.",
+     "Por eso corrías. Por eso las mañanas de camisa planchada, los correos, los turnos, las citas que no eran citas, el móvil que no soltabas ni en el baño. Toda esa vorágine de la que has venido huyendo no era un sitio. Era una manera de no estar en casa cuando alguien llamara.",
+     "Te da vergüenza y te da algo parecido a la altura. Aprietas el teléfono con las dos manos y no sabes si lo vas a tirar o lo vas a besar.",
+     "No haces ninguna de las dos cosas. Lo guardas."
+    ],
+    "tam": "L",
+    "ch": [
+     {
+      "l": "Contarle a Lin lo que ya sabías",
+      "to": "p4_04a",
+      "si": {
+       "quien": 1
+      }
+     },
+     {
+      "l": "Dejar que Lin se siente a tu lado",
+      "to": "p4_04b",
+      "no": {
+       "quien": 1
+      }
+     }
+    ]
+   },
+   "p4_04a": {
+    "t": "Lo que ya sabías",
+    "txt": [
+     "—Ya lo vi —dices, sin volverte—. Allí, en el saliente.",
+     "—Lo sé —dice Lin. No se acerca.",
+     "—Estaba esperando verlo con luz.",
+     "—¿Y?",
+     "—Es más pequeño de lo que creía. Y más viejo.",
+     "Lin hace un ruido con la garganta que no es de pregunta ni de respuesta.",
+     "—Eso suele pasar —dice—. Las cosas que uno evita se hacen enormes al esconderse. Pero ven aquí. No hace falta que lo mires solo."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p4_05"
+     }
+    ]
+   },
+   "p4_04b": {
+    "t": "Lin se sienta",
+    "txt": [
+     "Lin llega sin que la hayas llamado. Se sienta en el borde, a una distancia razonable, con las piernas colgando. No te mira. Mira el bosque.",
+     "—No he oído lo que has pensado —dice—. Ni necesito oírlo. Tienes el teléfono en la mano. Y eso, por lo que veo, hoy ya es mucho.",
+     "Se queda un buen rato en silencio.",
+     "—Cuando puedas —añade—. No antes."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p4_05"
+     }
+    ]
+   },
+   "p4_05": {
+    "t": "Cuarenta y un segundos",
+    "txt": [
+     "Miras el reloj de Teo. Son las seis de la tarde y un poco más. El árbol, abajo, empieza su inspiración. Cuentas con el segundero.",
+     "Uno. Dos. Cinco. A los doce, se te cuela el nombre. Lo dejas pasar. A los veinte, otra vez, y lo dejas pasar. A los treinta, no hay nada. Lo hay: el viento, el reloj, el pulso detrás de la oreja. A los treinta y cinco, ningún pensamiento. A los treinta y nueve, ninguno. A los cuarenta, el árbol empieza a bajar.",
+     "A los cuarenta y uno, nada.",
+     "A los cuarenta y dos, tienes que llamarla.",
+     "No lo piensas con esas palabras. Lo notas en el cuerpo, antes de pensarlo, en la mano derecha, que ha vuelto al bolsillo."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Abrir el cuaderno de la parte",
+      "to": "p4_cuaderno",
+      "main": 1
+     }
+    ]
+   },
+   "p4_cuaderno": {
+    "t": "Cuaderno de la parte IV",
+    "txt": [
+     {
+      "q": [
+       "**Cuaderno · Parte IV · La Copa**",
+       "",
+       "**Verde.** La atención sostenida (observar la respiración, el cuerpo, los sonidos, los pensamientos, sin retener el aire) está bien estudiada como práctica suave y suele ayudar a notar y a descansar. Los desmayos y accidentes por respirar con fuerza antes de meterse en agua fría están documentados.",
+       "",
+       "**Amarilla.** Escribir los sueños sirve como material para pensar; suele ayudar a notar con qué se mueve uno por dentro.",
+       "",
+       "**Roja.** Que los sueños predicen. Que a los diez años de sentarse aparecen luces o presencias. Que ver estrellas por dentro, una noche sin dormir, cure nada. El «yo» como proceso, sin nadie detrás: es una idea, no un resultado.",
+       "",
+       "**Negra.** La respiración forzada seguida de frío extremo. No dormir una noche entera mirando una llama. **No se practica aquí ni se ofrece como ejercicio.** El ejercicio de «¿quién observa?» no se hace sin alguien delante, y no se hace con duelo, hundimiento o ideas de hacerse daño.",
+       "",
+       "**Sin color:** lo que se le dice a alguien cada día para no tener que decirle la verdad.",
+       "",
+       "*Pausas de esta parte, opcionales:* atención sostenida · diario de sueños.",
+       "",
+       "Si en esta parte algo ha movido cosas que pesan, no lo lleves solo. Habla con alguien de confianza o con un profesional. En España: **112** (urgencias) y **024** (conducta suicida, las 24 horas, gratuito)."
+      ]
+     }
+    ],
+    "tam": "S",
+    "fin": true
+   }
+  }
  },
  {
   "id": "p5",
