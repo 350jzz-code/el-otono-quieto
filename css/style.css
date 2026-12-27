@@ -3,20 +3,22 @@
 @font-face{font-family:Alegreya;font-weight:700;src:url(../fonts/alegreya-latin-700-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(../fonts/alegreya-sans-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Alegreya Sans";font-weight:500;src:url(../fonts/alegreya-sans-latin-500-normal.woff2) format("woff2");font-display:swap}
-:root{color-scheme:dark;--bg:#120e14;--fg:#f4ece0;--mut:#cfc3b4;--acc:#f0a758;--line:rgba(244,236,224,.20);--card:rgba(12,9,14,.46);--velo:rgba(13,10,16,.70);--sans:"Alegreya Sans",system-ui,sans-serif}
+:root{color-scheme:dark;--bg:#120e14;--fg:#f4ece0;--mut:#cfc3b4;--acc:#f0a758;--line:rgba(244,236,224,.20);--card:rgba(12,9,14,.46);--velo:rgba(12,9,15,.76);--sans:"Alegreya Sans",system-ui,sans-serif}
 *{box-sizing:border-box}html{font-size:20px;background:var(--bg)}
 body{margin:0;color:var(--fg);font-family:Alegreya,Georgia,"Iowan Old Style",serif;line-height:1.65;min-height:100vh;display:flex;flex-direction:column}
 
-/* El paisaje: fijo, detrás de todo */
-.cielo{position:fixed;inset:0 0 auto 0;height:100vh;height:100lvh;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(#2a1c30,#7a3b34 55%,#c9743a 80%,#120e14)}
-.cielo canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+@property --acc{syntax:"<color>";inherits:true;initial-value:#f3b173}
+:root{--hueco:.40;transition:--acc 2s}
+/* La película: fija, detrás de todo */
+.pelicula{position:fixed;inset:0 0 auto 0;height:100vh;height:100lvh;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(#2a1c30,#7a3b34 55%,#c9743a 80%,#120e14)}
+.pelicula canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 26px max(20px,env(safe-area-inset-left));background:linear-gradient(rgba(10,7,12,.72),rgba(10,7,12,0))}
 .top nav{display:flex;align-items:center;gap:18px}
 .top a{color:var(--fg);text-decoration:none;font:500 .9rem/44px var(--sans);text-shadow:0 1px 8px #000}
 .top a:hover{color:var(--acc)}.top .logo{font:italic 1.1rem/44px Alegreya,Georgia,serif;white-space:nowrap}
-.viento{width:44px;height:44px;margin:0 -10px 0 -8px;padding:0;display:grid;place-items:center;background:none;border:0;color:var(--fg)}
-.viento:hover{color:var(--acc);background:none}
+.mando{width:44px;height:44px;margin:0 -10px;padding:0;display:grid;place-items:center;background:none;border:0;color:var(--fg)}
+.mando:hover{color:var(--acc);background:none}
 
 /* La página de lectura: un velo con los bordes difuminados que deja ver el cielo */
 main{position:relative;width:100%;max-width:38rem;margin:clamp(56px,15vh,150px) auto 0;padding:34px 30px 46px;flex:1 0 auto}
@@ -32,7 +34,7 @@ p{margin:0 0 1.1em}.sub{color:var(--acc);font:500 .92rem/1.4 var(--sans);margin-
 a:focus-visible,button:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 button,.btn{display:block;width:100%;text-align:left;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:4px 18px 4px 18px;padding:13px 20px;margin:12px 0;font:inherit;line-height:1.4;cursor:pointer;transition:border-color .3s,background .3s,padding .3s}
 button:hover,.btn:hover{border-color:var(--acc);background:rgba(12,9,14,.72);padding-left:26px;padding-right:14px}
-button.viento:hover{padding:0;background:none}button[disabled]{opacity:.5;cursor:default}
+button.mando:hover{padding:0;background:none}button[disabled]{opacity:.5;cursor:default}
 button.main{border-color:var(--acc)}.small{font:400 .9rem/1.5 var(--sans);color:var(--mut)}
 .pausa{border:1px solid var(--line);border-radius:4px 22px 4px 22px;padding:16px 20px;margin:26px 0;background:var(--card);font-size:.96rem}
 .pausa b{color:var(--acc);font-weight:normal;font-style:italic}.timer{font-size:1.6rem;margin-right:12px;font-variant-numeric:tabular-nums}
@@ -49,10 +51,12 @@ blockquote i{color:var(--fg)}
 .tabla{overflow-x:auto;margin:.8em 0}.tabla table{border-collapse:collapse;width:100%;font:400 .9rem/1.45 var(--sans)}
 .tabla th,.tabla td{border-bottom:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top}.tabla th{color:var(--acc);font-weight:500}
 
-/* Pantalla ancha: la lectura a la izquierda; el árbol, la luz y su sombra a la derecha */
-@media(min-width:1000px){main,.foot{margin-left:clamp(56px,6vw,150px)}}
-@media(max-width:700px){html{font-size:19px}main{padding:26px 22px 40px;margin-top:22vh}
-  main::before{inset:-40px 0 0;-webkit-mask:linear-gradient(transparent,#000 90px);mask:linear-gradient(transparent,#000 90px)}
+/* Pantalla ancha: la lectura a la izquierda, la escena a la derecha */
+@media(min-width:860px){:root{--hueco:.2}main,.foot{width:min(53vw,41rem);max-width:none;margin-left:0;padding-left:clamp(30px,5vw,96px);padding-right:44px}main{margin-top:0;padding-top:calc(var(--hueco)*100vh)}
+  main::before{inset:0;background:linear-gradient(90deg,rgba(10,7,12,.84),var(--velo) 74%,transparent);-webkit-mask:linear-gradient(transparent 10px,#000 170px);mask:linear-gradient(transparent 10px,#000 170px)}
+  .foot::before{inset:0;background:linear-gradient(90deg,rgba(10,7,12,.84),var(--velo) 74%,transparent);-webkit-mask:none;mask:none}}
+@media(max-width:859px){html{font-size:19px}main{max-width:none;margin-top:0;padding:0 22px 40px;padding-top:calc(var(--hueco)*100vh);padding-top:calc(var(--hueco)*100svh)}
+  main::before{inset:calc(var(--hueco)*100vh - 80px) 0 0;-webkit-mask:linear-gradient(transparent,#000 110px);mask:linear-gradient(transparent,#000 110px)}.foot{max-width:none}
   .foot{padding-left:22px;padding-right:22px}.foot::before{inset:0;-webkit-mask:none;mask:none}h1{font-size:2rem}.top nav{gap:14px}}
 @media(max-width:640px){.tabla thead{display:none}.tabla tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.tabla td{display:block;border:0;padding:2px 0}.tabla td::before{content:attr(data-c) ": ";color:var(--acc)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
