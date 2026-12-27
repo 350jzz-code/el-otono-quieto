@@ -1184,7 +1184,14 @@ window.PARTES=[
      }
     ],
     "tam": "S",
-    "fin": true
+    "fin": true,
+    "ch": [
+     {
+      "l": "Pasar a la parte siguiente",
+      "to": "p3_01",
+      "main": 1
+     }
+    ]
    }
   }
  },
@@ -1192,7 +1199,537 @@ window.PARTES=[
   "id": "p3",
   "titulo": "III · El tronco y los ríos",
   "lugar": "El Tronco",
-  "estado": "pronto"
+  "inicio": "p3_01",
+  "estado": "escrita",
+  "escenas": {
+   "p3_01": {
+    "t": "Subir por la corteza",
+    "txt": [
+     "Se sale de las Galerías por otra escalera, más corta y más empinada, que acaba en una trampilla de madera hinchada por la humedad. Lin empuja con el hombro. Entra la luz. Duele un poco, como cuando se sale de un cine a media tarde.",
+     "Estáis en el tronco, a su altura media. No en el Claro: más alto, mucho más. Abajo, si te asomas, el suelo es una mancha verdosa y lejana, y el bosque con sus hojas colgadas parece una alfombra que alguien dejó sin terminar. Delante, a la espalda y por todos lados, corteza. Una pared gris y rugosa que sube hasta una niebla que no es niebla; es lo que hay arriba cuando uno no ha llegado.",
+     "El camino es una repisa. Un reborde natural, de un metro de ancho, que da la vuelta al tronco en espiral, y en el que alguien, hace tanto tiempo que ya no se sabe quién, fue poniendo pasamanos de cuerda en los tramos peores. Hay que ir despacio. Lin va delante, con la escoba atada a la mochila y la linterna colgada del cinto.",
+     "—Aquí no hay nada que barrer —dice, sin que se lo pregunte nadie—. Lo sé. Es el hábito.",
+     "Subes. Notas los muslos a los diez minutos, los gemelos a los veinte, y a la media hora algo distinto: la respiración, que ha bajado sola. Ya no va por el pecho. Cuando te das cuenta, la tienes en la barriga, llena y suave, una respiración que no es la tuya de hace un mes. Es cosa de las piezas, o de la subida, o de que no lleva nadie la cuenta. No lo comprobarás.",
+     "Hay agua. Lo oyes antes de verla: un sonido de cosa que cae, que baja por el tronco por alguna grieta, como si el árbol, además de respirar, sudara. En algunos tramos hay un hilo que cruza la repisa y que se salta de una zancada. En otros, un chorro del grosor de un brazo, helado, que hay que atravesar con una mano en la cuerda y los zapatos empapados.",
+     "No estás pensando. Te das cuenta porque, de pronto, te asalta un pensamiento, lo primero en horas: *Teo habría anotado cuántos escalones*. Lo piensas con una nostalgia seca y exacta, como el hueco de un diente.",
+     "Sacas el reloj de la muñeca de Teo, que ahora llevas tú, y miras la hora. No es la hora lo que buscas. Cuentas el segundero y el árbol, que en algún lugar respira, y en cuarenta segundos él y tú volvéis a coincidir, y es una compañía estúpida y pequeña.",
+     "Lin se vuelve en un recodo, sin preguntar nada.",
+     "—Ya casi."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p3_02"
+     }
+    ]
+   },
+   "p3_02": {
+    "t": "Seis ríos",
+    "txt": [
+     "La repisa se ensancha hasta ser un patio. Es una terraza natural en el tronco, tan grande que cabría una iglesia, y por ella, desde arriba, bajan seis ríos.",
+     "No son ríos grandes. Son arroyos, cada uno en su propio cauce tallado en la corteza, que cruzan la terraza de lado a lado y se despeñan por el borde. Pero es difícil verlos como arroyos, porque cada uno tiene carácter. Es lo primero que ves: que no se parecen.",
+     "El primero baja rápido y casi sin ruido, un hilo plateado y frío que nunca parece estar donde lo viste hace un instante. El segundo es rojizo, de barro, y hace espuma y chasquea, y despide un vapor tibio que huele a hierro. El tercero salta; es el más ruidoso, brilla, hace burbujas, y cada tanto, sin motivo, salpica hacia arriba. El cuarto se enreda: da vueltas sobre sí mismo, forma remolinos pequeños, y el mismo agua parece volver a pasar. El quinto es lento, ancho, de un gris liso, con un olor a lluvia de hace mucho. Y el sexto está al fondo, más allá de los otros, y no lo miras bien: es verde oscuro, sin espuma, tan quieto que parece una cosa pintada.",
+     "Una barca vieja, atada con una cuerda a un poste, cabecea en el cauce del cuarto. Sobre una roca cercana hay un tablón clavado, con un mapa grabado a cuchillo. Seis ríos. Seis nombres. Debajo de cada uno, una palabra más pequeña y una estación.",
+     "—Los ríos tienen nombres —dice Lin—. Y cada nombre se le pone a algo que se siente. Pero los nombres los puso gente. No el árbol.",
+     "—¿Se puede cruzar cualquiera?",
+     "—Se puede cruzar casi cualquiera. —Lin entrecierra los ojos mirando el último, el verde—. Casi. Elige por cuál empezar. A ti te toca saber cuál se te acerca más.",
+     "Es una pregunta que no sabes cómo contestar. Pero al mirar los cauces, el cuerpo hace algo: hay uno al que los ojos vuelven solos, uno al que los pies, que tienen su propia opinión, se van aproximando sin que lo hayas decidido. Y hay otro, el de la derecha, hacia el que los hombros se encogen sin que sepas por qué.",
+     "El sexto río, el verde, no te lo ofrecen. Tampoco lo has pedido."
+    ],
+    "tam": "L",
+    "ch": [
+     {
+      "l": "Cruzar el del miedo",
+      "to": "p3_02m"
+     },
+     {
+      "l": "Cruzar el de la ira",
+      "to": "p3_02i"
+     },
+     {
+      "l": "Cruzar el de la alegría inquieta",
+      "to": "p3_02a"
+     },
+     {
+      "l": "Cruzar el de la preocupación",
+      "to": "p3_02p"
+     },
+     {
+      "l": "Cruzar el de la tristeza",
+      "to": "p3_02t"
+     }
+    ]
+   },
+   "p3_02a": {
+    "t": "El de la alegría inquieta",
+    "txt": [
+     "Es el más agradable, y a mitad del cauce te haces desconfiado. Salta, te salpica, te hace reír con una risa corta. Las burbujas te explotan en las rodillas.",
+     "Pero no puedes parar quieto. Los pies quieren seguir, los ojos se van a otro lado, la lengua quiere decir una cosa más. Hay algo de prisa en esa alegría, algo que no se compra con ninguna risa, y que se parece mucho a no poder parar.",
+     "Llegas a la otra orilla con el corazón rápido, riéndote sin ganas de reír. Te sientas. Tardas un rato en volver a tu tamaño."
+    ],
+    "tam": "S",
+    "e": {
+     "atencion": 1
+    },
+    "ch": [
+     {
+      "l": "Volver a la terraza",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_02i": {
+    "t": "El de la ira",
+    "txt": [
+     "Caliente, rojizo, con el vapor pegado al pecho. Al meter el pie, el barro te traga hasta el tobillo y hay que tirar para sacarlo. Chasquea.",
+     "Notas los puños: los tienes cerrados sin haberlos cerrado. Notas el calor que sube por el cuello hasta las orejas, y en el centro del pecho una presión que no es dolorosa, sino concreta, como una mano abierta que empuja desde dentro.",
+     "Cruzas con los dientes apretados. En la otra orilla, te das cuenta de que has estado discutiendo con alguien en tu cabeza durante todo el cauce, y que no recuerdas con quién."
+    ],
+    "tam": "S",
+    "e": {
+     "atencion": 1
+    },
+    "ch": [
+     {
+      "l": "Volver a la terraza",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_02m": {
+    "t": "El del miedo",
+    "txt": [
+     "Es el más frío y el más fácil de perder de vista. Cruzas por unas piedras mojadas y, a mitad del cauce, el agua te roza los tobillos como una mano que comprueba si todavía estás.",
+     "Se te cierra algo bajo las costillas, atrás, a la altura de los riñones. Es un frío estrecho, de funda. Lo notas sin buscarlo: los hombros suben, las rodillas se doblan un poco, la mandíbula se queda quieta como un animal en la hierba.",
+     "Acabas en la otra orilla antes de enterarte de que has cruzado. No te has caído. Por dentro sigues cruzando."
+    ],
+    "tam": "S",
+    "e": {
+     "atencion": 1
+    },
+    "ch": [
+     {
+      "l": "Volver a la terraza",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_02p": {
+    "t": "El de la preocupación",
+    "txt": [
+     "Se enreda. Pones el pie en una piedra y el agua, al girar, te devuelve la misma imagen que hace un momento: lo que dijiste, lo que no, lo que dirán, lo que viene. Se repite. A la tercera vuelta ya sabes cómo acaba y sigues dándole vueltas.",
+     "El cuerpo lo marca en la barriga, a la altura del ombligo, un peso pegajoso. Se siente como estar lleno sin haber comido.",
+     "Cruzas lento. No porque el cauce sea difícil, sino porque a cada paso piensas en el siguiente y en los cinco que le siguen. Lin, que ha cruzado el suyo con dos zancadas, te espera sin ayudar."
+    ],
+    "tam": "S",
+    "e": {
+     "atencion": 1
+    },
+    "ch": [
+     {
+      "l": "Volver a la terraza",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_02t": {
+    "t": "El de la tristeza",
+    "txt": [
+     "Ancho. Hay que meterse hasta la rodilla, y el agua está tibia de una forma que casi incomoda: no frío, no calor, una temperatura de lo que se ha quedado quieto demasiado tiempo.",
+     "Lo notas en el pecho, arriba, en la zona de las clavículas. Una presión como de manta mojada. Respirar cuesta un poco más. Los brazos pesan, la cabeza pesa, los párpados caen. No hay ninguna imagen concreta. Solo ese lugar, bajo la garganta, donde algo se queda sin salir.",
+     "Cruzas despacio, y no por prudencia. En mitad del cauce te detienes un momento, sin motivo. El agua te sube un dedo por la pierna."
+    ],
+    "tam": "S",
+    "e": {
+     "atencion": 1
+    },
+    "ch": [
+     {
+      "l": "Volver a la terraza",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_03": {
+    "t": "Cuatro cosas, en la terraza",
+    "txt": [
+     "En la terraza hay más gente de la que pensabas: una mujer que tiende ropa, dos críos que juegan a empujar una hoja por el cauce, un hombre sentado ante un tablón con frascos, otro que remienda una red sin un solo pez a la vista. Lin dice que cuatro cosas, que dos por lo menos, y que ella se va a sentar un rato porque las rodillas le han salido más viejas que el resto."
+    ],
+    "tam": "S",
+    "hub": {
+     "min": 2,
+     "sale": "p3_04",
+     "raices": [
+      {
+       "id": "rios",
+       "l": "La barquera y el mapa",
+       "to": "p3_03a"
+      },
+      {
+       "id": "plantas",
+       "l": "El tablón de las plantas",
+       "to": "p3_03b"
+      },
+      {
+       "id": "sal",
+       "l": "Agua y sal",
+       "to": "p3_03c"
+      },
+      {
+       "id": "cuerpo",
+       "l": "El puente que avisa",
+       "to": "p3_03d"
+      }
+     ]
+    }
+   },
+   "p3_03a": {
+    "t": "La barquera y el mapa",
+    "txt": [
+     "La barca que cabecea en el cuarto cauce tiene dueña, aunque no la hayas visto: una mujer menuda, de espalda ancha, que sale de debajo de la lona con una pértiga y la mira como si fuera un arma que nunca ha usado.",
+     "—Soy la que cruza. Si quieres que te cruce, di qué río. Si no, déjame dormir.",
+     "No se llama de ninguna manera. Dice que los barqueros no tienen nombre, tienen orilla. Dice que lleva en ese cauce desde antes de que el tablón del mapa fuera tablón, y que su abuela hacía lo mismo, y que a su abuela se lo contó una mujer de otra orilla que ya nadie ha visto.",
+     "—Esto —señala el mapa con la pértiga— no lo hice yo. Lo grabaron unos antiguos. Dicen que cada río corresponde a una emoción, a un sitio del cuerpo y a una estación. Miedo, de invierno, va por los riñones. Ira, de primavera, por el hígado. Alegría, de verano, por el corazón. Preocupación, de la estación de en medio, por la barriga. Tristeza, de otoño, por el pecho.",
+     "—¿Y es verdad?",
+     "La barquera se rasca la nuca.",
+     "—Es un mapa. Sirve para no perderse. Si te pasas el día pensando en tu hígado, te has equivocado de río. Los antiguos no estaban hablando de tu hígado; estaban hablando de cómo se nota. A mí me ha servido mucho. A ti, no lo sé.",
+     "—Roja —dice Lin, de lejos, sin levantarse—. En lo del hígado. Amarilla en lo de ordenar lo que sientes.",
+     "—Eso —dice la barquera—. Lo que ella dice.",
+     "—Y si es solo un mapa —preguntas—, ¿por qué me lo enseñas?",
+     "—Porque un mapa mal usado te mete en el barro, pero sin mapa te quedas en la orilla. —Escupe al agua, con cierta delicadeza—. Hago esto. Te hago una pregunta tonta. Cuando la respondas, yo te diré si me ha servido.",
+     "Se sienta en el borde de la barca.",
+     "—¿Qué sientes?",
+     "—Cansancio.",
+     "—Cansancio no es una emoción, es una consecuencia. Otra vez.",
+     "—Estoy... a disgusto.",
+     "—Eso es una puerta. ¿Detrás de la puerta?",
+     "Lo piensas. Es raro: buscas dentro de la boca, de los hombros, del pecho. Se te llena la garganta de algo seco. Y entonces sale solo.",
+     "—Vergüenza.",
+     "—¿Dónde?",
+     "—En la cara. Caliente. Y en el estómago, un hueco.",
+     "—¿Y eso se parece a algún río?",
+     "Miras la terraza. Los seis cauces tienen los ojos clavados en ti, o eso parece. No se parece a ninguno. Se parece un poco al de la tristeza, que tiene peso, y un poco al del miedo, que se esconde. Es un afluente que no está en el mapa.",
+     "—No —dices.",
+     "—Bien —dice la barquera, y sonríe por primera vez—. Es lo que quería saber. Que a veces el río no está en el mapa. Si me lo llegas a encajar, te habría echado de la barca.",
+     "Tiene el aire de alguien que ha repetido esta conversación mil veces y que, de las mil, solo en diez ha ocurrido de verdad.",
+     "—Y una cosa más, que me tengo que confesar —dice, ya de vuelta bajo la lona—. Si me preguntas a mí, el mapa, a veces, lo uso para no escuchar. Digo «ah, esto es hígado» y listo, me quedo tranquila, y la cosa seguía ahí. Eso me pasa. A todos los que tienen un mapa."
+    ],
+    "tam": "L",
+    "e": {
+     "atencion": 1
+    },
+    "pausa": {
+     "t": "Nombrar una emoción y dónde está",
+     "min": 3,
+     "txt": "Elige una emoción que reconozcas ahora mismo. Busca dónde se nota en el cuerpo: tamaño, temperatura, si se mueve. Escríbelo en una línea o dilo en voz baja. No hace falta arreglarlo."
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_03b": {
+    "t": "El tablón de las plantas",
+    "txt": [
+     "El hombre del tablón se llama Rosendo y no le gusta que lo llamen herbolario. Dice que vende hojas, que es distinto. Delante tiene frascos con tapones de corcho y, clavada al tablón con cuatro chinchetas oxidadas, una hoja grande con una columna que ocupa un tercio del ancho.",
+     {
+      "q": [
+       "**Plantas del Tablón · revisado en el tercer invierno de la terraza**",
+       "*Lo que se cuenta, no lo que se receta. Firmado: Rosendo.*",
+       "",
+       "| Planta | Lo que se dice | Piedra | **Precauciones** |",
+       "|---|---|---|---|",
+       "| Manzanilla | Infusión suave para el estómago y para el rato antes de dormir | Amarilla | Alergias en quien reacciona a otras compuestas (margarita, ambrosía) |",
+       "| Valeriana | Se usa para dormir. Respaldo modesto, resultados mixtos | Amarilla | Somnolencia; no con alcohol ni con calmantes; consultar con un profesional |",
+       "| Jengibre | Contra las náuseas, caliente | Verde (para náuseas leves) | Con anticoagulantes, consultar |",
+       "| Hipérico | Se dice que ayuda con el ánimo | Roja | **Interactúa con muchos medicamentos** (antidepresivos, anticonceptivos, anticoagulantes). Pregunta antes. |",
+       "| «La que cura todo» | Lo que dice el que la vende | Negra | Todas |",
+       "",
+       "*Si tomas medicación, pregunta a un profesional antes de cualquier planta. Lo que aquí se cuenta no sustituye eso.*"
+      ]
+     },
+     "—La columna de la derecha es la más importante —dice Rosendo—, y la gente solo lee la de la izquierda. Se llama «precauciones» y tiene que estar a la vista siempre. Si no está a la vista, la planta que vendo es otra.",
+     "—¿Y si no tengo medicación?",
+     "—Entonces la planta es lo que es: un poco de agua caliente con algo dentro. —Se encoge de hombros—. Me gusta. Pero me gusta lo que hay, no lo que prometen. Tuve una vez a una señora que quería la valeriana para el duelo. Se lo dije: «la valeriana te hará dormir, el duelo seguirá ahí cuando te despiertes».",
+     "Se acaricia un frasco.",
+     "—No voy a ofrecerte nada para probar. No es mi sitio. Pero la hoja es tuya, puedes mirarla cuanto quieras.",
+     "Miras la columna de la derecha. La repasas con el dedo, línea a línea. Al leer *hipérico*, algo se te mueve en la memoria, una voz que decía «tómate algo, anda, y para un rato», y no sigues tirando del hilo."
+    ],
+    "tam": "M",
+    "e": {
+     "criterio": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_03c": {
+    "t": "Agua y sal",
+    "txt": [
+     "A media tarde te mareas un poco. Sin motivo. Un zumbido, una luz con manchas, el pulso en la sien.",
+     "Lin no pregunta. Te pone en la mano un vaso de agua y media galleta de las saladas, dura como una teja.",
+     "—Antes de ponerle nombre a nada —dice—, bebe y come algo. Muchas veces es eso. La mitad de lo que llamamos angustia es hambre con prisa.",
+     "Es lo más corriente que has oído en dos semanas. Te lo bebes. Te la comes. A los diez minutos el zumbido se ha ido y lo que queda es una persona sentada en el suelo, cansada de un modo normal."
+    ],
+    "tam": "S",
+    "e": {
+     "atencion": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_03d": {
+    "t": "El puente que avisa",
+    "txt": [
+     "Para pasar de la terraza a la repisa siguiente hay dos puentes. Los dos son de cuerda y tablas, y se cruzan sobre un hueco de la corteza que no ves el fondo. Uno está a la izquierda, junto a la mujer que tiende ropa. El otro, a la derecha, junto al hombre de la red. Los dos parecen igual de viejos.",
+     "Te acercas al de la izquierda y pones el pie en la primera tabla. Antes de mover el otro, el estómago se te cierra. Es un gesto breve y brusco, como el de una mano que agarra una tela. Retiras el pie. Todavía no has pensado nada.",
+     "Te quedas quieto. Sientes el corazón, que ha ganado velocidad sin decirte nada. Ninguna razón: la tabla parece firme, la cuerda no cruje.",
+     "—Eso —dice una voz.",
+     "Una anciana pequeña está sentada en el suelo, junto al poste del puente, tejiendo una cuerda. No la habías visto. Tiene las manos como raíces de jengibre.",
+     "—No te he dicho nada. El estómago sabe cosas antes de que las sepas tú —dice—. Se lo he oído a quien sabe. Hay gente que hace estudios con eso, que miden lo que le pasa al cuerpo antes de que uno elija, y salen cosas curiosas: el cuerpo avisa. No siempre bien. Pero avisa.",
+     "—¿Es mejor el de la derecha?",
+     "—Prueba.",
+     "Cruzas al de la derecha. El estómago no dice nada. Los pies sí: se asientan, las rodillas se aflojan, el corazón baja. Una calma limpia, como una habitación recién barrida. Cruzas hasta la mitad sin pensar.",
+     "En la mitad, una tabla se mueve.",
+     "No se rompe. Se desplaza, un palmo, con un chasquido de madera cansada. El pie se te va a un hueco. Te agarras a la cuerda con las dos manos y el pulso, de golpe, vuelve a las sienes. La tabla se ha quedado suelta. No habría aguantado un peso entero.",
+     "Recuperas el equilibrio. Vuelves a la terraza por la misma tabla, esta vez mirando antes de cada paso. La anciana ha dejado de tejer.",
+     "—Ahí lo tienes —dice—. El de la izquierda, tampoco era bueno. Seguramente le falta una tabla que no se ve. Y el de la derecha, que te daba calma, tenía una tabla suelta. Lo que sentías era verdad, pero no lo sabía todo.",
+     "—Entonces ¿para qué me sirve?",
+     "—Para mirar. —Retoma la cuerda—. El cuerpo avisa, y vale la pena escucharlo. Pero sentirte tranquilo no prueba que estés bien. Y sentirte mal tampoco prueba que algo esté mal. Es información. Se pone en la balanza con lo demás. Con ojos, con preguntas, con quién lo ha comprobado.",
+     "Mira el puente por un momento.",
+     "—A mí me falló una vez el cuerpo. Estaba tranquilísima. Y me dejé llevar a una cosa de la que tardé años en salir. Estaba muy tranquila. Es lo peor.",
+     "Te sientas junto a ella. No dices nada, y la anciana, para variar, tampoco. Después de un rato, empiezas a mirar los dos puentes como se miran dos cosas distintas, y no dos hechos."
+    ],
+    "tam": "L",
+    "e": {
+     "atencion": 1,
+     "criterio": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p3_03"
+     }
+    ]
+   },
+   "p3_04": {
+    "t": "El vendedor de agua",
+    "txt": [
+     "Al caer la tarde, en un rincón de la terraza donde ayer no había nada, hay un puesto. Un carro con toldo, unas botellas alineadas, y un hombre con delantal de cuero que habla con una voz que ya conoces.",
+     "La chaqueta de hoy es de camarero. Blanca, sin una arruga, con botones dorados. El pelo, peinado. Sonríe, claro, pero la sonrisa ha cambiado de altura: ya no te la dirige a ti sino a todos a la vez.",
+     "—¡Agua del Río de Todo! —dice—. El que cura lo que ningún otro cura. Un solo sorbo, y el miedo se va; el segundo, y la ira; el tercero, y la pena. Embotellada en origen, sin pasar por los otros cauces. Sin aditivos. Con garantía.",
+     "Hay gente alrededor. Dos mujeres miran las botellas con una atención casi dolorosa. El hombre de la red ha dejado la red. Una botella cuesta una promesa: la de volver mañana y contar cómo ha ido.",
+     "—A ti, que llevas más tiempo cargando que los demás —te dice, y no sabes cómo sabe lo que sabe—, te hago el mejor precio. Una botella. Y la tercera, gratis.",
+     "Lin está al borde de la terraza, con la escoba atada a la mochila y la linterna en la mano. Lo ha visto. Se ha quedado quieta de una manera que no es suya: la que tienen los animales cuando oyen un ruido conocido. Tiene los nudillos blancos sobre el asa. Baja la linterna hasta que el cono de luz le cae en los pies, como para que nadie le vea la cara.",
+     "El hombre la ha visto también. Lo sabes porque, durante un segundo, la sonrisa se le olvida. Después la recupera, más ancha, y sigue hablando. Y tú no sabes por qué los dos hacen como si no se conocieran."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Comprar",
+      "to": "p3_04a",
+      "m": {
+       "atajo": 1
+      }
+     },
+     {
+      "l": "Preguntarle de qué río es",
+      "to": "p3_04b",
+      "e": {
+       "criterio": 1
+      }
+     },
+     {
+      "l": "Probar un sorbo y escupirlo",
+      "to": "p3_04c",
+      "e": {
+       "atencion": 1
+      }
+     }
+    ]
+   },
+   "p3_04a": {
+    "t": "Comprar",
+    "txt": [
+     "La botella es fría, y de un verde bonito. La abres con el pulgar. Bebes un trago, que sabe a agua, y luego otro. No pasa nada. Ni mejor ni peor, y esa nada, que sería un dato, te sabe a falta.",
+     "—Ya lo notarás —dice el hombre—. Tarda. Mañana, otra.",
+     "Esa noche la botella se acaba. A la mañana siguiente, el miedo está donde estaba. Y tú, sin darte cuenta, ya estás buscando el puesto."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p3_05"
+     }
+    ]
+   },
+   "p3_04b": {
+    "t": "¿De qué río?",
+    "txt": [
+     "—¿De qué río es?",
+     "—Del de Todo.",
+     "—No está en el mapa.",
+     "—Está en el mapa que yo uso.",
+     "—¿Quién lo ha comprobado?",
+     "El hombre abre la boca. Hay un instante, un segundo y medio de silencio en el que le ves el cálculo asomar como un animal bajo una puerta. Después sonríe, y la sonrisa llega con el retraso con el que llega una cosa que ya no sabe si es verdad.",
+     "—Con los que lo han bebido —dice—. Lo bebe mucha gente.",
+     "—Eso no es comprobar. Eso es vender.",
+     "Hay una mujer a tu lado que te mira de reojo. No dice nada. Deja la botella en el carro."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p3_05"
+     }
+    ]
+   },
+   "p3_04c": {
+    "t": "Un sorbo",
+    "txt": [
+     "—Una prueba —dices—. Un sorbo.",
+     "Sonríe, encantado. Te sirve en una cucharita de madera. Te lo pones en la boca y esperas, sin tragar, atento a la lengua, al paladar. Hay un sabor: dulce primero, amargo detrás, y algo metálico. Y un picor casi imperceptible en la punta de la lengua, de los que avisan.",
+     "Lo escupes en el suelo.",
+     "—¿Qué? —dice él, en el primer tono real que le has oído—. ¿Por qué?",
+     "—No sabe a agua.",
+     "Lin, a lo lejos, deja de apretar el asa."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p3_05"
+     }
+    ]
+   },
+   "p3_05": {
+    "t": "El río que no cruzas",
+    "txt": [
+     "Lin no dice nada del hombre. A la mañana siguiente sigue camino hacia el borde de la terraza como si nada hubiera pasado. Se pone a barrer una repisa que no tiene polvo.",
+     "Tú te quedas mirando el sexto río.",
+     "Está al fondo, pegado a la pared de la corteza, donde nadie se acerca. Verde oscuro, liso, tan lento que no sabes en qué dirección va. Ni espuma. Ni olor. Es, de todos, el único que no tiene sonido, y se te ocurre que por eso estás oyéndolo.",
+     "En la roca del mapa, el sexto nombre está tan gastado que hay que acercarse mucho para leerlo, y aun así no te lo dices en voz alta. *Lo que se fue.* Debajo, en letra más pequeña, la palabra *pérdida* y una estación, la última.",
+     "Vas hacia él. Con los pies. Sin que te pregunten.",
+     "El río te llega a los tobillos y está templado. Un paso más. Es poca profundidad. Se ve el fondo, que es piedra lisa y sedimento y algo que brilla. Un paso. El pie se queda donde está.",
+     "No es una piedra. Es otra cosa. Es que, de repente, no sabes qué haces aquí.",
+     "Notas el pecho. Es la primera vez que lo notas de esta forma: no como el nudo de la nuez, no como el peso de la tristeza del quinto río, sino como una puerta que, desde dentro, alguien sostiene con todo su cuerpo para que no se abra. Los brazos, cruzados sin querer. La mandíbula. El estómago, un puño. En el bolsillo, un teléfono muerto que pesa lo que pesaría un teléfono vivo con sesenta y tantas cosas por leer.",
+     "Respiras alto. Respiras por la boca. Intentas pasar al otro lado con la pierna izquierda, y la pierna izquierda no va.",
+     "—No hace falta —dice Lin, desde la repisa, sin acercarse.",
+     "—Es un río.",
+     "—Es un río. Y tú estás aquí. Cada cosa tiene su tiempo.",
+     "No te empuja. No dice «ánimo», ni «tú puedes», ni nada de las frases que te han dicho otras veces y que no sirven. Hay una distancia entre los dos de unos quince metros, y la mantiene, y desde esa distancia, de una forma que no sabrías explicar, te sostiene.",
+     "Lo que sientes no está en el mapa. Los antiguos tuvieron palabras para el miedo y la ira y las otras, y ninguna para esta, que tiene la voz de una persona y lleva meses esperando una respuesta.",
+     "No lo piensas más. Lo único que sabes es que no cruzas."
+    ],
+    "tam": "L",
+    "ch": [
+     {
+      "l": "Quedarte en la orilla, mirándolo",
+      "to": "p3_05a"
+     },
+     {
+      "l": "Sentarte junto a Lin y contárselo un poco",
+      "to": "p3_05b"
+     }
+    ]
+   },
+   "p3_05a": {
+    "t": "La orilla",
+    "txt": [
+     "Sales del agua con los pies fríos y te sientas en la orilla. No cruzas. No te dices nada. Miras el río, que mira para otro lado, y la temperatura del cuerpo va bajando como baja una sopa.",
+     "Pasa mucho rato. A veces, un pensamiento: *no puedo*. A veces, el siguiente: *sí puedo, pero no hoy*. Por turnos. Sin pelear entre sí.",
+     "Te das cuenta de que no estás haciendo nada, y de que eso, esta tarde, es lo que hacía falta."
+    ],
+    "tam": "S",
+    "e": {
+     "atencion": 1
+    },
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p3_06"
+     }
+    ]
+   },
+   "p3_05b": {
+    "t": "Junto a Lin",
+    "txt": [
+     "Subes a la repisa y te sientas a su lado. Ella sigue barriendo, o hace que barre. Pasados unos minutos, dices:",
+     "—Hay alguien.",
+     "No dices más. Lin no pregunta nada. Pone el cepillo en el suelo, de pie, apoyado en la roca.",
+     "—Vale —dice.",
+     "—No sé si puedo contarlo.",
+     "—Vale.",
+     "Pasa un rato. No es incómodo. Lin se saca una piedrecita del bolsillo y te la da en la mano, caliente. No dice qué color es."
+    ],
+    "tam": "S",
+    "e": {
+     "relacion": 1
+    },
+    "m": {
+     "lin": 1
+    },
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p3_06"
+     }
+    ]
+   },
+   "p3_06": {
+    "t": "Hojas pequeñas",
+    "txt": [
+     "A la mañana siguiente hay hojas en la corteza. Pequeñas, del tamaño de la uña del meñique. Ocho, diez, una fila que sube por una grieta hacia donde no se ve. Verdes. Mojadas por el agua que baja.",
+     "Las tocas con la yema. Una te deja una mancha fría en el dedo. Lin pasa a tu lado sin parar, y por una vez no lleva escoba."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Abrir el cuaderno de la parte",
+      "to": "p3_cuaderno",
+      "main": 1
+     }
+    ]
+   },
+   "p3_cuaderno": {
+    "t": "Cuaderno de la parte III",
+    "txt": [
+     {
+      "q": [
+       "**Cuaderno · Parte III · El Tronco y los ríos**",
+       "",
+       "**Mapa y territorio.** El mapa de los ríos (emoción, parte del cuerpo, estación) es una forma tradicional de ordenar lo que se siente. Sirve como mapa; mal usado, se toma por el cuerpo.",
+       "",
+       "**Verde.** El cuerpo da señales antes de que pensemos y esas señales pueden entrar en una decisión. Beber agua y comer algo antes de darle nombre a un malestar: a menudo es eso.",
+       "",
+       "**Amarilla.** Nombrar con precisión una emoción y dónde se nota suele hacerla menos pesada. Hay respaldo, con estudios pequeños. Algunas infusiones suaves (manzanilla, jengibre) para malestares leves.",
+       "",
+       "**Roja.** Que cada emoción «sea» un órgano concreto. Que una planta cure el ánimo (hipérico). **Sentirte tranquilo no prueba que estés bien; sentirte mal tampoco prueba que algo vaya mal.**",
+       "",
+       "**Negra.** Una botella «que lo cura todo». Tomar plantas con medicación sin preguntar a un profesional. Quien vende el remedio universal rara vez enumera las precauciones.",
+       "",
+       "**Sin color:** hay una emoción que no está en el mapa y tiene nombre propio.",
+       "",
+       "*Pausas de esta parte, opcionales:* nombrar una emoción y dónde está · beber agua y comer algo.",
+       "",
+       "Esto es una historia de estudio, no consejo médico. Si algo en ti duele de verdad, habla con alguien de confianza o con un profesional. En España: 112 y 024."
+      ]
+     }
+    ],
+    "tam": "S",
+    "fin": true
+   }
+  }
  },
  {
   "id": "p4",
