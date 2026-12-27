@@ -345,12 +345,15 @@ function pinta(){
 }
 
 /* ── Marcha ── */
-let pedido=0,ant=0,suma=0,cuenta=0;
+let pedido=0,ant=0,suma=0,cuenta=0,previa=0,fijaEsc=false,lista=false;
 function sube(){const a=raiz.scrollHeight-innerHeight;scrollK=a>60?lim(scrollY/a):0}
-function foto(){sube();if(meta){salta();E.m[1]+=scrollK*(meta.viaje||meta.d*.05);pinta()}}
+function foto(){sube();if(meta){salta();E.m[1]+=scrollK*(meta.viaje||meta.d*.05);pinta();lista=true;lz.style.opacity=1}}
 function paso(ms){pedido=0;if(quieto||doc.hidden)return;pedido=requestAnimationFrame(paso);const real=(ms-ant)/1000;ant=ms;const dt=Math.min(.05,real||.016);T+=dt;avanza(dt);pinta();
   // si el aparato va justo, baja la resolución del fondo (nunca la del texto)
-  if(real<.2){suma+=real;if(++cuenta===70){if(suma/cuenta>.026&&esc>.5){esc*=.78;aplicaEsc()}suma=cuenta=0}}}
+  if(!lista){lista=true;lz.style.opacity=1}
+  if(real<.5&&!fijaEsc){suma+=real;if(++cuenta===50){const m=suma/cuenta;suma=cuenta=0;
+    // si bajar la resolución no ha servido, el freno es otro: se recupera la nitidez y no se toca más
+    if(previa&&m>previa*.85){esc=1;fijaEsc=true;aplicaEsc()}else if(m>.026&&esc>.5){previa=m;esc*=.78;aplicaEsc()}else previa=0}}}
 function arranca(){if(quieto)foto();else if(!pedido){ant=performance.now();pedido=requestAnimationFrame(paso)}}
 lz.addEventListener("webglcontextlost",e=>{e.preventDefault();quieto=true;lz.style.display="none"});
 
