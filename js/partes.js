@@ -1,4 +1,5 @@
 // Generado por build.py desde libro3/escenas. No editar a mano.
+// v1.1: corregido aquí. Pasar estos cambios a libro3/escenas antes de volver a generar, o se perderán.
 window.RASGOS={aliento:"Aliento",raiz:"Raíz",atencion:"Atención",criterio:"Criterio",relacion:"Relación"};
 window.PARTES=[
  {
@@ -109,7 +110,7 @@ window.PARTES=[
      "—Amarilla.",
      "—Amarilla. No porque sea mentira. Hay gente que lo ha mirado con cuidado, pero poca y con poca gente, y a ti puede servirte o no. Yo la tengo en verde, porque la he probado mucho. Tú, de momento, en amarilla. Esa es la gracia: que cada uno tiene su color, y que hay que decir en voz alta cuál es.",
      "Tercer dedo.",
-     "—El árbol te escucha cuando estás tranquilo.",
+     "—El árbol te escucha cuando estás en calma.",
      "No contestas enseguida. Miras la piedra roja. Miras el tronco, que sube y sube hasta que se acaba la luz de la linterna y empieza lo que sea que haya arriba.",
      "—Roja.",
      "—Roja. Lo dice todo el mundo y no lo ha comprobado nadie. Sigue siendo bonito. Pero no se construye nada encima.",
@@ -161,7 +162,7 @@ window.PARTES=[
     "txt": [
      "La mano llega a un palmo y se detiene. No has decidido detenerla.",
      "Lin no te ha agarrado ni ha dicho nada. Sigue mirando el bosque. Cuando habla, lo hace con la misma voz con la que ha hablado de las otras.",
-     "—Eso. Un palmo está bien. Más cerca no, y menos aún sola. —Gira la manivela otra vez, dos vueltas—. Elige otra, anda. Me quedo mirando contigo mientras eliges."
+     "—Eso. Un palmo está bien. Más cerca no, y menos aún sin nadie al lado. —Gira la manivela otra vez, dos vueltas—. Elige otra, anda. Me quedo mirando contigo mientras eliges."
     ],
     "tam": "S",
     "ch": [
@@ -513,9 +514,9 @@ window.PARTES=[
     ]
    },
    "p1_07": {
-    "t": "Las tres preguntas, otra vez",
+    "t": "Tres preguntas para un hombre",
     "txt": [
-     "Esa noche, en el porche, Lin saca el papel doblado y te lo vuelve a dar, que ya lo tenías, y se lo devuelves, y vuelve a dártelo. Es una manera de decir que es tuyo.",
+     "Esa noche, en el porche, un papel doblado en cuatro va de las manos de Lin a las tuyas, y se lo devuelves, y vuelve a ti. Es una manera de decir que es tuyo.",
      "Aplicáis las tres preguntas al hombre de la chaqueta. Quién lo dice: él. Quién lo ha comprobado: nadie con nombre. Quién gana si te lo crees: tres tardes tuyas, de las que pagarías por tener.",
      "Teo lo escribe con letra de imprenta y lo subraya dos veces.",
      "La mandíbula, esta noche, tarda en soltarse, y cuando lo hace es de golpe: una contracción más, un resoplido, y los músculos de detrás de las orejas, que no sabías que estaban ahí, descansan a la vez."
@@ -623,7 +624,7 @@ window.PARTES=[
     "txt": [
      "Pasan nueve días en el Claro y no cuentas los últimos. Barres con Lin, que te deja la escoba un rato y vuelve a quitártela cuando ya has cogido el ritmo. Duermes. Apoyas la oreja en la corteza y cuentas hasta perder la cuenta. El teléfono sigue en el bolsillo; ya no lo notas todo el día, solo cuando te agachas.",
      "Una mañana Lin deja la escoba apoyada en el tronco y dice que hoy se baja.",
-     "—¿Baja adonde?",
+     "—¿Se baja adónde?",
      "—Debajo. —Señala el suelo con la barbilla—. Hay raíces. Los árboles de este tamaño tienen más por debajo que por encima, aunque a nadie le guste pensarlo. Se sube desde abajo. Eso lo aprendí tarde.",
      "—Yo no lo he comprobado —dice Teo, que ha aparecido con la libreta en la mano y las ojeras de otra noche mala—. Lo digo por si alguien me pregunta.",
      "—Te lo cuento y luego lo compruebas —dice Lin.",
@@ -649,11 +650,11 @@ window.PARTES=[
      "Hay lámparas de aceite en nichos cada diez pasos, con un hilo de humo que sube recto. Hay puertas pequeñas, de tablas, con cortinas detrás. Hay voces. No una conversación, muchas, que llegan de otros pasillos y se mezclan antes de llegar hasta ti, de manera que oyes la melodía de lo que dicen y no las palabras: alguien que discute con paciencia, alguien que se ríe a escondidas, un cacharro que cae y un «ya está» pronunciado con mucho cansancio. Un olor a tierra, a cebolla frita, a lana mojada. Una temperatura de sótano en domingo.",
      "—Aquí se quedan los que ya no quieren subir —dice Lin—. Y los que no pueden. Y algunos que están de paso desde hace veinte años.",
      "Pasáis junto a una sala larga con una mesa de tablones y gente sentada con cuencos. Una mujer ancha, de brazos fuertes, remueve un caldero con una pala de madera. Te mira, mira a Lin, y levanta las cejas sin dejar de remover.",
-     "—Otra más —dice—. ¿Esta se come lo que le pongan?",
+     "—Alguien más —dice—. ¿Se come lo que le pongan?",
      "—Pregúntaselo.",
      "—Pregúntaselo tú, que tú siempre dices que sí.",
      "—Es Berta —te explica Lin, ya de espaldas—. Manda aquí. A veces con razón.",
-     "Te sirven un cuenco sin que lo pidas. Está caliente. Lleva lentejas, cebolla, algo ácido que no identificas, y lo comes de pie, apoyado en la pared, porque cuando se sienta uno en una mesa de desconocidos hay que hablar, y aún no.",
+     "Te sirven un cuenco sin que lo pidas. Está caliente. Lleva lentejas, cebolla, algo ácido que no identificas, y lo comes de pie, con la espalda en la pared, porque cuando se sienta uno en una mesa de desconocidos hay que hablar, y aún no.",
      "A tu lado, un hombre de unos cuarenta años corta cuerda con un cuchillo. Tiene una oreja más baja que la otra. No te saluda; levanta el cuchillo en un gesto parecido al de brindar. Dos mujeres hablan de una gotera. Un niño de siete u ocho años pasa corriendo con una lámpara más grande que él y todos le abren paso sin mirarle, con la técnica de quien lleva años abriendo paso.",
      "Durante un rato no piensas en nada. Después, sí.",
      "Piensas en la gente que no está aquí. En la lista de personas que te escribieron los últimos meses mientras tú contestabas con una palabra, o ninguna. Piensas en una de ellas y el nombre se te sube a la garganta con la sopa. Lo dejas ahí. No lo tragas ni lo dices.",
@@ -711,7 +712,7 @@ window.PARTES=[
     "txt": [
      "Al fondo de una galería ancha, donde el techo sube lo suficiente para estirar los brazos, hay un hombre moviéndose.",
      "Lo primero que piensas es que no se mueve. Está de pie, con los brazos a los lados, y luego, sin que lo hayas visto empezar, las dos manos están a la altura del ombligo, con las palmas hacia arriba, como sosteniendo un cuenco. Luego el cuenco sube. Despacio, sin que se le muevan los hombros, hasta la cara. Luego se vuelve: las palmas miran al techo y los brazos empujan hacia arriba una tapa invisible, y los talones, que no sabías que podían, se despegan del suelo un dedo.",
-     "Es hombre de sesenta años o de cuarenta con mala vida; no lo sabrías decir. No te mira. Tampoco mira a nadie.",
+     "Es un hombre de sesenta años o de cuarenta con mala vida; no lo sabrías decir. No te mira. Tampoco mira a nadie.",
      "—Es el que enseña —dice Lin—. Nadie sabe cómo se llama. Él tampoco lo ha dicho. Se limita a enseñar ocho cosas y a corregir cuando se lo pides.",
      "Cuando termina la pieza, la deshace con la misma lentitud con que la hizo, y entonces te mira, y es una mirada normal, de alguien que no ha estado en ningún sitio especial.",
      "—Es una cosa pequeña —dice—. Ocho piezas. Cada una dura lo que dura. Se hacen al setenta por ciento. Es decir, a menos de lo que te cabe. Si te duele, vas demasiado lejos; si no notas nada, vas demasiado poco. Entre las dos, hay un sitio ancho.",
@@ -773,8 +774,8 @@ window.PARTES=[
      "Teo, ya con las botas en la mano, mira el suelo con desconfianza.",
      "—No se ha demostrado que los pies descalzos...",
      "—No se trata de demostrar. Se trata de pisar.",
-     "Los pies, dentro de las botas, llevan semanas olvidados. Te los quitas. Un tramo de grava es una sucesión de cuarenta pequeñas decisiones. Un tramo de barro es otra cosa: frío, que sube por el empeine como si tuviera ganas de seguir. Las tablas están tibias y sueltas. Cada pie, notas, pisa de manera distinta; el izquierdo busca el borde, el derecho se ancla al talón.",
-     "No es agradable. Tampoco es lo contrario."
+     "Los pies, dentro de las botas, llevan semanas olvidados. Miras el tramo entero: primero la grava, que será una sucesión de pequeñas decisiones; después el barro, de un frío que se adivina; después las tablas, sueltas. Cada pie, notas, tiene ya su opinión: el izquierdo busca el borde, el derecho se ancla al talón.",
+     "No apetece. Tampoco es lo contrario."
     ],
     "tam": "M",
     "ch": [
@@ -797,7 +798,7 @@ window.PARTES=[
    "p2_03b1": {
     "t": "La calle, sin mirar",
     "txt": [
-     "A los veinte pasos pisas algo que no es grava. Un frío en el arco del pie, limpio y breve, y luego el calor. Te sientas en una tabla. En el talón, un corte de dos dedos de largo, poco hondo, que sangra más de lo que merece.",
+     "Te quitas las botas y pisas. La grava obliga a ir despacio; el barro sube frío por el empeine, como si tuviera ganas de seguir. A los veinte pasos pisas algo que no es ni una cosa ni la otra. Un frío en el arco del pie, limpio y breve, y luego el calor. Te sientas en una tabla. En el arco, un corte de dos dedos de largo, poco hondo, que sangra más de lo que merece.",
      "Lin se agacha, lo mira sin prisa, y moja un trapo en el cubo de agua que tiene colgado.",
      "—Cristales —dice—. La gente rompe cosas y las deja. Pasa una vez al mes. Se aprende a mirar antes de pisar, que es lo mismo que decir que se aprende después.",
      "Te lo venda. Aprietas los dientes y notas que el dolor es pequeño y que, aun así, la mandíbula lo ha aprovechado para apretar más. Hoy no se camina. Teo se queda contigo y no apunta nada, o eso parece."
@@ -819,14 +820,14 @@ window.PARTES=[
      "Antes de quitarte las botas te agachas y miras. Con la linterna de Lin, que no pregunta por qué, el suelo se vuelve otra cosa: en un par de sitios, entre el barro, hay destellos pequeños. Un cristal verde, de botella. Otro, más fino, casi invisible, de lado.",
      "—Esos —dices.",
      "—Esos —confirma Lin, y los aparta con la punta del cepillo a un montón, sin añadir nada.",
-     "Pisas después. Cuarenta pasos de grava que, esta vez, son de verdad cuarenta, uno a uno, el peso yendo del talón al borde externo y de ahí a los dedos. No te han obligado a mirar; has mirado porque la pregunta de Lin del primer día, quién lo ha comprobado, también se aplica a un suelo. Teo, al final, se ha parado junto a un cristal que has dejado en su sitio y lo mira como se mira un compañero de trabajo."
+     "Pisas después. Cuarenta pasos de grava que, esta vez, son de verdad cuarenta, uno a uno, el peso yendo del talón al borde externo y de ahí a los dedos. No te han obligado a mirar; has mirado porque la pregunta de Lin del primer día, quién lo ha comprobado, también se aplica a un suelo. Teo, al final, se ha parado junto al montón de cristales y lo mira como se mira a un compañero de trabajo."
     ],
     "tam": "S",
     "e": {
      "raiz": 1
     },
     "pausa": {
-     "t": "Caminar descalzo en suelo seguro",
+     "t": "Pies descalzos en suelo seguro",
      "min": 5,
      "txt": "Solo sobre suelo que has mirado antes: hierba, tierra, madera, el suelo de casa. Pasos lentos, notando cada apoyo. Si hay algo cortante o te duele, para y ponte el calzado."
     },
@@ -948,7 +949,7 @@ window.PARTES=[
    "p2_04a": {
     "t": "Seguirle",
     "txt": [
-     "Durante tres días le cuentas lo que haces. Es fácil. Él pregunta con interés, anota en la cabeza, devuelve lo que dices con una frase mejor que la tuya. «Con quién has hablado hoy.» «¿Y eso te ha sentado bien?» «Yo no me fiaría de ella.»",
+     "Durante unos días le cuentas lo que haces. Es fácil. Él pregunta con interés, anota en la cabeza, devuelve lo que dices con una frase mejor que la tuya. «Con quién has hablado hoy.» «¿Y eso te ha sentado bien?» «Yo no me fiaría de ella.»",
      "Al tercer día dejas de contarle lo de Berta. Sin decidirlo. Al cuarto, lo de Lin. Notas que hablas menos con ellas para tener algo que contarle a él, y que lo que le cuentas se ha ido acercando a lo que él quería oír.",
      "Es una cosa pequeña. Es del tamaño de una piedrecita en un bolsillo roto."
     ],
@@ -1002,14 +1003,14 @@ window.PARTES=[
      "Se llama a sí mismo el Maestro, con mayúscula, y no se le ha oído decir otro nombre. Es un hombre alto, de sesenta años quizá, con la cara afeitada y una voz lenta y cálida, como un chocolate que se enfría. Ha traído algo que en las Galerías no hay: un método. Números. Cuadros. Una pizarra pequeña en la que va apuntando con tiza el número de respiraciones de cada seguidor en cada sesión, el estado de ánimo del uno al diez, el tiempo de cada práctica, la suma. Todo es medible. Todo se corrige.",
      "Se instala en la sala grande. Pone una hora: tres de la tarde. «Quien llegue a las tres, entra; quien no, no.» No dice qué se hace. Dice que se sabrá dentro.",
      "Teo no se lo cree. Lo dice. En la cena de la primera noche, con la libreta abierta sobre la mesa, le pregunta a uno de los seguidores qué estudios respaldan lo que hacen. El seguidor sonríe, mueve la cabeza con simpatía y responde: «Es que si preguntas así, es que todavía no estás dentro».",
-     "Teo lo anota. Pone *señal 1* y lo subraya.",
+     "Teo lo anota. Pone *señal 1* y lo subraya. En una pared de las Galerías hay una hoja con cuatro señales para reconocer a quien aísla; la primera es que no se puede preguntar.",
      "Al día siguiente, a las tres, Teo entra.",
      "No lo notas hasta que ves la libreta cerrada y la pizarra de tiza con su nombre escrito en una columna, un número al lado. Lo hace con ganas. Se le ve en los hombros, que han dejado de estar a la defensiva. El Maestro le pregunta algo bajo, y Teo contesta con una sinceridad que no le conocías, y el Maestro asiente, y le pone la mano en la nuca con cuidado. Teo cierra los ojos.",
      "Y lo entiendes sin que nadie te lo cuente. Teo, que lleva toda su vida pidiendo pruebas, ha encontrado a alguien que le da cifras. Cifras con las que se puede vivir. Un 7 hoy. Un 8 mañana. Después de tantos años de dudar de todo, alguien le ha dado un número que sube.",
-     "No es tonto. Es lo contrario. Es una persona que lleva mucho tiempo con hambre.",
+     "No es tonto. Es una persona que lleva mucho tiempo con hambre.",
      "Por la noche, al apagarse las lámparas, oyes en un pasillo la voz del Maestro:",
      "—Lo que te distrae te ata.",
-     "Una frase. Cuatro palabras. Tienes la mandíbula apretada y no sabes por qué."
+     "Una frase. Seis palabras. Tienes la mandíbula apretada y no sabes por qué."
     ],
     "tam": "L",
     "ch": [
@@ -1065,17 +1066,17 @@ window.PARTES=[
     "t": "Teo se va",
     "txt": [
      "Se va un jueves. Nadie lo detiene.",
-     "El Maestro baja las escaleras de raíces con sus tres seguidores y con Teo, que lleva la mochila a la espalda y la cara limpia de quien ha decidido algo. Se despide en la cocina de Berta, que le da un trozo de pan envuelto en un paño sin decir nada, y se despide de Tomasa, que no levanta la cabeza de la raíz. Se despide de Lin, que está de pie con el cepillo y que le dice:",
+     "El Maestro sube por la escalera de raíces con sus tres seguidores y con Teo, que lleva la mochila a la espalda y la cara limpia de quien ha decidido algo. Se despide en la cocina de Berta, que le da un trozo de pan envuelto en un paño sin decir nada, y se despide de Tomasa, la mujer que cuida las raíces, que no levanta la cabeza de la raíz. Se despide de Lin, que está de pie con el cepillo y que le dice:",
      "—Si vuelves, hay sopa.",
      "—Estoy bien, Lin.",
      "—Lo sé. Si vuelves, hay sopa.",
-     "A ti te encuentra en el pasillo de las lámparas. Te quita el reloj de la muñeca, el suyo, que llevaba puesto, y te lo pone en la mano. La correa está tibia.",
+     "A ti te encuentra en el pasillo de las lámparas. Se quita el reloj de la muñeca y te lo pone en la mano. La correa está tibia.",
      "—Ahí no se pueden llevar —dice—. Dicen que el tiempo es de los distraídos.",
      "—Teo.",
      "—Cuarenta segundos —dice. Y se encoge de hombros, y sonríe de una manera que no era la suya, una más ancha y más dócil. Hace un gesto con la mano, tardío, un adiós que parece más un saludo—. Cuídamelo.",
      "Se va. Su libreta, la azul y curvada, queda abierta sobre la mesa de la sala larga. Hay una página escrita. La reconoces, es suya, letra pequeña y apretada: *señal 1, señal 2, señal 3*, y debajo, sin tachar, *pero me siento bien*.",
      "El reloj te pesa en la mano. Lo cierras en el puño. En la oreja te queda la respiración de Lin, que no sabes si te acompaña o te espera.",
-     "Nadie sube la escalera. Lo que sube es el eco de los pasos, los suyos y de los otros, por las paredes, hasta que no queda nada."
+     "Nadie sube detrás. Lo que baja es el eco de los pasos, los suyos y de los otros, por las paredes, hasta que no queda nada."
     ],
     "tam": "M",
     "m": {
@@ -1177,7 +1178,7 @@ window.PARTES=[
        "",
        "**Lo que dijo Lin y no lleva color:** que se equivocó, y cómo.",
        "",
-       "*Pausas de esta parte, todas opcionales:* una pieza lenta de las ocho · caminar descalzo solo por suelo que se ha mirado antes · el pliegue de cadera.",
+       "*Pausas de esta parte, todas opcionales:* una pieza lenta de las ocho · pies descalzos solo por suelo que se ha mirado antes · el pliegue de cadera.",
        "",
        "Esto es una historia de estudio, no consejo médico. Si algo en ti duele de verdad, habla con alguien de confianza o con un profesional. En España: 112 y 024."
       ]
@@ -1209,10 +1210,10 @@ window.PARTES=[
      "Estáis en el tronco, a su altura media. No en el Claro: más alto, mucho más. Abajo, si te asomas, el suelo es una mancha verdosa y lejana, y el bosque con sus hojas colgadas parece una alfombra que alguien dejó sin terminar. Delante, a la espalda y por todos lados, corteza. Una pared gris y rugosa que sube hasta una niebla que no es niebla; es lo que hay arriba cuando uno no ha llegado.",
      "El camino es una repisa. Un reborde natural, de un metro de ancho, que da la vuelta al tronco en espiral, y en el que alguien, hace tanto tiempo que ya no se sabe quién, fue poniendo pasamanos de cuerda en los tramos peores. Hay que ir despacio. Lin va delante, con la escoba atada a la mochila y la linterna colgada del cinto.",
      "—Aquí no hay nada que barrer —dice, sin que se lo pregunte nadie—. Lo sé. Es el hábito.",
-     "Subes. Notas los muslos a los diez minutos, los gemelos a los veinte, y a la media hora algo distinto: la respiración, que ha bajado sola. Ya no va por el pecho. Cuando te das cuenta, la tienes en la barriga, llena y suave, una respiración que no es la tuya de hace un mes. Es cosa de las piezas, o de la subida, o de que no lleva nadie la cuenta. No lo comprobarás.",
+     "Subes. Notas los muslos a los diez minutos, los gemelos a los veinte, y a la media hora algo distinto: la respiración, que ha bajado sola. Ya no va por el pecho. Cuando te das cuenta, la tienes en la barriga, llena y suave, una respiración que no es la tuya de hace un mes. Es cosa de los días en las Galerías, o de la subida, o de que no lleva nadie la cuenta. No lo comprobarás.",
      "Hay agua. Lo oyes antes de verla: un sonido de cosa que cae, que baja por el tronco por alguna grieta, como si el árbol, además de respirar, sudara. En algunos tramos hay un hilo que cruza la repisa y que se salta de una zancada. En otros, un chorro del grosor de un brazo, helado, que hay que atravesar con una mano en la cuerda y los zapatos empapados.",
      "No estás pensando. Te das cuenta porque, de pronto, te asalta un pensamiento, lo primero en horas: *Teo habría anotado cuántos escalones*. Lo piensas con una nostalgia seca y exacta, como el hueco de un diente.",
-     "Sacas el reloj de la muñeca de Teo, que ahora llevas tú, y miras la hora. No es la hora lo que buscas. Cuentas el segundero y el árbol, que en algún lugar respira, y en cuarenta segundos él y tú volvéis a coincidir, y es una compañía estúpida y pequeña.",
+     "Miras el reloj de Teo, que ahora llevas tú en la muñeca. No es la hora lo que buscas. Cuentas el segundero y el árbol, que en algún lugar respira, y en cuarenta segundos él y tú volvéis a coincidir, y es una compañía estúpida y pequeña.",
      "Lin se vuelve en un recodo, sin preguntar nada.",
      "—Ya casi."
     ],
@@ -1229,7 +1230,7 @@ window.PARTES=[
     "txt": [
      "La repisa se ensancha hasta ser un patio. Es una terraza natural en el tronco, tan grande que cabría una iglesia, y por ella, desde arriba, bajan seis ríos.",
      "No son ríos grandes. Son arroyos, cada uno en su propio cauce tallado en la corteza, que cruzan la terraza de lado a lado y se despeñan por el borde. Pero es difícil verlos como arroyos, porque cada uno tiene carácter. Es lo primero que ves: que no se parecen.",
-     "El primero baja rápido y casi sin ruido, un hilo plateado y frío que nunca parece estar donde lo viste hace un instante. El segundo es rojizo, de barro, y hace espuma y chasquea, y despide un vapor tibio que huele a hierro. El tercero salta; es el más ruidoso, brilla, hace burbujas, y cada tanto, sin motivo, salpica hacia arriba. El cuarto se enreda: da vueltas sobre sí mismo, forma remolinos pequeños, y el mismo agua parece volver a pasar. El quinto es lento, ancho, de un gris liso, con un olor a lluvia de hace mucho. Y el sexto está al fondo, más allá de los otros, y no lo miras bien: es verde oscuro, sin espuma, tan quieto que parece una cosa pintada.",
+     "El primero baja rápido y casi sin ruido, un hilo plateado y frío que nunca parece estar donde lo viste hace un instante. El segundo es rojizo, de barro, y hace espuma y chasquea, y despide un vapor tibio que huele a hierro. El tercero salta; es el más ruidoso, brilla, hace burbujas, y cada tanto, sin motivo, salpica hacia arriba. El cuarto se enreda: da vueltas sobre sí mismo, forma remolinos pequeños, y la misma agua parece volver a pasar. El quinto es lento, ancho, de un gris liso, con un olor a lluvia de hace mucho. Y el sexto está al fondo, más allá de los otros, y no lo miras bien: es verde oscuro, sin espuma, tan quieto que parece una cosa pintada.",
      "Una barca vieja, atada con una cuerda a un poste, cabecea en el cauce del cuarto. Sobre una roca cercana hay un tablón clavado, con un mapa grabado a cuchillo. Seis ríos. Seis nombres. Debajo de cada uno, una palabra más pequeña y una estación.",
      "—Los ríos tienen nombres —dice Lin—. Y cada nombre se le pone a algo que se siente. Pero los nombres los puso gente. No el árbol.",
      "—¿Se puede cruzar cualquiera?",
@@ -1264,8 +1265,8 @@ window.PARTES=[
    "p3_02a": {
     "t": "El de la alegría inquieta",
     "txt": [
-     "Es el más agradable, y a mitad del cauce te haces desconfiado. Salta, te salpica, te hace reír con una risa corta. Las burbujas te explotan en las rodillas.",
-     "Pero no puedes parar quieto. Los pies quieren seguir, los ojos se van a otro lado, la lengua quiere decir una cosa más. Hay algo de prisa en esa alegría, algo que no se compra con ninguna risa, y que se parece mucho a no poder parar.",
+     "Es el más agradable, y a mitad del cauce empiezas a desconfiar. Salta, te salpica, te hace reír con una risa corta. Las burbujas te explotan en las rodillas.",
+     "Pero no puedes dejar de moverte. Los pies quieren seguir, los ojos se van a otro lado, la lengua quiere decir una cosa más. Hay algo de prisa en esa alegría, algo que no se compra con ninguna risa, y que se parece mucho a no poder parar.",
      "Llegas a la otra orilla con el corazón rápido, riéndote sin ganas de reír. Te sientas. Tardas un rato en volver a tu tamaño."
     ],
     "tam": "S",
@@ -1445,7 +1446,7 @@ window.PARTES=[
        "| Manzanilla | Infusión suave para el estómago y para el rato antes de dormir | Amarilla | Alergias en quien reacciona a otras compuestas (margarita, ambrosía) |",
        "| Valeriana | Se usa para dormir. Respaldo modesto, resultados mixtos | Amarilla | Somnolencia; no con alcohol ni con calmantes; consultar con un profesional |",
        "| Jengibre | Contra las náuseas, caliente | Verde (para náuseas leves) | Con anticoagulantes, consultar |",
-       "| Hipérico | Se dice que ayuda con el ánimo | Roja | **Interactúa con muchos medicamentos** (antidepresivos, anticonceptivos, anticoagulantes). Pregunta antes. |",
+       "| Hipérico | Para el ánimo bajo, leve o moderado. Estudios con resultados desiguales; no sustituye un tratamiento | Amarilla | **Interactúa con muchos medicamentos** (antidepresivos, anticonceptivos, anticoagulantes). Pregunta antes. |",
        "| «La que cura todo» | Lo que dice el que la vende | Negra | Todas |",
        "",
        "*Si tomas medicación, pregunta a un profesional antes de cualquier planta. Lo que aquí se cuenta no sustituye eso.*"
@@ -1491,9 +1492,9 @@ window.PARTES=[
    "p3_03d": {
     "t": "El puente que avisa",
     "txt": [
-     "Para pasar de la terraza a la repisa siguiente hay dos puentes. Los dos son de cuerda y tablas, y se cruzan sobre un hueco de la corteza que no ves el fondo. Uno está a la izquierda, junto a la mujer que tiende ropa. El otro, a la derecha, junto al hombre de la red. Los dos parecen igual de viejos.",
+     "Para pasar de la terraza a la repisa siguiente hay dos puentes. Los dos son de cuerda y tablas, y se cruzan sobre un hueco de la corteza al que no le ves el fondo. Uno está a la izquierda, junto a la mujer que tiende ropa. El otro, a la derecha, junto al hombre de la red. Los dos parecen igual de viejos.",
      "Te acercas al de la izquierda y pones el pie en la primera tabla. Antes de mover el otro, el estómago se te cierra. Es un gesto breve y brusco, como el de una mano que agarra una tela. Retiras el pie. Todavía no has pensado nada.",
-     "Te quedas quieto. Sientes el corazón, que ha ganado velocidad sin decirte nada. Ninguna razón: la tabla parece firme, la cuerda no cruje.",
+     "No te mueves. Sientes el corazón, que ha ganado velocidad sin decirte nada. Ninguna razón: la tabla parece firme, la cuerda no cruje.",
      "—Eso —dice una voz.",
      "Una anciana pequeña está sentada en el suelo, junto al poste del puente, tejiendo una cuerda. No la habías visto. Tiene las manos como raíces de jengibre.",
      "—No te he dicho nada. El estómago sabe cosas antes de que las sepas tú —dice—. Se lo he oído a quien sabe. Hay gente que hace estudios con eso, que miden lo que le pasa al cuerpo antes de que uno elija, y salen cosas curiosas: el cuerpo avisa. No siempre bien. Pero avisa.",
@@ -1505,7 +1506,7 @@ window.PARTES=[
      "Recuperas el equilibrio. Vuelves a la terraza por la misma tabla, esta vez mirando antes de cada paso. La anciana ha dejado de tejer.",
      "—Ahí lo tienes —dice—. El de la izquierda, tampoco era bueno. Seguramente le falta una tabla que no se ve. Y el de la derecha, que te daba calma, tenía una tabla suelta. Lo que sentías era verdad, pero no lo sabía todo.",
      "—Entonces ¿para qué me sirve?",
-     "—Para mirar. —Retoma la cuerda—. El cuerpo avisa, y vale la pena escucharlo. Pero sentirte tranquilo no prueba que estés bien. Y sentirte mal tampoco prueba que algo esté mal. Es información. Se pone en la balanza con lo demás. Con ojos, con preguntas, con quién lo ha comprobado.",
+     "—Para mirar. —Retoma la cuerda—. El cuerpo avisa, y vale la pena escucharlo. Pero sentirte en calma no prueba que estés bien. Y sentirte mal tampoco prueba que algo esté mal. Es información. Se pone en la balanza con lo demás. Con ojos, con preguntas, con quién lo ha comprobado.",
      "Mira el puente por un momento.",
      "—A mí me falló una vez el cuerpo. Estaba tranquilísima. Y me dejé llevar a una cosa de la que tardé años en salir. Estaba muy tranquila. Es lo peor.",
      "Te sientas junto a ella. No dices nada, y la anciana, para variar, tampoco. Después de un rato, empiezas a mirar los dos puentes como se miran dos cosas distintas, y no dos hechos."
@@ -1622,7 +1623,7 @@ window.PARTES=[
      "Vas hacia él. Con los pies. Sin que te pregunten.",
      "El río te llega a los tobillos y está templado. Un paso más. Es poca profundidad. Se ve el fondo, que es piedra lisa y sedimento y algo que brilla. Un paso. El pie se queda donde está.",
      "No es una piedra. Es otra cosa. Es que, de repente, no sabes qué haces aquí.",
-     "Notas el pecho. Es la primera vez que lo notas de esta forma: no como el nudo de la nuez, no como el peso de la tristeza del quinto río, sino como una puerta que, desde dentro, alguien sostiene con todo su cuerpo para que no se abra. Los brazos, cruzados sin querer. La mandíbula. El estómago, un puño. En el bolsillo, un teléfono muerto que pesa lo que pesaría un teléfono vivo con sesenta y tantas cosas por leer.",
+     "Notas el pecho. Es la primera vez que lo notas de esta forma: no como un nudo, no como un peso, sino como una puerta que, desde dentro, alguien sostiene con todo su cuerpo para que no se abra. Los brazos, cruzados sin querer. La mandíbula. El estómago, un puño. En el bolsillo, un teléfono muerto que pesa lo que pesaría un teléfono vivo con sesenta y tantas cosas por leer.",
      "Respiras alto. Respiras por la boca. Intentas pasar al otro lado con la pierna izquierda, y la pierna izquierda no va.",
      "—No hace falta —dice Lin, desde la repisa, sin acercarse.",
      "—Es un río.",
@@ -1710,11 +1711,11 @@ window.PARTES=[
        "",
        "**Mapa y territorio.** El mapa de los ríos (emoción, parte del cuerpo, estación) es una forma tradicional de ordenar lo que se siente. Sirve como mapa; mal usado, se toma por el cuerpo.",
        "",
-       "**Verde.** El cuerpo da señales antes de que pensemos y esas señales pueden entrar en una decisión. Beber agua y comer algo antes de darle nombre a un malestar: a menudo es eso.",
+       "**Verde.** Beber agua y comer algo antes de darle nombre a un malestar: a menudo es eso.",
        "",
-       "**Amarilla.** Nombrar con precisión una emoción y dónde se nota suele hacerla menos pesada. Hay respaldo, con estudios pequeños. Algunas infusiones suaves (manzanilla, jengibre) para malestares leves.",
+       "**Amarilla.** El cuerpo da señales antes de que pensemos, y esas señales pueden entrar en una decisión. Nombrar con precisión una emoción y dónde se nota suele hacerla menos pesada. Hay respaldo, con estudios pequeños. Algunas infusiones suaves (manzanilla, jengibre) para malestares leves. El hipérico, con resultados desiguales y muchas interacciones: nunca sin preguntar antes.",
        "",
-       "**Roja.** Que cada emoción «sea» un órgano concreto. Que una planta cure el ánimo (hipérico). **Sentirte tranquilo no prueba que estés bien; sentirte mal tampoco prueba que algo vaya mal.**",
+       "**Roja.** Que cada emoción «sea» un órgano concreto. Que una planta, sola, cure el ánimo. **Sentirte en calma no prueba que estés bien; sentirte mal tampoco prueba que algo vaya mal.**",
        "",
        "**Negra.** Una botella «que lo cura todo». Tomar plantas con medicación sin preguntar a un profesional. Quien vende el remedio universal rara vez enumera las precauciones.",
        "",
@@ -1750,7 +1751,7 @@ window.PARTES=[
     "txt": [
      "Lo último que se deja atrás es la niebla. Llevas días dentro de ella y no te habías dado cuenta, igual que no se nota el ruido de una nevera hasta que se apaga. Un recodo de la repisa, un tramo de cuerda más empinado que los otros, y de pronto el aire es otro: más ligero, que se te mete en el pecho con prisa y sale despacio.",
      "Sales a la Copa.",
-     "No es lo que imaginabas. Esperabas ramas, hojas; el árbol sigue sin hojas. Lo que hay es una meseta, un suelo ancho, ondulado, de corteza y musgo, que cabalga sobre las primeras ramas del tronco, tan gruesas que cada una es un camino. Entre ellas, huecos con viento. Y el viento: es lo primero que te recibe, de lado, con un puñado de frío que te quita el pelo de la frente.",
+     "No es lo que imaginabas. Esperabas ramas, hojas; aquí arriba el árbol sigue sin hojas. Lo que hay es una meseta, un suelo ancho, ondulado, de corteza y musgo, que cabalga sobre las primeras ramas del tronco, tan gruesas que cada una es un camino. Entre ellas, huecos con viento. Y el viento: es lo primero que te recibe, de lado, con un puñado de frío que te quita el pelo de la frente.",
      "Aquí no hay muros. Se ve el cielo. Tiene un color de casa vieja, un blanco sucio con una luz detrás, y debajo se extiende, enorme y sin bordes, el bosque con sus hojas colgando. Desde arriba parecen un tapiz de cobre. No se mueve ninguna, ni con este viento.",
      "Das tres pasos y el cuerpo se detiene.",
      "No ha sido un mareo. Ha sido una cosa más antigua, un frío en la planta de los pies y en la parte interna de los muslos, una advertencia de animal: *no más*. Te agachas sin pensarlo. Pones las manos en el suelo. Lo que quieres es agarrarte a algo que no se mueva, y el suelo es el único sitio que no se mueve.",
@@ -1822,7 +1823,7 @@ window.PARTES=[
     "pausa": {
      "t": "Atención sostenida",
      "min": 10,
-     "txt": "Sentado o de pie, ojos abiertos o cerrados. Observa la respiración, luego el cuerpo, luego los sonidos, luego los pensamientos que pasan, sin perseguirlos ni echarlos. Sin retener el aire ni forzarlo. Si algo se vuelve incómodo, abre los ojos y para."
+     "txt": "En una silla o de pie, ojos abiertos o cerrados. Observa la respiración, luego el cuerpo, luego los sonidos, luego los pensamientos que pasan, sin perseguirlos ni echarlos. Sin retener el aire ni forzarlo. Si algo se vuelve incómodo, abre los ojos y para."
     },
     "ch": [
      {
@@ -1834,7 +1835,7 @@ window.PARTES=[
    "p4_02b": {
     "t": "La laguna helada",
     "txt": [
-     "La segunda rama acaba en un hueco, y en el hueco hay una laguna del tamaño de un patio. El agua es negra y quieta y tiene una cáscara fina de hielo en los bordes. Aquí arriba, donde el aire es tibio, no debería haber hielo. Hay.",
+     "La segunda rama acaba en un hueco, y en el hueco hay una laguna del tamaño de un patio. El agua es negra y quieta y tiene una cáscara fina de hielo en los bordes. Ni siquiera con este viento debería haber hielo. Hay.",
      "Hay una figura en la orilla, de pie, con los brazos cruzados. Una persona delgada, envuelta en una manta, de la que apenas se le ven los ojos. Habla a un chico que se está desvistiendo.",
      "El chico tiene tu edad. Es la primera vez que lo ves. Va descalzo, con la piel de gallina, y tiembla de una manera que ya parece más de excitación que de frío.",
      "—Es muy sencillo —dice la figura, con una voz tranquila y firme—. Haces lo que te digo con la respiración. Muchas veces. Y luego entras. Dentro, el cuerpo hace el resto. Cuando salgas, no volverás a tener miedo.",
@@ -1900,9 +1901,11 @@ window.PARTES=[
      "El chico mete los pies, las rodillas, y de pronto lo ves quedarse quieto, con la boca abierta y los ojos sin foco, y caer de lado con un ruido corto, y el agua se lo traga hasta los hombros. No grita. Es lo peor. No hay un grito.",
      "Estás dentro antes de pensarlo. El frío es una cosa física, un golpe plano en el pecho que te vacía los pulmones de golpe. Lo agarras por debajo de las axilas. Pesa. Tiene la cabeza torcida. Los dientes no le castañetean: están apretados, la mandíbula rígida como un cepo. Tiras. Resbalas. El cuerpo no te responde como quieres, las manos no sienten, las piernas están lejos.",
      "Lin entra por el otro lado, con el delantal pegado al cuerpo, y entre los dos lo sacan.",
-     "Lo tumban de lado sobre la corteza. Respira. Tose. Respira. Tiene la piel gris y los labios amoratados y una expresión absoluta de no haber entendido nada. Le ponéis mantas, y la figura de la manta, que no se ha movido, se queda de pie con los brazos cruzados.",
+     "Lo tumbáis de lado sobre la corteza. Respira. Tose. Respira. Tiene la piel gris y los labios amoratados y una expresión absoluta de no haber entendido nada. Le ponéis mantas, y la figura de la manta, que no se ha movido, se queda de pie con los brazos cruzados.",
      "—Se ha desmayado —dice Lin, sin mirarla—. Se desmaya la gente. Pasa. Y a veces, si nadie lo ve, se ahoga.",
      "El chico abre los ojos. Tarda un rato en saber dónde está. Lo primero que hace es mirarte las manos mojadas, que le han agarrado.",
+     "Lin manda a alguien de la rama vecina a buscar a un médico, y hasta que llega no deja que el chico se levante ni que se quede solo.",
+     "—Aunque diga que está bien —dice—. Sobre todo si lo dice.",
      "Tú tiemblas toda la tarde. Duermes mal. Dos días después sigues notándote los pulmones como bolsas de papel."
     ],
     "tam": "M",
@@ -1916,9 +1919,9 @@ window.PARTES=[
    "p4_02b3": {
     "t": "Mirar",
     "txt": [
-     "No te mueves. Algo en ti sabe que debería, y otra parte observa. Mira cómo el chico entra al agua, cómo da dos pasos más, cómo se detiene. Se queda mucho rato sin hacer nada y luego, con una lentitud extraña, se sienta en el hielo del borde.",
-     "No ha pasado nada grave. Lin se ha acercado a él y le habla sin que lo oigas. La figura de la manta se va por la rama con las manos en los bolsillos.",
-     "Tú sigues en el mismo sitio. Te das cuenta de que has contenido la respiración tanto rato que te duele el pecho. No ha pasado nada y sin embargo el cuerpo está agotado de haber estado, de la manera en que se está cuando uno no hace nada y todo se mueve."
+     "No te mueves. Algo en ti sabe que debería, y otra parte observa. El chico entra en el agua, da dos pasos, se detiene. Luego las rodillas se le doblan sin ruido, como si alguien hubiera cortado un hilo.",
+     "Es Lin la que entra. Lo saca por las axilas, con el delantal empapado, y lo tumba de lado en la corteza. El chico tose. Tiene los labios morados, y tarda mucho en saber dónde está. Alguien corre a buscar a un médico. La figura de la manta se va por la rama sin volverse.",
+     "Tú sigues en el mismo sitio. Te das cuenta de que has contenido la respiración tanto rato que te duele el pecho. No has hecho nada, y el cuerpo lo sabe. Esa noche, al cerrar los ojos, vuelves a ver las rodillas."
     ],
     "tam": "S",
     "ch": [
@@ -1933,7 +1936,7 @@ window.PARTES=[
     "txt": [
      "La tercera rama no lleva a ningún sitio: es un nido. Una concavidad grande, de corteza, forrada de lana vieja, donde una mujer joven duerme, o hace que duerme, con un cuaderno abierto sobre el pecho. Cuando te acercas abre un ojo.",
      "—Ocupa un hueco —dice—. Duérmete. No hace falta que sea bueno.",
-     "Hace calor en el nido. Lo huele todo a lana y a madera. Cierras los ojos y, cuando los abres, estás soñando.",
+     "Hace calor en el nido. Todo huele a lana y a madera. Cierras los ojos y, cuando los abres, estás soñando.",
      "Es un sueño de pasillos. Estás dentro del árbol, y desde dentro es una casa de anillos, círculos concéntricos de madera con un pasillo en cada uno. Hay luz. Sale de la propia madera, de unos nudos que brillan como lámparas. Andas por el pasillo y los anillos van estrechándose hasta un centro del tamaño de una habitación, y en la habitación hay una mesa larga, de cocina, con un teléfono encima que vibra. Se mueve en la madera como un insecto, una y otra vez, y tú intentas cogerlo y los dedos no responden, y cuando por fin lo tienes, no hay pantalla.",
      "Despiertas con la mano cerrada.",
      "La soñadora no te mira. Mira el techo.",
@@ -1963,7 +1966,7 @@ window.PARTES=[
     "t": "¿Quién observa?",
     "txt": [
      "La cuarta rama lleva a un saliente de roca. Allí hay una figura con la espalda a la niebla, sentada de frente al hueco, que ni te mira.",
-     "—Ahí no se entra solo —dice Lin, a tu lado. La voz no es la de siempre: va más baja y más cuidadosa—. Lo que hay aquí se hace con alguien delante. Conmigo, si me dejas. Si no, no.",
+     "—Ahí no se entra sin compañía —dice Lin, a tu lado. La voz no es la de siempre: va más baja y más cuidadosa—. Lo que hay aquí se hace con alguien delante. Conmigo, si me dejas. Si no, no.",
      "—¿Qué es?",
      "—Una pregunta. Una sola. —Hace una pausa—. Hay una cosa que debes saber antes: esto mueve cosas que uno cree firmes. Sobre quién eres y quién lleva el volante. Es una Mirada muy honrada, pero también la que más cuidado pide. A quien está de duelo, o muy hundido, o con ideas de hacerse daño, no se le hace. Se le acompaña de otra manera, con otra gente, con un profesional. Y a quien lo hace, tampoco se le deja solo. ¿Me entiendes?",
      "Asientes.",
@@ -2003,16 +2006,18 @@ window.PARTES=[
      "—Una sola pregunta. No hay que contestarla. Solo hay que mirar.",
      "Hay un viento flojo. Lin respira a tu lado de una manera que se oye.",
      "—¿Quién observa?",
-     "Al principio es un juego. Tú. Claro. Tú, que miras. Pero la figura no ha dicho «qué»; ha dicho «quién», y al mirar para encontrar a quien mira, lo que sale al paso es siempre otra cosa que se mira: la mandíbula, la respiración, una frase hecha, un recuerdo. Las vas viendo pasar como carros. Y detrás de todas, ninguna sala con ningún inquilino. Un lugar donde debería haber alguien y hay ruido de fondo.",
+     "Al principio es un juego. Tú. Claro. Tú, que miras. Pero la figura no ha dicho «qué»; ha dicho «quién», y al mirar para encontrar a quien mira, lo que sale al paso es siempre otra cosa que se mira: la mandíbula, la respiración, una frase hecha, un recuerdo. Las vas viendo pasar como carros. Y detrás de todas, hoy, no encuentras a nadie: solo ruido de fondo.",
      "Por un momento el suelo se te va. No mucho. Es como cuando, en un tren parado, el de al lado arranca y crees que eres tú.",
      "Abres los ojos. Lin ya está diciéndolo.",
      "—Tu pie izquierdo, apoyado. La roca amarilla de allí. El viento en tu oreja. Mis manos. El agua en una grieta, a tu derecha.",
-     "Cinco. Vuelves. Tiemblas un poco, no mucho. Cierras los ojos otra vez, porque ha llegado a ti, antes que el vértigo, una curiosidad extraña de saber qué hay.",
+     "Cinco. Vuelves. Tiemblas un poco, no mucho.",
+     "—Podemos dejarlo aquí —dice Lin—. Dejarlo también es hacerlo. ¿Quieres seguir?",
+     "Notas los pies. Notas la roca. Esperas a que las dos cosas estén quietas, y entonces dices que sí, un poco más. Lin no aparta los ojos de ti. Cierras los tuyos.",
      "Y entonces ves a alguien.",
      "No es el que mira. Es otro, más pequeño, que está en una especie de ventanilla, de mostrador, y que tiene una sola tarea: contestar. Alguien viene y pregunta, y él contesta con una frase que ya está hecha. Estoy bien. Ahora no puedo. Luego te llamo. Todo bien. Estoy bien.",
      "Lleva meses ahí. Tiene la cara cansada de quien lleva el turno de noche de toda una vida. No miente por maldad. Miente porque, si dejara de hacerlo, tendría que cerrar la ventanilla, y no sabe qué hay detrás.",
      "Lo ves con claridad, y eso es lo difícil. Contesta a una madre que llama los domingos. A un jefe. A un compañero de piso. A una voz de una amiga, que lleva diez meses preguntando lo mismo con distintas palabras. Y se contesta a sí mismo, sobre todo a sí mismo, cada mañana, delante del espejo del ascensor.",
-     "No hay nadie más. No hay un yo que mire detrás de ese. Hay un oficio.",
+     "Hoy no ves a nadie más. Ves un oficio.",
      "Abres los ojos. Lin tiene los suyos puestos en ti, quieta, con las manos abiertas. No dice nada. Hace tiempo que sabe que no hay que decir nada.",
      "Lloras, de un modo que no es de cine: sin ruido, con las lágrimas que bajan por los lados de la nariz y que no te molestas en secarte. No es pena. No sabes qué es. Pasa.",
      "—¿Vale? —dice, por fin.",
@@ -2054,7 +2059,7 @@ window.PARTES=[
      "Aparece de noche, que aquí arriba es cuando el cielo se vuelve más grande. La chaqueta es negra, cerrada hasta el cuello, con puntitos bordados de plata en los hombros que, cuando se mueve, hacen un dibujo. No lo has visto sonreír de lejos. Cuando llegas hasta él, ya lo ha hecho.",
      "—Has llegado alto —dice. Tiene la voz más lenta que otras veces, más cálida, de predicador que ha aprendido a bajar—. Casi nadie llega. Y justo aquí, que tienes el cielo entero, te falta una sola cosa. Ver.",
      "Señala hacia arriba. Hay estrellas, muchas, más de las que habías visto en la vida.",
-     "—No las estás viendo —dice—. Ves puntos. Las estrellas son otra cosa. Se pueden ver de verdad, por dentro, una noche entera sin dormir, mirando una llama, con la respiración que sabes. Entonces se ven. Se ve lo que hay detrás de ti mismo. Lo que lleva meses detrás.",
+     "—No las estás viendo —dice—. Ves puntos. Las estrellas son otra cosa. Se pueden ver de verdad, por dentro, una noche entera sin dormir, mirando una llama, con la respiración que sabes. Entonces se ven. Se ve lo que hay detrás de ti. Lo que lleva meses detrás.",
      "Te toca la sien con un dedo, un segundo. El dedo está frío.",
      "—Una sola noche. Y lo que huyes, lo ves. No tienes que aguantarlo más.",
      "No ha dicho nada que pueda salir mal. Y ha dicho justo lo que no podías oír sin que se te encogiera el estómago. *Lo que lleva meses detrás.* Esta vez ha acertado más que nunca.",
@@ -2124,7 +2129,7 @@ window.PARTES=[
     "txt": [
      "—Gracias —dices—. Esta noche duermo.",
      "Es una frase absurda. Sale sola. El hombre abre la boca, no tiene respuesta, y por un segundo ves en su cara a una persona sin chaqueta.",
-     "Duermes. Es lo mejor que hiciste en toda la semana."
+     "Duermes. Es lo mejor que has hecho en toda la semana."
     ],
     "tam": "S",
     "ch": [
@@ -2141,10 +2146,10 @@ window.PARTES=[
      "Vas hasta el borde sin nadie. No tienes miedo a caerte. Es raro: aquí, que es lo más alto, el vértigo ha desaparecido.",
      "Sacas el teléfono.",
      "No lo habías sacado desde que llegaste. Es un rectángulo negro, con un rasguño en una esquina que no recordabas, y la pantalla te devuelve un trozo de cielo y una cara. Estás a punto de no reconocerla. Es más delgada de lo que pensabas. Tiene la mandíbula apretada hasta en reposo.",
-     "Sin batería. Pero lo sabes todo lo que lleva dentro.",
-     "Lo sabes porque, antes de que se apagara, durante meses, las notificaciones llegaban y tú leías la primera línea sin abrir. Para no dejar rastro. Para que la otra persona no viera que lo habías leído, porque habrías tenido que contestar. «¿Comemos el jueves?» «Oye, ¿estás bien?» «No hace falta que me cuentes, dime solo que has llegado a casa.» «Estoy aquí, ¿vale?» «Te echo de menos, tonto» —o «tonta», o lo que Noa te llamara— y una vez, solo una, un mensaje en mayúsculas con un signo de interrogación: «¿HE HECHO ALGO?»",
+     "Sin batería. Pero sabes todo lo que lleva dentro.",
+     "Lo sabes porque, antes de que se apagara, durante meses, las notificaciones llegaban y tú leías la primera línea sin abrir. Para no dejar rastro. Para que la otra persona no viera que lo habías leído, porque habrías tenido que contestar. «¿Comemos el jueves?» «Oye, ¿estás bien?» «No hace falta que me cuentes, dime solo que has llegado a casa.» «Estoy aquí, ¿vale?» «Te echo de menos, idiota.» Y una vez, solo una, un mensaje en mayúsculas con un signo de interrogación: «¿HE HECHO ALGO?»",
      "Sesenta y uno. Sesenta y un mensajes de Noa, de la misma persona, que lleva desde los quince años a tu lado y que no te ha hecho nada. Diez meses.",
-     "Y tú, que a cada llamada y a cada mensaje contestabas lo mismo. *Estoy bien. Ahora no puedo. Luego te llamo.* Una frase que sonaba normal. Una frase que dices a todo el mundo. Una frase que, repetida, es una puerta cerrada con muy buenos modales.",
+     "Y tú, que las pocas veces que contestabas, contestabas lo mismo. *Estoy bien. Ahora no puedo. Luego te llamo.* Una frase que sonaba normal. Una frase que dices a todo el mundo. Una frase que, repetida, es una puerta cerrada con muy buenos modales.",
      "Seguías queriéndola. Contestarle de verdad habría sido parar, y parar era caerse.",
      "Por eso corrías. Por eso las mañanas de camisa planchada, los correos, los turnos, las citas que no eran citas, el móvil que no soltabas ni en el baño. Toda esa vorágine de la que has venido huyendo no era un sitio. Era una manera de no estar en casa cuando alguien llamara.",
      "Te da vergüenza y te da algo parecido a la altura. Aprietas el teléfono con las dos manos y no sabes si lo vas a tirar o lo vas a besar.",
@@ -2177,7 +2182,7 @@ window.PARTES=[
      "—¿Y?",
      "—Es más pequeño de lo que creía. Y más viejo.",
      "Lin hace un ruido con la garganta que no es de pregunta ni de respuesta.",
-     "—Eso suele pasar —dice—. Las cosas que uno evita se hacen enormes al esconderse. Pero ven aquí. No hace falta que lo mires solo."
+     "—Eso suele pasar —dice—. Las cosas que uno evita se hacen enormes al esconderse. Pero ven aquí. No hace falta que lo mires sin nadie al lado."
     ],
     "tam": "S",
     "ch": [
@@ -2207,7 +2212,7 @@ window.PARTES=[
     "t": "Cuarenta y un segundos",
     "txt": [
      "Miras el reloj de Teo. Son las seis de la tarde y un poco más. El árbol, abajo, empieza su inspiración. Cuentas con el segundero.",
-     "Uno. Dos. Cinco. A los doce, se te cuela el nombre. Lo dejas pasar. A los veinte, otra vez, y lo dejas pasar. A los treinta, no hay nada. Lo hay: el viento, el reloj, el pulso detrás de la oreja. A los treinta y cinco, ningún pensamiento. A los treinta y nueve, ninguno. A los cuarenta, el árbol empieza a bajar.",
+     "Uno. Dos. Cinco. A los doce, se te cuela el nombre. Lo dejas pasar. A los veinte, otra vez, y lo dejas pasar. A los treinta, no hay nada. Lo hay: el viento, el reloj, el pulso detrás de la oreja. A los treinta y cinco, ningún pensamiento. A los treinta y nueve, ninguno. A los cuarenta, el árbol termina de bajar.",
      "A los cuarenta y uno, nada.",
      "A los cuarenta y dos, tienes que llamarla.",
      "No lo piensas con esas palabras. Lo notas en el cuerpo, antes de pensarlo, en la mano derecha, que ha vuelto al bolsillo."
@@ -2228,9 +2233,9 @@ window.PARTES=[
       "q": [
        "**Cuaderno · Parte IV · La Copa**",
        "",
-       "**Verde.** La atención sostenida (observar la respiración, el cuerpo, los sonidos, los pensamientos, sin retener el aire) está bien estudiada como práctica suave y suele ayudar a notar y a descansar. Los desmayos y accidentes por respirar con fuerza antes de meterse en agua fría están documentados.",
+       "**Verde.** Los desmayos y accidentes por respirar con fuerza antes de meterse en agua fría están documentados.",
        "",
-       "**Amarilla.** Escribir los sueños sirve como material para pensar; suele ayudar a notar con qué se mueve uno por dentro.",
+       "**Amarilla.** La atención sostenida (observar la respiración, el cuerpo, los sonidos, los pensamientos, sin retener el aire) se ha estudiado bastante, con efectos modestos; suele ayudar a notar y a descansar. Escribir los sueños sirve como material para pensar; suele ayudar a notar con qué se mueve uno por dentro.",
        "",
        "**Roja.** Que los sueños predicen. Que a los diez años de sentarse aparecen luces o presencias. Que ver estrellas por dentro, una noche sin dormir, cure nada. El «yo» como proceso, sin nadie detrás: es una idea, no un resultado.",
        "",
@@ -2320,7 +2325,7 @@ window.PARTES=[
    "p5_02a": {
     "t": "Fuentes",
     "txt": [
-     "Sobre la puerta de la Biblioteca hay una frase grabada en piedra, en letras grandes y desgastadas. Las has leído al entrar sin leerlas. Ahora el del sello te las señala.",
+     "Sobre la puerta de la Biblioteca hay una frase grabada en piedra, en letras grandes y desgastadas. La has leído al entrar sin leerla. Ahora el del sello te las señala.",
      "—Esa. ¿Cuántas veces la has oído?",
      "*SOLO USAMOS UNA DÉCIMA PARTE DE LA MENTE.*",
      "—Muchas —dices—. Siempre. En todas partes.",
@@ -2383,9 +2388,9 @@ window.PARTES=[
     "t": "Quedarte con ella",
     "txt": [
      "Te quedas. No sabes hacer nada; eso es lo primero que te dices. Pero te sientas en el borde de la cama, a una distancia que no la agobie, y miras la pared de enfrente, con ella.",
-     "No le hablas de nada. Te preguntas, a ratos, si estás haciendo algo útil. Después te acuerdas de lo que dijo Lin en el Claro: *se mira contigo mientras eliges*. Aurora no elige nada. Pero que tú estés ahí, mirando la pared, cambia algo del aire, y a la tercera hora ya no se mueve tanto.",
-     "Cuando llega el hermano, que viene del Mercado con una sopa que nadie ha pedido, te toca en el hombro y no dice gracias. Te mira a los ojos. Lo dice con eso.",
-     "Esa noche, al irte, tienes las manos temblando. No de frío. Del mismo temblor leve de una cosa que ha pasado cerca. Recuerdas al chico de la laguna y entiendes, de repente, que esto es de lo que Lin hablaba cuando decía que algunas cosas no se hacen solo."
+     "No le hablas de nada. Te preguntas, a ratos, si estás haciendo algo útil. Después te acuerdas de Lin a quince metros del sexto río, sosteniéndote sin acercarse. Que tú estés ahí, mirando la pared, cambia algo del aire, y a la tercera hora ya no se mueve tanto.",
+     "Cuando llega el hermano, no viene solo: ha ido al Mercado a buscar a la médica, una mujer con la bata sin planchar que no dice buenas noches y se sienta donde estabas tú. Habla con Aurora a media voz, le toma el pulso y dice que esta misma noche tiene que verla quien sabe. El hermano te toca en el hombro y no dice gracias. Te mira a los ojos. Lo dice con eso.",
+     "Esa noche, al irte, tienes las manos temblando. No de frío. Del mismo temblor leve de una cosa que ha pasado cerca. Y entiendes, de repente, de qué hablaba Lin cuando dijo, en la Copa, que hay cosas que no se hacen sin nadie delante."
     ],
     "tam": "M",
     "ch": [
@@ -2402,7 +2407,7 @@ window.PARTES=[
      "—¿Qué ha tomado?",
      "—No ha tomado nada. Ha respirado.",
      "—Eso es tomar algo —dice, y coge un maletín—. Vamos.",
-     "En la Biblioteca habla con Aurora a media voz, con un orden que se nota ensayado: nombre, día, cuándo dormiste, qué ves. Le toma el pulso. Ni se asusta ni la trata como a un caso. A los diez minutos se vuelve hacia el hermano y le dice con claridad lo que hay que hacer: dormir, comer, no dejarla sola, y mañana a un sitio donde la vea quien sabe.",
+     "En la Biblioteca habla con Aurora a media voz, con un orden que se nota ensayado: nombre, día, cuándo dormiste, qué ves. Le toma el pulso. Ni se asusta ni la trata como a un caso. A los diez minutos se vuelve hacia el hermano y le dice con claridad lo que hay que hacer: no dejarla sola ni un momento, y esta misma noche a un sitio donde la vea quien sabe.",
      "—No es culpa suya —le dice—. Ni tuya. Pero esto no se arregla con voluntad.",
      "A la salida te para en la puerta.",
      "—Has hecho bien en venir a buscarme. A veces la gente se queda mirando.",
@@ -2499,7 +2504,7 @@ window.PARTES=[
       }
      },
      {
-      "l": "Darle el reloj y quedarte callado",
+      "l": "Darle el reloj sin decir nada",
       "to": "p5_03b",
       "m": {
        "teo": 1
@@ -2516,12 +2521,11 @@ window.PARTES=[
      "—Teo...",
      "—No lo sabía. Me enteré a las tres semanas. De pura casualidad. Yo allí tenía un 8 en la pizarra, ¿sabes? Un 8 de ánimo, que era la nota más alta de los últimos años. Y de pronto vi que ese 8 estaba hecho con lo que me quitaban.",
      "Se ríe de verdad esta vez, una risa corta y fea.",
-     "—Con números. Yo, con números. Y me lo tragué. Me lo tragué porque era la primera vez que alguien me daba uno que subía. Y cuando por fin pregunté «¿quién lo ha comprobado?», me dijeron lo de siempre: «Es que si preguntas así, todavía no estás dentro». Y esa noche, en el pasillo, oí la otra. «Lo que te distrae te ata.» —Se vuelve, y por primera vez la mira—. Era tu frase, Lin. Con tu voz.",
+     "—Con números. Yo, con números. Y me lo tragué. Me lo tragué porque era la primera vez que alguien me daba uno que subía. Y cuando por fin pregunté «¿quién lo ha comprobado?», me dijeron lo de siempre: «Es que si preguntas así, todavía no estás dentro». Y esa noche, en el pasillo, oí la otra. «Lo que te distrae te ata.» El Maestro decía que la había aprendido de un hombre de paso, y ese hombre, de una mujer que barría debajo de un árbol. —Se vuelve, y por primera vez la mira—. Era tu frase, Lin.",
      "Lin no se mueve. No baja la cabeza. Dice:",
      "—Lo sé. Se la dije a otro, hace cuarenta años.",
      "—Entonces ya has hablado de esto.",
      "—Con quien ha querido escuchar.",
-     "Teo te mira un segundo. Asiente.",
      "Teo asiente. No parece que tenga pensado perdonar nada. Tampoco parece que quiera hacerla pagar. Solo lo ha dicho, que es lo que le hacía falta.",
      "—He vuelto porque había sopa —dice, y por una vez no se sabe quién de los tres sonríe primero."
     ],
@@ -2552,7 +2556,7 @@ window.PARTES=[
     "t": "El hombre sin chaqueta",
     "txt": [
      "Está en el Mercado, al final de la tarde, cuando se recogen los toldos. De pie junto a un carro sin mercancía, con las manos en los bolsillos.",
-     "Al principio no lo reconoces. Es la camisa: una camisa blanca, corriente, con una mancha de grasa en el puño. Sin chaqueta. Sin brillo, sin botones dorados, sin estrellas bordadas. Es un hombre de unos cuarenta años con las ojeras hondas, un pelo que ya no está peinado, la cara ancha y de pronto muy cansada de una persona que ha ensayado mucho tiempo una sonrisa y que hoy, por lo que sea, no se la ha puesto.",
+     "Al principio no lo reconoces. Es la camisa: una camisa blanca, corriente, con una mancha de grasa en el puño. Sin chaqueta. Sin brillo, sin botones dorados, sin estrellas bordadas. Es un hombre de unos sesenta años con las ojeras hondas, un pelo que ya no está peinado, la cara ancha y de pronto muy cansada de una persona que ha ensayado mucho tiempo una sonrisa y que hoy, por lo que sea, no se la ha puesto.",
      "Se queda quieto cuando te ve. No sonríe. No dice nada. Es la primera vez que no habla primero.",
      "Lin ha salido de la Biblioteca. Se detiene a diez pasos. Y se oye, nítida, en el silencio del Mercado que se apaga, una sola palabra suya, dicha sin fuerza.",
      "—Mauro.",
@@ -2577,7 +2581,17 @@ window.PARTES=[
     "ch": [
      {
       "l": "Acusarlo",
-      "to": "p5_04a"
+      "to": "p5_04a",
+      "no": {
+       "atajo": 1
+      }
+     },
+     {
+      "l": "Acusarlo",
+      "to": "p5_04d",
+      "si": {
+       "atajo": 1
+      }
      },
      {
       "l": "Escucharlo",
@@ -2600,7 +2614,7 @@ window.PARTES=[
     "txt": [
      "—Casi me haces daño —dices.",
      "No era lo que pensabas decir. Sale con una fuerza de la que no sabías.",
-     "—Me dijiste lo de mi mandíbula y casi te creo. Diez meses de no estar, y tú, con tu chaqueta, ofreciéndome un día. Un día. ¿Cuántos otros hay como yo?",
+     "—Me dijiste lo de mi mandíbula y casi te creo. Diez meses de no estar, y tú, con tu chaqueta, ofreciéndome arreglarlo en tres tardes. Tres. ¿Cuántos otros hay como yo?",
      "Mauro no se defiende. Lo mira Lin. Lo mira el viento. Te mira él, con un tipo de atención que no tenías registrada en su repertorio.",
      "—Muchos —dice—. No sé cuántos. Debería saberlo.",
      "—¿Y por qué lo haces?",
@@ -2609,6 +2623,26 @@ window.PARTES=[
      "—Aceptado —dice Mauro, sin que le hayas pedido ninguna aceptación, y se queda."
     ],
     "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_05"
+     }
+    ]
+   },
+   "p5_04d": {
+    "t": "Lo que aceptaste",
+    "txt": [
+     "—Me hiciste daño —dices.",
+     "No era lo que pensabas decir. Sale con una fuerza de la que no sabías.",
+     "—Me dijiste lo que quería oír y te dije que sí. Y después, cuando no servía, pensé que era culpa mía. Que no lo había hecho bien.",
+     "Mauro no se defiende. Te mira con un tipo de atención que no tenías registrada en su repertorio.",
+     "—Eso también te lo vendí —dice—. Va incluido. Si funciona, es el método; si no, eres tú.",
+     "—Fui yo quien dijo que sí.",
+     "—Dijiste que sí a lo que te conté. Lo que no te conté es cosa mía.",
+     "Te quedas sin nada más que decir. No hay alivio, ni triunfo. Pero algo que llevabas encima desde aquel día ya no lo llevas entero: una parte se ha quedado ahí, en el suelo del Mercado, delante de él."
+    ],
+    "tam": "S",
     "ch": [
      {
       "l": "Seguir",
@@ -2659,8 +2693,9 @@ window.PARTES=[
      "*Luego te llamo.*",
      "Cuentas. No las veces, que son muchas. Cuentas lo que había detrás.",
      "Detrás había una idea pequeña y eficaz, tan cómoda que durante diez meses te sirvió de suelo: *mientras no pare, no he elegido nada*. Mientras fueras deprisa, ninguna de las cosas que no hacías era una decisión tuya. No contestar a Noa no era dejar de contestar; era no tener tiempo. No tener tiempo no es culpa de nadie. Es una forma de no haber hecho nada, que es la única inocencia que quedaba a mano.",
-     "Y debajo de ésa, otra, más vieja, y de ésa no sabes más: que si paras, no habrá nadie.",
-     "Te acuerdas del mensaje cuarenta y siete. Lo recuerdas entero, aunque solo leíste la primera línea. Noa te decía que se había mudado de ciudad, que había aceptado el trabajo, que ya te lo había contado, por si habías olvidado, y que ahora estaba a seiscientos kilómetros. *Por si te apetece escribirme. Por si no. Sigo siendo la misma.* La primera línea era *Por si te apetece escribirme*. El resto no lo leíste. Lo sabes porque llega ahora, de golpe, con una nitidez que es más cruel que si lo hubieras leído entonces.",
+     "Y debajo de esa, otra, más vieja, y de esa no sabes más: que si paras, no habrá nadie.",
+     "Te acuerdas del mensaje cuarenta y siete. Solo leíste la primera línea, sin abrirlo: *Sé que no contestas, y no pasa nada, solo quiero que lo sepas.* Había más. Noa quería contarte algo, y tú viste que quería, y dejaste el teléfono boca abajo.",
+     "No sabes qué era. Llevas meses sin saberlo, y esta noche no saberlo es más cruel que cualquier cosa que pudiera poner.",
      "Durante diez meses has estado diciendo que no podías. Y podías. Es esa la mentira. La que sostenía todo lo demás. No «estoy bien». *No puedo.*",
      "El árbol, debajo, empieza su respiración. Cuentas sin contar.",
      "Cuando te acuestas, tienes la mejilla húmeda y no recuerdas haber llorado. Te sorprende la limpieza que deja, parecida a la de haber puesto por fin una cosa en el suelo."
@@ -2701,9 +2736,9 @@ window.PARTES=[
        "**Cuaderno · Parte V · La Biblioteca y el Mercado**",
        "*Las cuatro piedras de todo lo dicho hasta aquí.*",
        "",
-       "**Verde.** Preguntar quién lo dice, quién lo ha comprobado y quién gana si lo crees. Una muestra pequeña, sin comparación y contada solo por quien se quedó, casi no demuestra nada. Una frase repetida muchas veces no por eso tiene fuente. Respirar de forma muy intensa en grupo y a oscuras puede, en algunas personas, provocar crisis serias; lo documentan los servicios de salud.",
+       "**Verde.** Preguntar quién lo dice, quién lo ha comprobado y quién gana si lo crees. Una muestra pequeña, sin comparación y contada solo por quien se quedó, casi no demuestra nada. Una frase repetida muchas veces no por eso tiene fuente. Respirar de forma muy intensa en grupo y a oscuras puede, en algunas personas, provocar crisis serias. Cuando alguien no duerme y no reconoce a la gente, se avisa a quien sabe: una médica, un servicio de urgencias.",
        "",
-       "**Amarilla.** La duda sirve para que no te engañen, no para no dejarte querer. Avisar a quien sabe (una médica, un servicio de urgencias) cuando alguien no duerme y no reconoce a la gente.",
+       "**Amarilla.** La duda sirve para que no te engañen, no para no dejarte querer.",
        "",
        "**Roja.** Que una flor dé visiones, que un número que sube pruebe que algo funciona, que alguien con un método hermoso no pueda hacer daño.",
        "",
@@ -2897,7 +2932,7 @@ window.PARTES=[
    "p6_02c": {
     "t": "Seis semanas",
     "txt": [
-     "Las seis semanas empiezan sin que nadie las llame así, un día en que te levantas antes que el sol y sales a la puerta de la casa baja que te han dado, entre hojas que caen, y haces una pieza, la que te acuerdas, y luego otra, y notas que los pies se asientan en un suelo que ahora es de hojas blandas y no de corteza; y esa es la primera semana, que pasa en una sucesión de desayunos de pan duro y de cuencos de agua caliente, de los pasos hasta la fuente, de estar de pie un rato antes de comer con la mirada suave sobre una brizna de algo, de contar sin contar la respiración mientras vas a por leña, de perder la cuenta y volver, sin ceremonia, porque lo hacen todos los que viven allí y nadie lo llama práctica; y la segunda semana trae un día de lluvia que dura cuatro, y que pasas dentro, con Teo al otro lado de la mesa, que ya no escribe pero lleva en el bolsillo una piedrecita de Lin que se pasa de dedo en dedo mientras escucha, y con Mauro, que ha llegado por fin a un sitio donde barrer el lado norte y lo barre con tanto celo que hay que decirle que las hojas, de todos modos, van a seguir cayendo; en la tercera semana el cuerpo empieza a hacer cosas por su cuenta, a avisarte antes que tú, a pedirte agua antes de la sed, a doblarse por la ingle sin que lo pienses, y descubres que las rodillas se aflojan solas cuando oyes pasos detrás de ti, y que la mandíbula, que tú creías de piedra, ha ido cediendo sin pedir permiso un milímetro cada día, como un hielo que no sabe si es primavera, hasta que una mañana te despiertas con la boca ligeramente abierta, de una manera que no es de dormir sino de estar; y en la cuarta semana la tristeza vuelve, de golpe, una tarde, sin motivo, y la dejas estar, la nombras, le buscas el sitio en el cuerpo, que es el pecho, arriba, por las clavículas, y lloras media hora y luego te lavas la cara y sigues con la leña, y esto, que parece poco, es lo que te cambia el modo de pasar los días; la quinta semana es la del hambre, que no es de comida, y la de la risa, que no es de nada, y la de las noches enteras, de las que despiertas con los pies calientes; y la sexta no la cuentas porque no ocurre nada, o ocurre todo, unas mañanas de sol bajo entre los troncos con la sensación de que alguien ha abierto una ventana en una habitación que habías cerrado hace tanto que se te había olvidado que tenía ventanas, y de que has ocupado por fin el sitio que ocupas, ni un centímetro de más."
+     "Las seis semanas empiezan sin que nadie las llame así, un día en que te levantas antes que el sol y sales a la puerta de la casa baja que te han dado, entre hojas que caen, y haces un movimiento lento, el primero que te sale, y luego otro, y notas que los pies se asientan en un suelo que ahora es de hojas blandas y no de corteza; y esa es la primera semana, que pasa en una sucesión de desayunos de pan duro y de cuencos de agua caliente, de los pasos hasta la fuente, de estar de pie un rato antes de comer con la mirada suave sobre una brizna de algo, de contar sin contar la respiración mientras vas a por leña, de perder la cuenta y volver, sin ceremonia, porque lo hacen todos los que viven allí y nadie lo llama práctica; y la segunda semana trae un día de lluvia que dura cuatro, y que pasas dentro, con Teo al otro lado de la mesa, que ya no escribe pero lleva en el bolsillo una piedrecita de Lin que se pasa de dedo en dedo mientras escucha, y con Mauro al otro lado del cristal, que cada mañana se queda un rato de pie junto a la fuente, sin pedir nada y sin que nadie le diga que se vaya; en la tercera semana el cuerpo empieza a hacer cosas por su cuenta, a avisarte antes que tú, a pedirte agua antes de la sed, a doblarse por donde toca sin que lo pienses, y descubres que las rodillas se aflojan solas cuando oyes pasos detrás de ti, y que la mandíbula, que tú creías de piedra, ha ido cediendo sin pedir permiso un milímetro cada día, como un hielo que no sabe si es primavera, hasta que una mañana te despiertas con la boca ligeramente abierta, de una manera que no es de dormir sino de estar; y en la cuarta semana la tristeza vuelve, de golpe, una tarde, sin motivo, y la dejas estar, la nombras, le buscas el sitio en el cuerpo, que es el pecho, arriba, por las clavículas, y lloras media hora y luego te lavas la cara y sigues con la leña, y esto, que parece poco, es lo que te cambia el modo de pasar los días; la quinta semana es la del hambre, que no es de comida, y la de la risa, que no es de nada, y la de las noches enteras, de las que despiertas con los pies calientes; y la sexta no la cuentas porque no ocurre nada, o ocurre todo, unas mañanas de sol bajo entre los troncos con la sensación de que alguien ha abierto una ventana en una habitación que habías cerrado hace tanto que se te había olvidado que tenía ventanas, y de que has ocupado por fin el sitio que ocupas, ni un centímetro de más."
     ],
     "tam": "L",
     "e": {
@@ -2916,7 +2951,7 @@ window.PARTES=[
     "txt": [
      "A la puerta de tu casa baja, en el hueco entre el umbral y el camino, crece una planta que has pisado cuarenta veces. Hojas anchas, con nervios paralelos, una espiga fina que sale del centro. No sabes cómo se llama. Es lo que más te sorprende: que lo que has visto cada día no tiene nombre para ti.",
      "Una mujer pasa con un cesto. Ve cómo la miras.",
-     "—Llantén —dice, sin parar—. Si te cortas, lo machacas y se lo pones. Dicen. Amarilla. Se la tiene cariño.",
+     "—Llantén —dice, sin parar—. Si te cortas, lo machacas y se lo pones. Dicen. Amarilla. Se le tiene cariño.",
      "Y sigue. Es la Mirada de la Devolución, aunque no se presenta. Más tarde te enteras: no se dedica a nada, vive en una casa vecina y de vez en cuando recuerda a los recién llegados cómo se llama lo que pisan.",
      "Esa tarde te lo aprendes. Llantén. Lo dices dos veces en voz alta y notas, raro, que se te ablanda la lengua con la palabra. Cuando te cruzas con la planta, tienes algo que decirle, no ya una cosa que pisar.",
      "Más tarde coges un cuenco de agua y la riegas, a mano, un poco. Parece tonto, y es tonto, y a la vez se te asienta algo en el pecho, una especie de saldo que se equilibra por un momento.",
@@ -2951,6 +2986,89 @@ window.PARTES=[
      "Lin lleva un buen rato apoyada en una pared, mirando las hojas caer. Se coge el borde del delantal con dos dedos.",
      "—El lado norte —dice—. Ya está medio barrido. Y por la tarde me enseñas cómo has aprendido a hacerlo tan mal.",
      "No hay perdón. No hay absolución. Mauro baja la cabeza, y se va con la escoba por el camino, y barre."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p6_03a",
+      "si": {
+       "mdormir": 1
+      }
+     },
+     {
+      "l": "Seguir",
+      "to": "p6_03b",
+      "si": {
+       "mcalmar": 1
+      },
+      "no": {
+       "mdormir": 1
+      }
+     },
+     {
+      "l": "Seguir",
+      "to": "p6_03c",
+      "no": [
+       {
+        "mdormir": 1
+       },
+       {
+        "mcalmar": 1
+       }
+      ]
+     }
+    ]
+   },
+   "p6_03a": {
+    "t": "Para dormir",
+    "txt": [
+     "—Viniste para dormir —dice Lin, cuando de Mauro ya solo queda el ruido de la escoba—. Me acuerdo.",
+     "—Sí.",
+     "—¿Y?",
+     "Haces la cuenta. Anoche. La anterior. Las que no, que también las hubo.",
+     "—Duermo. Casi siempre.",
+     "—Casi siempre está bien —dice Lin—. Si me dices siempre, te saco la roja.",
+     "No añades que lo que no te dejaba dormir tenía nombre. Lin tampoco lo pregunta."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p6_04"
+     }
+    ]
+   },
+   "p6_03b": {
+    "t": "Para calmarte",
+    "txt": [
+     "—Viniste para calmarte —dice Lin, cuando de Mauro ya solo queda el ruido de la escoba—. Me acuerdo.",
+     "—No sé si lo he conseguido.",
+     "—¿Qué notas?",
+     "Buscas. Las rodillas, flojas. La mandíbula, en su sitio. Y debajo, una cosa que no está en calma y que ya no te hace correr.",
+     "—Que no se ha ido —dices—. Y que me puedo quedar.",
+     "Lin asiente despacio.",
+     "—Eso dura más."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p6_04"
+     }
+    ]
+   },
+   "p6_03c": {
+    "t": "Por curiosidad",
+    "txt": [
+     "—Dijiste que venías por curiosidad —dice Lin, cuando de Mauro ya solo queda el ruido de la escoba—. Me acuerdo.",
+     "—No era verdad.",
+     "—Ya. —Lo dice sin reproche—. ¿Y ahora?",
+     "Una hoja cae entre las dos sombras. La miras hasta que toca el suelo.",
+     "—Ahora sí.",
+     "—¿De qué?",
+     "—De lo que me van a contestar.",
+     "No dices quién. Lin mira hacia tu bolsillo, un segundo, y luego hacia otro lado."
     ],
     "tam": "S",
     "ch": [
@@ -3062,7 +3180,7 @@ window.PARTES=[
      "Después lo miras.",
      "Sesenta y un mensajes. Y once más, que no estaban. No tienes cobertura: lo que ves es lo que había llegado antes de apagarse. Aun así, entre los once, la fecha de ayer. No sabes cómo. Quizá un rastro del árbol, quizá un fallo. No lo investigas.",
      "Abres el cuarenta y siete. Lo lees entero.",
-     "*Se que no contestas, y no pasa nada, solo quiero que lo sepas: me voy a otra ciudad. Me han dado el trabajo. Estoy un poco asustada y un poco contenta, y quería contártelo a ti porque a ti siempre te cuento las cosas antes que a nadie. Por si te apetece escribirme. Por si no. Sigo siendo la misma.*",
+     "*Sé que no contestas, y no pasa nada, solo quiero que lo sepas: me voy a otra ciudad, a seiscientos kilómetros. Me han dado el trabajo. Estoy un poco asustada y un poco contenta, y quería contártelo a ti porque a ti siempre te cuento las cosas antes que a nadie. Por si te apetece escribirme. Por si no. Sigo siendo la misma.*",
      "Lo lees una vez. Lo lees otra. Notas el pecho. Lo notas, sin más: no te dices nada acerca de lo que es.",
      "Después escribes."
     ],
@@ -3106,17 +3224,17 @@ window.PARTES=[
        "",
        "**Apéndice de verdad.** Lo que se ha dicho en el libro, con su piedra.",
        "",
-       "**Verde.** Respirar despacio y sin forzar por la nariz suele aflojar el cuerpo. Los síntomas que da la respiración forzada (mareo, hormigueo, desmayo) no son «señal de que funciona»: son señal de que el cuerpo está pasando un mal rato. Las señales de un maestro que aísla (no dejar preguntar; apartar de quien te quiere; culpar siempre al alumno; secreto) son reconocibles y se pueden nombrar. Una muestra pequeña, sin comparación, no demuestra casi nada.",
+       "**Verde.** Los síntomas que da la respiración forzada (mareo, hormigueo, desmayo) no son «señal de que funciona»: son señal de que el cuerpo está pasando un mal rato. Las señales de un maestro que aísla (no dejar preguntar; apartar de quien te quiere; culpar siempre al alumno; secreto) son reconocibles y se pueden nombrar. Una muestra pequeña, sin comparación, no demuestra casi nada.",
        "",
-       "**Amarilla.** Movimiento lento al setenta por ciento, sin dolor. Nombrar con detalle lo que se siente. Atención sostenida sin retener el aire. Escribir los sueños. Agradecer y devolver. El cuerpo avisa, aunque tranquilo no es sinónimo de bien.",
+       "**Amarilla.** Respirar despacio y sin forzar por la nariz suele aflojar el cuerpo. Movimiento lento al setenta por ciento, sin dolor. Nombrar con detalle lo que se siente. Atención sostenida sin retener el aire. Escribir los sueños. Agradecer y devolver. El cuerpo avisa, aunque estar en calma no es sinónimo de estar bien.",
        "",
-       "**Roja.** Que el árbol espere o escuche. Que los sueños predigan. Que haya órganos en las emociones, y que una planta cure el ánimo. Que una flor dé visiones. Que devolver dé poderes.",
+       "**Roja.** Que el árbol espere o escuche. Que los sueños predigan. Que cada emoción sea un órgano, y que una planta, sola, cure el ánimo. Que una flor dé visiones. Que devolver dé poderes.",
        "",
        "**Negra.** La respiración forzada hasta el hormigueo. El frío extremo con respiración intensa. Una noche sin dormir mirando una llama. El ejercicio del «yo» en solitario y con duelo o hundimiento. Un círculo intenso sin quien sepa cuidar. Cualquier cosa que te pida cortar con quien te quiere.",
        "",
        "**Sin color:** lo que se escribe una noche, en un teléfono que acaba de encenderse.",
        "",
-       "*Cuatro preguntas, tres de Lin y una suya:* quién lo dice · quién lo ha comprobado · quién gana si lo crees · quién te está esperando.",
+       "*Las tres preguntas de Lin, y una cuarta:* quién lo dice · quién lo ha comprobado · quién gana si lo crees · quién te está esperando.",
        "",
        "Esto es una historia de estudio, no consejo médico. Si algo en ti duele de verdad, habla con alguien de confianza o con un profesional. En España: **112** (urgencias) y **024** (conducta suicida, 24 horas, gratuito)."
       ]
@@ -3145,7 +3263,7 @@ window.PARTES=[
    "p6_fB": {
     "t": "Por dentro",
     "txt": [
-     "Cierras los ojos y el tronco, que de fuera es una pared, se abre por dentro. No hay nada que ver y lo ves. Anillos, uno dentro de otro, el pasillo tibio de tu sueño, las lámparas de los nudos. No hay mesa. No hay teléfono. No hay nadie esperando, y no es un vacío: es una sala sin deuda.",
+     "Cierras los ojos y el tronco, que de fuera es una pared, se abre por dentro. No hay nada que ver y lo ves. Anillos, uno dentro de otro, un pasillo tibio en cada uno, nudos que alumbran como lámparas. No hay mesa. No hay teléfono. No hay nadie esperando, y no es un vacío: es una sala sin deuda.",
      "Entiendes, sin palabras, que el árbol jamás esperó. Que era quien lo miraba, desde abajo, con la cabeza echada hacia atrás, quien esperaba que dejara de ser una pared.",
      "Cuando lo dejas de buscar, respira.",
      "Cuentas. Uno. Dos. Pierdes la cuenta.",
@@ -3157,7 +3275,7 @@ window.PARTES=[
    "p6_fC": {
     "t": "Un nombre",
     "txt": [
-     "Al pie del tronco, entre dos raíces, donde ayer no había nada, crece una planta de hojas anchas con una espiga fina en el centro. Te agachas. Dices su nombre en voz baja, y no te contesta, claro, y el suelo, de todas maneras, parece un poco más tuyo.",
+     "Al pie del tronco, entre dos raíces, donde ayer no había nada, crece una planta de hojas anchas con una espiga fina en el centro. Te agachas. Dices un nombre en voz baja, el suyo o el que te sale, y no te contesta, claro, y el suelo, de todas maneras, parece un poco más tuyo.",
      "Hay un valle detrás de ti. Teo, con una carta a medio escribir. Berta, con sus lentejas. Tomasa, con una raíz. Un hombre barriendo el lado norte de algo. Una mujer a seiscientos kilómetros, con un teléfono boca abajo sobre una mesa.",
      "No los nombras. No hace falta: están.",
      "El árbol respira.",
@@ -3193,35 +3311,35 @@ window.PARTES=[
       "to": "p6_fA",
       "si": {
        "raiz": 3,
-       "aliento": 2
+       "aliento": 3
       }
      },
      {
       "l": "Seguir mirando",
       "to": "p6_fB",
       "si": {
-       "criterio": 8,
-       "atencion": 6
+       "criterio": 10,
+       "atencion": 8
       },
       "no": {
        "raiz": 3,
-       "aliento": 2
+       "aliento": 3
       }
      },
      {
       "l": "Seguir mirando",
       "to": "p6_fC",
       "si": {
-       "relacion": 4
+       "relacion": 6
       },
       "no": [
        {
         "raiz": 3,
-        "aliento": 2
+        "aliento": 3
        },
        {
-        "criterio": 8,
-        "atencion": 6
+        "criterio": 10,
+        "atencion": 8
        }
       ]
      },
@@ -3231,14 +3349,14 @@ window.PARTES=[
       "no": [
        {
         "raiz": 3,
-        "aliento": 2
+        "aliento": 3
        },
        {
-        "criterio": 8,
-        "atencion": 6
+        "criterio": 10,
+        "atencion": 8
        },
        {
-        "relacion": 4
+        "relacion": 6
        }
       ]
      }

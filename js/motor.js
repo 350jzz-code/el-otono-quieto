@@ -5,6 +5,10 @@ const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
 const app=document.getElementById("app");
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>");
+const cita=q=>{ // líneas de una cita; las que empiezan por «|» forman una tabla
+  let h="",f=[];const cierra=()=>{if(!f.length)return;const c=f.filter(l=>!/^\|[\s|:-]+\|$/.test(l)).map(l=>l.replace(/^\||\|$/g,"").split("|").map(x=>fmt(x.trim())));
+    h+=`<div class="tabla"><table><thead><tr>${c[0].map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${c.slice(1).map(l=>`<tr>${l.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;f=[]};
+  q.forEach(l=>{if(l.startsWith("|"))f.push(l);else{cierra();h+=fmt(l)+"<br>"}});cierra();return h.replace(/<br>$/,"")};
 const cond=o=>!o||Object.entries(o).every(([k,v])=>((S.r[k]||0)>=v)||((S.m[k]||0)>=v));
 const find=id=>{for(const p of PARTES)if(p.escenas&&p.escenas[id])return[p,p.escenas[id]];return[]};
 const rasgos=()=>`<div class="rasgos">${Object.entries(RASGOS).map(([k,n])=>`<span class="rasgo ${S.r[k]?"on":""}">${n} ${"•".repeat(Math.min(S.r[k],6))}</span>`).join("")}</div>`;
@@ -29,7 +33,7 @@ function escena(id){
   const[p,sc]=find(id);if(!sc){location.hash="#/";return}
   let h=`<p class="sub">${esc(p.titulo)} · ${esc(p.lugar)}</p><h1>${esc(sc.t)}</h1>${rasgos()}`;
   if(sc.pend)h+=`<p class="pend">Texto provisional: marcador de estructura, no es la prosa definitiva.</p>`;
-  h+=sc.txt.map(t=>typeof t==="string"?`<p>${fmt(t)}</p>`:`<blockquote>${t.q.map(fmt).join("<br>")}</blockquote>`).join("");
+  h+=sc.txt.map(t=>typeof t==="string"?`<p>${fmt(t)}</p>`:`<blockquote>${cita(t.q)}</blockquote>`).join("");
   if(sc.pausa){const q=sc.pausa;h+=`<div class="pausa"><b>Pausa opcional · ${esc(q.t)}</b><br>${esc(q.txt)}<br>`+
     (q.cuaderno?`<textarea id="nota" placeholder="Una línea…">${esc(S.notas[id]||"")}</textarea>`:`<span class="timer" id="tm">${q.min}:00</span> <button id="go" style="width:auto;display:inline-block">Empezar</button>`)+`</div>`}
   let chs=[];
@@ -37,7 +41,7 @@ function escena(id){
     chs=H.raices.map(r=>({l:(hecho.includes(r.id)?"✓ ":"")+r.l,to:r.to,hub:[id,r.id]}));
     if(hecho.length>=H.min)chs.push({l:"Seguir adelante",to:H.sale,main:1})}
   else if(sc.ch)chs=sc.ch.filter(c=>cond(c.si)&&(!c.no||(Array.isArray(c.no)?c.no.every(x=>!cond(x)):!cond(c.no))));
-  if(sc.fin)h+=`<p class="small">Fin de esta parte. Las demás llegan una a una; tu camino queda guardado en este navegador.</p><button id="vm">Ver el mapa</button>`;
+  if(sc.fin)h+=`<p class="small">${sc.ch?"Fin de esta parte. Tu camino queda guardado en este navegador.":"Fin. Hay otros tres finales, según lo que practiques por el camino."}</p><button id="vm">Ver el mapa</button>`;
   h+=chs.map((c,i)=>`<button class="${c.main?"main":""}" data-i="${i}">${esc(c.l)}</button>`).join("");
   app.innerHTML=h;
   app.querySelectorAll("button[data-i]").forEach(b=>b.onclick=()=>{const c=chs[b.dataset.i];
