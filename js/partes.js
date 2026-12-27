@@ -2245,7 +2245,14 @@ window.PARTES=[
      }
     ],
     "tam": "S",
-    "fin": true
+    "fin": true,
+    "ch": [
+     {
+      "l": "Pasar a la parte siguiente",
+      "to": "p5_01",
+      "main": 1
+     }
+    ]
    }
   }
  },
@@ -2253,7 +2260,465 @@ window.PARTES=[
   "id": "p5",
   "titulo": "V · La flor del criterio",
   "lugar": "La Biblioteca",
-  "estado": "pronto"
+  "inicio": "p5_01",
+  "estado": "escrita",
+  "escenas": {
+   "p5_01": {
+    "t": "La Biblioteca",
+    "txt": [
+     "Se baja de la Copa por el otro lado, que es más suave, y en dos días se llega a la Horquilla: el sitio donde el tronco, ya delgado, se parte en dos brazos y entre ellos queda un valle de corteza que el viento no alcanza. Allí hay un pueblo. Casas de tabla pegadas a las ramas, pasarelas, tendederos, un mercado bajo toldos en la rama de la izquierda. Y en la de la derecha, hueca, la Biblioteca.",
+     "No es un edificio. Es el interior de una rama que alguien vació hace siglos y llenó de estantes, desde el suelo hasta una bóveda que se pierde en la penumbra. Huele a papel viejo y a savia. Las lámparas son de cera, y las escaleras de mano llegan hasta alturas que dan un poco de vértigo, y eso, tras la Copa, ya casi te hace gracia.",
+     "Los libros tienen todos una cosa en común: el lomo lleva un sello. Un círculo de tinta, del tamaño de una moneda, y dentro tres posibles palabras. *Leído entero.* *Un tramo.* *Solo la ficha.*",
+     "Lo ves con una claridad que te sorprende, desde la puerta. Un estante entero de sellos azules, de *entero*: los menos. Una pared gris de *un tramo*. Y a lo largo de toda la nave, mucho más abajo, una estantería interminable de *solo la ficha*, libros que alguien ha citado sin abrir y de los que se sabe solo lo que dice la ficha.",
+     "—Aquí no se miente —dice una voz, a la altura de tu codo—. Se dice cuánto se ha leído.",
+     "Es un hombre bajo, con las mangas remangadas y los dedos manchados de tinta. Tiene en la mano un sello grande, de madera, y una almohadilla. No dice su nombre. Los de los sellos, explica, no tienen nombre, tienen sello.",
+     "—Hay que decir cuánto sabes —añade—. No cuánto parece.",
+     "Lin se queda en la puerta, apoyada en la escoba. Es la primera vez, desde que llegaste, que ves que no ha entrado en un sitio.",
+     "—Yo espero fuera —dice—. Aquí dentro me cuesta."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_02"
+     }
+    ]
+   },
+   "p5_02": {
+    "t": "Cuatro cosas, en la Biblioteca",
+    "txt": [
+     "El del sello dice que hay cuatro estantes por los que merece la pena pasar. Dice que no es él quien los eligió, sino los que llegaron antes, y que se leen por la parte que más incomoda."
+    ],
+    "tam": "S",
+    "hub": {
+     "min": 2,
+     "sale": "p5_03",
+     "raices": [
+      {
+       "id": "fuentes",
+       "l": "Fuentes",
+       "to": "p5_02a"
+      },
+      {
+       "id": "riesgos",
+       "l": "Riesgos",
+       "to": "p5_02b"
+      },
+      {
+       "id": "flor",
+       "l": "Lo no demostrado",
+       "to": "p5_02c"
+      },
+      {
+       "id": "duda",
+       "l": "La duda sana",
+       "to": "p5_02d"
+      }
+     ]
+    }
+   },
+   "p5_02a": {
+    "t": "Fuentes",
+    "txt": [
+     "Sobre la puerta de la Biblioteca hay una frase grabada en piedra, en letras grandes y desgastadas. Las has leído al entrar sin leerlas. Ahora el del sello te las señala.",
+     "—Esa. ¿Cuántas veces la has oído?",
+     "*SOLO USAMOS UNA DÉCIMA PARTE DE LA MENTE.*",
+     "—Muchas —dices—. Siempre. En todas partes.",
+     "—¿Es cierta?",
+     "—No sé.",
+     "—Bien. Vamos a ver.",
+     "Te lleva por la nave. Ya de entrada, sin esfuerzo, abre una escalera y sube, y te hace subir. Hay una pared entera de libros que repiten la frase, con sus autores, sus años, sus prólogos entusiastas. En cada uno, el sello de su lomo: *solo la ficha*, *solo la ficha*, *solo la ficha*. Ninguno, ninguno, ha sido leído hasta el final.",
+     "—Cada libro cita a otro libro —dice—. Y el otro, a otro. Se hace una cadena. Y si la sigues de verdad, como yo, tardas semanas. Llegas, al final, a una frase suelta de un hombre de hace mucho que dijo algo parecido en una conferencia, y que nadie ha podido volver a encontrar. Esa es la fuente.",
+     "—Entonces...",
+     "—Entonces nadie lo ha comprobado. Se ha repetido. Que es distinto.",
+     "Te enseña la ficha del libro más viejo de la cadena. Es una tarjeta amarilla, escrita a mano, con una frase en tinta azul: *No consta fuente primaria.* Debajo, la firma de alguien que la escribió hace mucho y que, por lo visto, tampoco lo creía.",
+     "Te quedas un rato mirando la tarjeta. Es una cosa tan pequeña que podría perderse.",
+     "—Yo me paso el día así —dice el del sello—. Lo mío es una forma de cuidar. Mis colegas, los de otras Miradas, dicen que soy un aguafiestas. Y tienen razón en una cosa. Se me da bien dudar. Tan bien, que a veces no he querido nada sin prueba. Ni a una persona, ni una idea, ni un día. Eso lo he aprendido tarde. La duda sirve para que no te engañen; no para que no te dejes querer.",
+     "Cierra la tarjeta. Pone el sello en el libro del que has hablado. Es el primero de la pared que lo tiene bien puesto: *solo la ficha*."
+    ],
+    "tam": "L",
+    "e": {
+     "criterio": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p5_02"
+     }
+    ]
+   },
+   "p5_02b": {
+    "t": "Riesgos",
+    "txt": [
+     "En el fondo de la Biblioteca, detrás de un biombo, hay una cama. No es un lugar de lectura: es una enfermería sin médico. En la cama hay una mujer de unos treinta años, sentada, con las rodillas contra el pecho. Las manos van de un lado a otro, de las rodillas a la cara y de la cara a las rodillas, sin parar. Mira sin ver.",
+     "—Aurora —dice el del sello, bajo—. Lleva cuatro días así.",
+     "Te cuenta lo que se sabe. Llegó al Mercado hace una semana, de un retiro de tres días en una ladera, con mucha gente y un guía que hablaba bien, donde se respiraba mucho rato y de una manera muy intensa, en grupo, a oscuras. Le había ido bien al principio. Se había reído. Había llorado. Salió con la sensación de estar más abierta que nunca. A la segunda noche dejó de dormir. A la tercera dejó de reconocer la cara de su hermano, que la había acompañado.",
+     "Nadie sabe por qué. No es lo habitual. Algunos de los que hacen estas cosas no tienen nada. Otros, una de cada muchas, se quedan en un sitio del que cuesta salir. Hay gente a la que le pasa sin motivo. Hay gente a la que le pasa porque ya traía un hilo suelto.",
+     "—El guía —dice el del sello— se fue a otro sitio a dar otro retiro. No ha vuelto a preguntar.",
+     "Aurora te mira, de repente, con una lucidez breve.",
+     "—¿Sabes si he apagado la luz? —pregunta.",
+     "—Sí —dices, sin saber si es verdad.",
+     "—Gracias. No lo recordaba.",
+     "Y vuelve a mirar sin ver."
+    ],
+    "tam": "L",
+    "ch": [
+     {
+      "l": "Quedarte con ella",
+      "to": "p5_02b1",
+      "e": {
+       "relacion": 1
+      }
+     },
+     {
+      "l": "Ir a buscar a la médica del Mercado",
+      "to": "p5_02b2",
+      "e": {
+       "criterio": 1
+      }
+     }
+    ]
+   },
+   "p5_02b1": {
+    "t": "Quedarte con ella",
+    "txt": [
+     "Te quedas. No sabes hacer nada; eso es lo primero que te dices. Pero te sientas en el borde de la cama, a una distancia que no la agobie, y miras la pared de enfrente, con ella.",
+     "No le hablas de nada. Te preguntas, a ratos, si estás haciendo algo útil. Después te acuerdas de lo que dijo Lin en el Claro: *se mira contigo mientras eliges*. Aurora no elige nada. Pero que tú estés ahí, mirando la pared, cambia algo del aire, y a la tercera hora ya no se mueve tanto.",
+     "Cuando llega el hermano, que viene del Mercado con una sopa que nadie ha pedido, te toca en el hombro y no dice gracias. Te mira a los ojos. Lo dice con eso.",
+     "Esa noche, al irte, tienes las manos temblando. No de frío. Del mismo temblor leve de una cosa que ha pasado cerca. Recuerdas al chico de la laguna y entiendes, de repente, que esto es de lo que Lin hablaba cuando decía que algunas cosas no se hacen solo."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p5_02"
+     }
+    ]
+   },
+   "p5_02b2": {
+    "t": "La médica",
+    "txt": [
+     "Corres por la pasarela hasta el Mercado, y preguntas en tres puestos hasta que alguien te señala una casa con un farolillo verde. Una mujer abre la puerta. Tiene una bata sin planchar y unos ojos que te miran de arriba abajo en un segundo. No dice buenas noches.",
+     "—¿Qué ha tomado?",
+     "—No ha tomado nada. Ha respirado.",
+     "—Eso es tomar algo —dice, y coge un maletín—. Vamos.",
+     "En la Biblioteca habla con Aurora a media voz, con un orden que se nota ensayado: nombre, día, cuándo dormiste, qué ves. Le toma el pulso. Ni se asusta ni la trata como a un caso. A los diez minutos se vuelve hacia el hermano y le dice con claridad lo que hay que hacer: dormir, comer, no dejarla sola, y mañana a un sitio donde la vea quien sabe.",
+     "—No es culpa suya —le dice—. Ni tuya. Pero esto no se arregla con voluntad.",
+     "A la salida te para en la puerta.",
+     "—Has hecho bien en venir a buscarme. A veces la gente se queda mirando.",
+     "No sabes qué contestar. Es una frase que te suena a algo dicho sobre ti."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p5_02"
+     }
+    ]
+   },
+   "p5_02c": {
+    "t": "La flor",
+    "txt": [
+     "En el borde de la Horquilla, donde el viento sí llega, hay una flor.",
+     "Es la única que has visto desde que entraste en El Otoño Quieto, y la ves desde lejos, porque brilla. Es grande: un círculo de pétalos del ancho de una mesa, de un morado que parece mojado, con un centro de polen dorado. Una cola de gente espera frente a ella. Se sientan, de dos en dos, a un metro, y miran. Y a los pocos minutos, hablan.",
+     "—Ven cosas —te susurra un hombre de la cola—. La flor da visiones. Es sabido.",
+     "Una mujer, sentada frente a ella, cuenta que está en un campo de trigo y que su abuela, ya muerta, le dice un nombre. Un chico ve a un gigante. Un hombre mayor llora con una sonrisa y no dice qué ve.",
+     "Te sientas. Miras. No hay nada que oler, nada que beber: la flor no se toca. Solo se mira. Y en los primeros minutos no ves nada. Después sí: algo se dibuja, no del todo, en el hueco del polen. Una cocina. Una luz amarilla. Una mesa. Hay alguien de espaldas.",
+     "No sabes si es la flor o si es tu mente aprovechando un hueco. Te inclinas un poco, y la imagen se deshace como un sueño al incorporarse.",
+     "El hombre de los sellos, que te ha seguido de lejos, deja una piedra roja sobre uno de los pétalos.",
+     "—Para que lo sepas —dice—. No pasa nada por mirar. Se cuenta, se escucha, se disfruta, si te sirve. No se construye encima.",
+     "Una ráfaga baja de la Copa. La piedra roja se desliza por el pétalo y se va por el borde, y cae, sin ruido, a un sitio donde nadie la va a buscar."
+    ],
+    "tam": "M",
+    "e": {
+     "criterio": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p5_02"
+     }
+    ]
+   },
+   "p5_02d": {
+    "t": "La duda sana",
+    "txt": [
+     "En el Mercado, junto a la entrada, un puesto con una pizarra ofrece «el método de los doce». Una mujer de ojos amables te enseña los testimonios, escritos a mano: *Doce personas que lo probaron. Doce, y a las doce les fue bien. ¿Quieres ser la decimotercera?*",
+     "El del sello, que se ha quedado a tu lado con las manos a la espalda, pregunta sin levantar la voz.",
+     "—¿Cuántas lo probaron en total?",
+     "—Doce.",
+     "—¿Doce, y a doce les fue bien? ¿O cuántas empezaron, y doce llegaron al final?",
+     "La mujer duda.",
+     "—Empezaron... bastantes más.",
+     "—¿Y los que no continuaron?",
+     "—Se fueron.",
+     "—¿Por qué?",
+     "—Quizá no estaban preparados.",
+     "—¿Y qué les pasó a quienes no lo probaron? ¿A cuántos les fue bien sin hacer nada?",
+     "La mujer ya no sonríe como antes. No es hostilidad; es la incomodidad de quien no se había hecho esas preguntas porque nadie se las había hecho.",
+     "—No lo sé —dice.",
+     "—Gracias —dice el del sello—. Esa es la respuesta más útil que se puede dar.",
+     "Te lo explica de camino a la Biblioteca, en una sola frase, que no te hace falta apuntar: una muestra pequeña, sin comparación, contada solo por los que se quedaron, no demuestra casi nada, y quien lo cuenta suele ganar algo si lo crees. Es la tercera pregunta de Lin con otro vestido."
+    ],
+    "tam": "M",
+    "e": {
+     "criterio": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p5_02"
+     }
+    ]
+   },
+   "p5_03": {
+    "t": "Teo vuelve",
+    "txt": [
+     "Es de noche cuando oyes la voz, y la reconoces antes de ver la cara.",
+     "—Hola.",
+     "Está en la puerta de la Biblioteca. Es más delgado que cuando se fue, o lo parece. Lleva la misma camisa, pero sin dos botones, y los zapatos cubiertos de un barro que no es de aquí. En la mano no lleva nada. Tienes que mirar dos veces para entenderlo: no lleva la libreta.",
+     "—Llevo tres semanas sin apuntar nada —dice—. Y me acuerdo de todo. Es un fastidio.",
+     "Lin ha dejado la escoba. Se ha acercado a la puerta sin hacer ruido y se ha quedado detrás de ti, a una distancia que no es la de siempre. No dice «hay sopa». No dice nada. Tiene las manos entrelazadas por delante del delantal, y los nudillos, otra vez, de ese blanco.",
+     "Teo entra. Se sienta en un banco. Te mira, y mira el reloj que llevas en la muñeca, el suyo.",
+     "—Te lo has quedado.",
+     "—Me dijiste que te lo cuidara.",
+     "—Sí. —Se ríe sin ganas, por la nariz—. No pensé que lo hicieras.",
+     "Hay un silencio de un minuto. Teo se rasca una ceja. Le tiembla la pierna derecha, que sube y baja, y se queda mirándola como si fuera de otra persona.",
+     "—Mira —dice—. Me tiembla. Lo noto. Desde hace tres días. Antes no lo notaba, pero seguro que me temblaba. —Levanta la vista—. No lo estoy apuntando. Es una cosa rara. Estoy ahí, sin hacer nada con ello."
+    ],
+    "tam": "L",
+    "ch": [
+     {
+      "l": "Escucharlo",
+      "to": "p5_03a",
+      "m": {
+       "teo": 2
+      },
+      "e": {
+       "relacion": 1
+      }
+     },
+     {
+      "l": "Darle el reloj y quedarte callado",
+      "to": "p5_03b",
+      "m": {
+       "teo": 1
+      }
+     }
+    ]
+   },
+   "p5_03a": {
+    "t": "Lo que cuenta Teo",
+    "txt": [
+     "—Cuéntame —dices.",
+     "Teo tarda. Respira. Empieza por el final, que es una forma de empezar que Lin conoce.",
+     "—Me dijeron que había que dejar el teléfono. Mi madre me llamaba los domingos. Lo había dejado, ya, la primera semana. Pero ella seguía llamando, y una de las seguidoras me contó que una vez, en la sala, había sonado el mío, y el Maestro lo había cogido. Y había dicho que yo estaba bien. Que no me llamara más.",
+     "—Teo...",
+     "—No lo sabía. Me enteré a las tres semanas. De pura casualidad. Yo allí tenía un 8 en la pizarra, ¿sabes? Un 8 de ánimo, que era la nota más alta de los últimos años. Y de pronto vi que ese 8 estaba hecho con lo que me quitaban.",
+     "Se ríe de verdad esta vez, una risa corta y fea.",
+     "—Con números. Yo, con números. Y me lo tragué. Me lo tragué porque era la primera vez que alguien me daba uno que subía. Y cuando por fin pregunté «¿quién lo ha comprobado?», me dijeron lo de siempre: «Es que si preguntas así, todavía no estás dentro». Y esa noche, en el pasillo, oí la otra. «Lo que te distrae te ata.» —Se vuelve, y por primera vez la mira—. Era tu frase, Lin. Con tu voz.",
+     "Lin no se mueve. No baja la cabeza. Dice:",
+     "—Lo sé. Se la dije a otro, hace cuarenta años.",
+     "—Entonces ya has hablado de esto.",
+     "—Con quien ha querido escuchar.",
+     "Teo te mira un segundo. Asiente.",
+     "Teo asiente. No parece que tenga pensado perdonar nada. Tampoco parece que quiera hacerla pagar. Solo lo ha dicho, que es lo que le hacía falta.",
+     "—He vuelto porque había sopa —dice, y por una vez no se sabe quién de los tres sonríe primero."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_04"
+     }
+    ]
+   },
+   "p5_03b": {
+    "t": "El reloj",
+    "txt": [
+     "Te desabrochas la correa y se lo das. Teo lo coge con las dos manos, como a un animal pequeño. Mira la esfera y la acerca a la oreja un segundo, y lo deja sobre la mesa.",
+     "No pregunta nada. Tú tampoco. Hay cosas que se entienden sin que nadie las abra, y a Teo le ha tocado entender, durante tres semanas, una sola cosa muy simple y muy dolorosa, y todavía le quedan unas cuantas más.",
+     "—Mañana —dice, al cabo de un rato—. Mañana te cuento."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_04"
+     }
+    ]
+   },
+   "p5_04": {
+    "t": "El hombre sin chaqueta",
+    "txt": [
+     "Está en el Mercado, al final de la tarde, cuando se recogen los toldos. De pie junto a un carro sin mercancía, con las manos en los bolsillos.",
+     "Al principio no lo reconoces. Es la camisa: una camisa blanca, corriente, con una mancha de grasa en el puño. Sin chaqueta. Sin brillo, sin botones dorados, sin estrellas bordadas. Es un hombre de unos cuarenta años con las ojeras hondas, un pelo que ya no está peinado, la cara ancha y de pronto muy cansada de una persona que ha ensayado mucho tiempo una sonrisa y que hoy, por lo que sea, no se la ha puesto.",
+     "Se queda quieto cuando te ve. No sonríe. No dice nada. Es la primera vez que no habla primero.",
+     "Lin ha salido de la Biblioteca. Se detiene a diez pasos. Y se oye, nítida, en el silencio del Mercado que se apaga, una sola palabra suya, dicha sin fuerza.",
+     "—Mauro.",
+     "Él cierra los ojos.",
+     "—Maestra —dice.",
+     "No hay más durante un rato. El viento mueve un toldo. Un perro cruza entre los carros.",
+     "—Lo sabías —dice Lin.",
+     "—Supe que estabas aquí cuando vi la escoba. —Hace un gesto con la cabeza hacia ella—. Siempre me ha pasado. Llego a un sitio y la veo, la escoba, y sé que estás en alguna parte del suelo.",
+     "Se saca las manos de los bolsillos. Son manos que han dejado de ocuparse de nada.",
+     "—No he venido a vender —dice, y es la primera cosa que dice sin sonreír—. Llevo sin chaqueta cuatro días. Se me ha roto. Lo cual es una manera de decirlo.",
+     "Se vuelve hacia ti. Tarda en mirarte.",
+     "—Sé lo de tu mandíbula, por si te lo preguntabas —dice—. No la leí en ti. La tengo igual. Tuve tu edad, yo. Y llegué a un sitio con un árbol, y la mujer que barría me enseñó una cosa que me quitó un peso de encima el primer día, y yo me creí todo lo demás.",
+     "Lin no habla.",
+     "—Me fui con ella en el bolsillo —continúa—. Y la enseñé. A mucha gente, durante muchos años. Con mi chaqueta, con mi sonrisa. Al principio me lo creía. Os lo juro, me lo creía. Y cuando dejé de creerlo ya cobraba por ello, que es un estado que se parece mucho a seguir creyéndolo.",
+     "—¿Y tu madre? —dice Lin.",
+     "Mauro baja la mirada. Pasa un segundo.",
+     "—Me esperó. Me abrió la puerta, cuando volví. Estaba más vieja. No me preguntó nada. Me puso un plato. Y eso... —Se toca la sien con dos dedos—. Eso fue lo peor, que no me lo preguntara.",
+     "La luz se va. Alguien, a lo lejos, enciende una lámpara.",
+     "—No te pido nada —dice, a los dos—. Hace falta que lo sepáis. Es todo."
+    ],
+    "tam": "L",
+    "ch": [
+     {
+      "l": "Acusarlo",
+      "to": "p5_04a"
+     },
+     {
+      "l": "Escucharlo",
+      "to": "p5_04b",
+      "e": {
+       "relacion": 1
+      }
+     },
+     {
+      "l": "Irte",
+      "to": "p5_04c",
+      "e": {
+       "atencion": 1
+      }
+     }
+    ]
+   },
+   "p5_04a": {
+    "t": "Acusarlo",
+    "txt": [
+     "—Casi me haces daño —dices.",
+     "No era lo que pensabas decir. Sale con una fuerza de la que no sabías.",
+     "—Me dijiste lo de mi mandíbula y casi te creo. Diez meses de no estar, y tú, con tu chaqueta, ofreciéndome un día. Un día. ¿Cuántos otros hay como yo?",
+     "Mauro no se defiende. Lo mira Lin. Lo mira el viento. Te mira él, con un tipo de atención que no tenías registrada en su repertorio.",
+     "—Muchos —dice—. No sé cuántos. Debería saberlo.",
+     "—¿Y por qué lo haces?",
+     "—Porque es lo que sé hacer. —Hay algo extraño en su voz, una especie de limpieza—. Y porque es más fácil que lo otro. Que lo otro es sentarse delante de lo que he hecho. Y no tengo cara para eso.",
+     "Te quedas sin nada más que decir. El enfado te ha dejado, de golpe, y detrás no hay lo que esperabas: no hay alivio, ni triunfo. Hay una especie de cansancio.",
+     "—Aceptado —dice Mauro, sin que le hayas pedido ninguna aceptación, y se queda."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_05"
+     }
+    ]
+   },
+   "p5_04b": {
+    "t": "Escucharlo",
+    "txt": [
+     "—¿Qué ocurrió después?",
+     "La pregunta no la esperaba nadie, él menos. Mauro parpadea.",
+     "—¿Cuándo?",
+     "—Después de tu madre.",
+     "Se sienta. En el suelo, sin más, de espaldas a un carro. Lin no se mueve, y tú, tras un momento, te sientas también, a un metro, con las rodillas dobladas.",
+     "—Me quedé un mes —dice—. Dormía en el cuarto de siempre. Salía a por pan. Y una tarde, en el bar de la esquina, vi a un chico con la mandíbula apretada. —Sonríe un poco, y es una sonrisa corta, desprovista—. Y vi que le podía vender. Y se lo vendí. Y el mes siguiente me fui. Mi madre murió el año pasado. Fui al entierro con una chaqueta nueva.",
+     "Lo cuenta sin darse pena. Como quien enumera cosas sobre una mesa.",
+     "—No sé por qué te lo cuento —termina—. Es la primera vez que me preguntan sin querer algo.",
+     "Lin sigue sin hablar. Pero se ha sentado también. En el suelo del Mercado, tres personas en círculo y ningún motivo, mientras alguien, lejos, canta una canción tan baja que podría ser el viento."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_05"
+     }
+    ]
+   },
+   "p5_04c": {
+    "t": "Irte",
+    "txt": [
+     "No dices nada. Das la vuelta. Te vas por la pasarela con las manos en los bolsillos, sin correr, sin prisa, y notas la mirada de Mauro entre los omóplatos, sin ningún peso.",
+     "Es una manera de decir que no es hoy. Cuando te aprietas la mandíbula, te das cuenta de que, desde el primer día, ha cambiado una cosa: ya no se te cierra sola. Eres tú.",
+     "Detrás, a lo lejos, oyes a Lin decir una frase, y la voz de él, más baja, que contesta."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_05"
+     }
+    ]
+   },
+   "p5_05": {
+    "t": "Mentira propia",
+    "txt": [
+     "No duermes. Te sientas en el borde de la rama, sobre el vacío, con los pies colgando, y sacas otra vez el teléfono. Es una cosa que haces ahora sin querer, igual que antes lo hacías sin parar.",
+     "*Luego te llamo.*",
+     "Cuentas. No las veces, que son muchas. Cuentas lo que había detrás.",
+     "Detrás había una idea pequeña y eficaz, tan cómoda que durante diez meses te sirvió de suelo: *mientras no pare, no he elegido nada*. Mientras fueras deprisa, ninguna de las cosas que no hacías era una decisión tuya. No contestar a Noa no era dejar de contestar; era no tener tiempo. No tener tiempo no es culpa de nadie. Es una forma de no haber hecho nada, que es la única inocencia que quedaba a mano.",
+     "Y debajo de ésa, otra, más vieja, y de ésa no sabes más: que si paras, no habrá nadie.",
+     "Te acuerdas del mensaje cuarenta y siete. Lo recuerdas entero, aunque solo leíste la primera línea. Noa te decía que se había mudado de ciudad, que había aceptado el trabajo, que ya te lo había contado, por si habías olvidado, y que ahora estaba a seiscientos kilómetros. *Por si te apetece escribirme. Por si no. Sigo siendo la misma.* La primera línea era *Por si te apetece escribirme*. El resto no lo leíste. Lo sabes porque llega ahora, de golpe, con una nitidez que es más cruel que si lo hubieras leído entonces.",
+     "Durante diez meses has estado diciendo que no podías. Y podías. Es esa la mentira. La que sostenía todo lo demás. No «estoy bien». *No puedo.*",
+     "El árbol, debajo, empieza su respiración. Cuentas sin contar.",
+     "Cuando te acuestas, tienes la mejilla húmeda y no recuerdas haber llorado. Te sorprende la limpieza que deja, parecida a la de haber puesto por fin una cosa en el suelo."
+    ],
+    "tam": "M",
+    "e": {
+     "criterio": 1,
+     "relacion": 1
+    },
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p5_06",
+      "main": 1
+     }
+    ]
+   },
+   "p5_06": {
+    "t": "Flores pequeñas",
+    "txt": [
+     "Por la mañana hay flores en la rama baja. Cuatro, cinco, pequeñas, blancas, de las que casi no se ven. Nadie las ha plantado. Nadie lo menciona.",
+     "Teo las mira un rato desde el banco, con las manos en las rodillas. Es la primera vez que ves esa manera suya de mirar sin que nada le pase por el bolígrafo. Se le mueven los labios. No dice lo que cuenta."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Abrir el cuaderno de la parte",
+      "to": "p5_cuaderno",
+      "main": 1
+     }
+    ]
+   },
+   "p5_cuaderno": {
+    "t": "Cuaderno de la parte V",
+    "txt": [
+     {
+      "q": [
+       "**Cuaderno · Parte V · La Biblioteca y el Mercado**",
+       "*Las cuatro piedras de todo lo dicho hasta aquí.*",
+       "",
+       "**Verde.** Preguntar quién lo dice, quién lo ha comprobado y quién gana si lo crees. Una muestra pequeña, sin comparación y contada solo por quien se quedó, casi no demuestra nada. Una frase repetida muchas veces no por eso tiene fuente. Respirar de forma muy intensa en grupo y a oscuras puede, en algunas personas, provocar crisis serias; lo documentan los servicios de salud.",
+       "",
+       "**Amarilla.** La duda sirve para que no te engañen, no para no dejarte querer. Avisar a quien sabe (una médica, un servicio de urgencias) cuando alguien no duerme y no reconoce a la gente.",
+       "",
+       "**Roja.** Que una flor dé visiones, que un número que sube pruebe que algo funciona, que alguien con un método hermoso no pueda hacer daño.",
+       "",
+       "**Negra.** Aislar a alguien de quien le llama «por su bien». Prácticas intensas en grupo, a oscuras, sin nadie que sepa cuidar.",
+       "",
+       "**Sin color:** lo que se dice cuando por fin se dice.",
+       "",
+       "Si alguien cerca no duerme, no reconoce a la gente o dice cosas que no tienen sentido, llama a urgencias (112) o a quien sepa. Si eres tú quien se hunde, 024."
+      ]
+     }
+    ],
+    "tam": "S",
+    "fin": true
+   }
+  }
  },
  {
   "id": "p6",
