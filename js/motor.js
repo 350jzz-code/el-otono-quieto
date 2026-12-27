@@ -7,7 +7,7 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>");
 const cita=q=>{ // líneas de una cita; las que empiezan por «|» forman una tabla
   let h="",f=[];const cierra=()=>{if(!f.length)return;const c=f.filter(l=>!/^\|[\s|:-]+\|$/.test(l)).map(l=>l.replace(/^\||\|$/g,"").split("|").map(x=>fmt(x.trim())));
-    h+=`<div class="tabla"><table><thead><tr>${c[0].map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${c.slice(1).map(l=>`<tr>${l.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;f=[]};
+    h+=`<div class="tabla"><table><thead><tr>${c[0].map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${c.slice(1).map(l=>`<tr>${l.map((x,i)=>`<td data-c="${(c[0][i]||"").replace(/<[^>]*>/g,"")}">${x}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;f=[]};
   q.forEach(l=>{if(l.startsWith("|"))f.push(l);else{cierra();h+=fmt(l)+"<br>"}});cierra();return h.replace(/<br>$/,"")};
 const cond=o=>!o||Object.entries(o).every(([k,v])=>((S.r[k]||0)>=v)||((S.m[k]||0)>=v));
 const find=id=>{for(const p of PARTES)if(p.escenas&&p.escenas[id])return[p,p.escenas[id]];return[]};
