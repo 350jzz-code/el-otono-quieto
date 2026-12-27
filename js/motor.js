@@ -36,7 +36,7 @@ function escena(id){
   if(sc.hub){const H=sc.hub,hecho=S.hub[id]||[];
     chs=H.raices.map(r=>({l:(hecho.includes(r.id)?"✓ ":"")+r.l,to:r.to,hub:[id,r.id]}));
     if(hecho.length>=H.min)chs.push({l:"Seguir adelante",to:H.sale,main:1})}
-  else if(sc.ch)chs=sc.ch.filter(c=>cond(c.si)&&(!c.no||!cond(c.no)));
+  else if(sc.ch)chs=sc.ch.filter(c=>cond(c.si)&&(!c.no||(Array.isArray(c.no)?c.no.every(x=>!cond(x)):!cond(c.no))));
   if(sc.fin)h+=`<p class="small">Fin de esta parte. Las demás llegan una a una; tu camino queda guardado en este navegador.</p><button id="vm">Ver el mapa</button>`;
   h+=chs.map((c,i)=>`<button class="${c.main?"main":""}" data-i="${i}">${esc(c.l)}</button>`).join("");
   app.innerHTML=h;

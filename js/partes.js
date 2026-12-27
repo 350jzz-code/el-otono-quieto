@@ -2716,7 +2716,14 @@ window.PARTES=[
      }
     ],
     "tam": "S",
-    "fin": true
+    "fin": true,
+    "ch": [
+     {
+      "l": "Pasar a la parte siguiente",
+      "to": "p6_01",
+      "main": 1
+     }
+    ]
    }
   }
  },
@@ -2724,6 +2731,519 @@ window.PARTES=[
   "id": "p6",
   "titulo": "VI · El fruto",
   "lugar": "El Bosque que cae",
-  "estado": "pronto"
+  "inicio": "p6_01",
+  "estado": "escrita",
+  "escenas": {
+   "p6_01": {
+    "t": "El Bosque",
+    "txt": [
+     "Bajas del árbol por una escalera de cuerdas que alguien ha ido añadiendo durante generaciones, y en la última cuerda, con los pies a un palmo del suelo, ocurre. Lo primero es una hoja.",
+     "Cae a tu lado. No hace ruido. Es roja con el borde parduzco, del tamaño de una mano, y se posa en el musgo con una suavidad que te hace pensar que no ha caído, que se ha apoyado. La miras. Levantas la vista.",
+     "Otra. Otra. Un trazo de cobre desde las ramas hasta el suelo, diez, cincuenta, una lluvia lenta y sin viento. Todo el bosque está empezando a soltar lo que llevaba tanto tiempo agarrando. Las hojas se desprenden de una en una, y cada una, al pasar, brilla un segundo, como si recordara algo.",
+     "—Son años —dice Lin.",
+     "Ha bajado detrás de ti, con la escoba al hombro, y no la usa. Se queda mirando caer las hojas con la expresión de quien ha esperado una cosa tanto tiempo que ya no recuerda cómo se reconoce.",
+     "—Cada hoja que cae es una de las que quedaron colgadas. Tienen años dentro. No de los árboles: de la gente que pasó por aquí queriendo que algo cayera. Y no caía.",
+     "Una pasa delante de tus ojos. Por un instante ves en ella algo: una cara, una mesa, una luz. Es un recuerdo, o la sombra de uno. Antes de que lo compruebes ha tocado el suelo.",
+     "—¿Por qué ahora?",
+     "—No lo sé. —Lin hace una pausa—. Puede que porque alguien ha dejado de apretar. Puede que sea el aire. No lo ha comprobado nadie, y no quiero que lo comprobéis: me gusta así.",
+     "Te agachas y coges una. Pesa lo que pesa una hoja. La dejas otra vez donde estaba.",
+     "Hay un olor a tierra mojada y a madera nueva, que no se parece a ningún otro, y que te llena el pecho por la parte de abajo, donde hace semanas que llevas respirando."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p6_02"
+     }
+    ]
+   },
+   "p6_02": {
+    "t": "Cuatro cosas, entre las hojas",
+    "txt": [
+     "Las hojas siguen cayendo. En el pueblo del Bosque, de casas bajas hechas de ellas mismas, alguien ha dejado de barrer. Dicen que esta vez se espera. Lin dice cuatro cosas, y que esta vez no hay prisa, y que lo dice por costumbre."
+    ],
+    "tam": "S",
+    "hub": {
+     "min": 2,
+     "sale": "p6_03",
+     "raices": [
+      {
+       "id": "imagen",
+       "l": "Hablar con una imagen",
+       "to": "p6_02a"
+      },
+      {
+       "id": "umbral",
+       "l": "El círculo",
+       "to": "p6_02b"
+      },
+      {
+       "id": "semanas",
+       "l": "Seis semanas",
+       "to": "p6_02c"
+      },
+      {
+       "id": "devolver",
+       "l": "Devolver",
+       "to": "p6_02d"
+      }
+     ]
+    }
+   },
+   "p6_02a": {
+    "t": "Hablar con una imagen",
+    "txt": [
+     "En un hueco entre dos raíces vive una mujer que no tiene nada de especial. Ni gesto, ni voz. Vende papel. Sentada en un taburete, con una pila de hojas en blanco y un lápiz que se afila con los dientes.",
+     "—Siéntate —dice—. Cuéntame qué le preguntarías al árbol, si hablara.",
+     "—No habla.",
+     "—No. Pero tú sí, y a veces conviene darle un sitio a lo que dirías si hablara.",
+     "Te explica sin darle importancia. Hay una manera de hacerlo que consiste en imaginar a alguien (un árbol, una persona, un animal, lo que salga) y dejarle contestar por escrito, sin forzarlo. No porque ese alguien exista. Porque en el hueco entre lo que te preguntas y lo que te contestas, a veces, se cuela algo de lo que sabías y no habías dicho.",
+     "—Se llama imaginación activa —dice—. Y es una Mirada con una luz y con un fallo. La luz: puede ayudar a oírse. El fallo: hay quien cree que lo que contesta la imagen es verdad de fuera. No es. Es tuyo. Lo que dice, lo has puesto tú, aunque no lo supieras.",
+     "—¿Y si me da miedo lo que conteste?",
+     "—Entonces escribe que te da miedo, y lo apartas. Y paras cuando quieras.",
+     "Escribes. La primera pregunta que te sale es *¿qué esperas?*, y no la corriges, y la miras en el papel, un poco ridícula, con tu letra apretada.",
+     "Cierras los ojos. Imaginas el tronco. Y la respuesta no viene como una voz, sino como una especie de quietud con forma de frase:",
+     "*No espero. Respiro.*",
+     "Reconoces enseguida la frase. Es la de Lin, la de la cabaña, la de la primera cena. Te da un poco de rabia: era de esperar que lo que contestara una imagen del árbol fuera lo que ya te habían dicho. Pero la mujer del papel, que te ha visto la cara, sonríe un poco.",
+     "—Pasa muchísimo. Casi siempre es algo que oíste. No pasa nada. Lo importante es la segunda línea. ¿Qué le contestas?",
+     "Te quedas con el lápiz parado. Contestas:",
+     "*Yo también.*",
+     "Es una tontería. Es lo más sincero que has escrito en un año."
+    ],
+    "tam": "L",
+    "e": {
+     "atencion": 1
+    },
+    "pausa": {
+     "t": "Diálogo escrito",
+     "min": 0,
+     "txt": "Escribe una pregunta al árbol, y debajo lo primero que conteste en tu cabeza, sin corregirlo. Luego tu respuesta. Tres o cuatro líneas bastan.",
+     "cuaderno": true
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p6_02"
+     }
+    ]
+   },
+   "p6_02b": {
+    "t": "El círculo",
+    "txt": [
+     "A las afueras del pueblo, bajo un techo de hojas que ya no están, hay un círculo de esterillas. Doce personas. Dos más, de pie, con un cuaderno, que no se sientan: son quienes llevan el círculo. Se oye un murmullo bajo.",
+     "Lin está al borde, quieta, con la escoba apoyada en un árbol.",
+     "—Este círculo lo hacen siempre igual —dice—. Con dos personas que lo conducen, que se han formado años, y que antes de empezar hablan con cada uno por separado. Sin eso, no entro. Con eso, a veces.",
+     "Una de las facilitadoras te ve y se acerca. Es una mujer de mediana edad, de voz serena, con unas gafas colgadas del cuello.",
+     "—Antes de nada tengo que preguntarte unas cosas —dice—. Tu salud. Si hay embarazo, problemas del corazón o de la tensión, epilepsia, algún episodio de los que dejan huella en la cabeza, ideas de hacerte daño. Y si tienes miedo, o si hace poco te ha ocurrido algo muy fuerte.",
+     "Contestas. A algunas dices que no. A otras dices que sí, más o menos. Ella apunta, escucha y levanta la vista.",
+     "—Hay gente a la que no le recomiendo hoy el círculo —dice, con mucha claridad—. No porque sea malo, sino porque no es el momento, o porque hace falta antes otra cosa. Y nadie está obligado. Si no entras, no pasa nada. Y no se te dirá que es porque no estás «preparado».",
+     "Hay una pausa.",
+     "—Esto no se hace solo, ni en casa, ni con un vídeo, ni sin alguien que sepa. Esta es una Mirada que tiene su límite en el cuidado, que es lo que cuesta. Y no promete nada. Hay quien sale como si hubiera dormido; hay quien sale igual; y a algunos les remueve, y por eso estamos nosotros.",
+     "Lin da un paso hacia el círculo. Te mira. Sin pedirte nada."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Entrar con Lin",
+      "to": "p6_02b1",
+      "e": {
+       "relacion": 1
+      }
+     },
+     {
+      "l": "Quedarte fuera, cuidando las botas",
+      "to": "p6_02b2",
+      "e": {
+       "atencion": 1
+      }
+     }
+    ]
+   },
+   "p6_02b1": {
+    "t": "Entrar con Lin",
+    "txt": [
+     "Te sientas junto a ella, en la esterilla del borde. No se cuenta lo que se hace en el círculo. Es una cosa que se oye y se siente por dentro, y no por fuera, y las palabras le sirven poco.",
+     "Lo que se cuenta es lo que ves al salir. Gente sentada, con la cara limpia y los ojos hinchados. Alguien que se ríe sin motivo. Alguien que llora sin motivo. Una de las facilitadoras que pasa de uno en uno con vasos de agua. Lin, a tu lado, con la cabeza apoyada en las rodillas, de una edad que no le conocías.",
+     "—Gracias por venir —dice, sin levantar la cabeza.",
+     "—¿Por qué?",
+     "—Hacía treinta años que no entraba a esto. Y no quería hacerlo sola."
+    ],
+    "tam": "S",
+    "m": {
+     "lin": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p6_02"
+     }
+    ]
+   },
+   "p6_02b2": {
+    "t": "Cuidar las botas",
+    "txt": [
+     "Te quedas fuera. Recoges las botas de quienes han entrado, las alineas con cuidado, y te sientas en un tocón a mirar el cielo sin hojas, entre las hojas que caen.",
+     "Pasa mucho tiempo. Escuchas lo que llega desde el círculo: un murmullo, un llanto, una risa. Y entre todo eso, una respiración tranquila, la tuya, que no sabes a qué ritmo va.",
+     "Cuando salen, alguien te da las gracias por las botas. Es muy poco. Lo guardas como si no lo fuera."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p6_02"
+     }
+    ]
+   },
+   "p6_02c": {
+    "t": "Seis semanas",
+    "txt": [
+     "Las seis semanas empiezan sin que nadie las llame así, un día en que te levantas antes que el sol y sales a la puerta de la casa baja que te han dado, entre hojas que caen, y haces una pieza, la que te acuerdas, y luego otra, y notas que los pies se asientan en un suelo que ahora es de hojas blandas y no de corteza; y esa es la primera semana, que pasa en una sucesión de desayunos de pan duro y de cuencos de agua caliente, de los pasos hasta la fuente, de estar de pie un rato antes de comer con la mirada suave sobre una brizna de algo, de contar sin contar la respiración mientras vas a por leña, de perder la cuenta y volver, sin ceremonia, porque lo hacen todos los que viven allí y nadie lo llama práctica; y la segunda semana trae un día de lluvia que dura cuatro, y que pasas dentro, con Teo al otro lado de la mesa, que ya no escribe pero lleva en el bolsillo una piedrecita de Lin que se pasa de dedo en dedo mientras escucha, y con Mauro, que ha llegado por fin a un sitio donde barrer el lado norte y lo barre con tanto celo que hay que decirle que las hojas, de todos modos, van a seguir cayendo; en la tercera semana el cuerpo empieza a hacer cosas por su cuenta, a avisarte antes que tú, a pedirte agua antes de la sed, a doblarse por la ingle sin que lo pienses, y descubres que las rodillas se aflojan solas cuando oyes pasos detrás de ti, y que la mandíbula, que tú creías de piedra, ha ido cediendo sin pedir permiso un milímetro cada día, como un hielo que no sabe si es primavera, hasta que una mañana te despiertas con la boca ligeramente abierta, de una manera que no es de dormir sino de estar; y en la cuarta semana la tristeza vuelve, de golpe, una tarde, sin motivo, y la dejas estar, la nombras, le buscas el sitio en el cuerpo, que es el pecho, arriba, por las clavículas, y lloras media hora y luego te lavas la cara y sigues con la leña, y esto, que parece poco, es lo que te cambia el modo de pasar los días; la quinta semana es la del hambre, que no es de comida, y la de la risa, que no es de nada, y la de las noches enteras, de las que despiertas con los pies calientes; y la sexta no la cuentas porque no ocurre nada, o ocurre todo, unas mañanas de sol bajo entre los troncos con la sensación de que alguien ha abierto una ventana en una habitación que habías cerrado hace tanto que se te había olvidado que tenía ventanas, y de que has ocupado por fin el sitio que ocupas, ni un centímetro de más."
+    ],
+    "tam": "L",
+    "e": {
+     "aliento": 1,
+     "raiz": 1
+    },
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p6_02"
+     }
+    ]
+   },
+   "p6_02d": {
+    "t": "Devolver",
+    "txt": [
+     "A la puerta de tu casa baja, en el hueco entre el umbral y el camino, crece una planta que has pisado cuarenta veces. Hojas anchas, con nervios paralelos, una espiga fina que sale del centro. No sabes cómo se llama. Es lo que más te sorprende: que lo que has visto cada día no tiene nombre para ti.",
+     "Una mujer pasa con un cesto. Ve cómo la miras.",
+     "—Llantén —dice, sin parar—. Si te cortas, lo machacas y se lo pones. Dicen. Amarilla. Se la tiene cariño.",
+     "Y sigue. Es la Mirada de la Devolución, aunque no se presenta. Más tarde te enteras: no se dedica a nada, vive en una casa vecina y de vez en cuando recuerda a los recién llegados cómo se llama lo que pisan.",
+     "Esa tarde te lo aprendes. Llantén. Lo dices dos veces en voz alta y notas, raro, que se te ablanda la lengua con la palabra. Cuando te cruzas con la planta, tienes algo que decirle, no ya una cosa que pisar.",
+     "Más tarde coges un cuenco de agua y la riegas, a mano, un poco. Parece tonto, y es tonto, y a la vez se te asienta algo en el pecho, una especie de saldo que se equilibra por un momento.",
+     "La mujer del cesto, que lo ha visto desde lejos, no hace ningún gesto. Al pasar, dice:",
+     "—No sirve para nada.",
+     "—Ya.",
+     "—Es lo más serio que se hace aquí. —Se detiene un segundo—. Eso sí: no promete poderes. Si alguien te dice que devolver te da poderes, es que te lo quiere cobrar."
+    ],
+    "tam": "M",
+    "e": {
+     "relacion": 1
+    },
+    "pausa": {
+     "t": "Una línea de gratitud",
+     "min": 0,
+     "txt": "Escribe una línea: algo que has recibido hoy, de quien sea, y qué podrías devolver. No tiene que ser grande.",
+     "cuaderno": true
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p6_02"
+     }
+    ]
+   },
+   "p6_03": {
+    "t": "Mauro",
+    "txt": [
+     "Mauro viene a pedirte una cosa, y lo hace de pie, con la escoba en la mano, que alguien le ha prestado. No hay chaqueta. No hay sonrisa para quien no está.",
+     "—Una cosa pequeña —dice—. Sé que no tengo derecho. Déjame barrer el trozo de camino que va de aquí a la fuente. No hace falta que me lo agradezcas. Ni que me mires.",
+     "Pides con los ojos a Lin lo que no te corresponde pedir.",
+     "Lin lleva un buen rato apoyada en una pared, mirando las hojas caer. Se coge el borde del delantal con dos dedos.",
+     "—El lado norte —dice—. Ya está medio barrido. Y por la tarde me enseñas cómo has aprendido a hacerlo tan mal.",
+     "No hay perdón. No hay absolución. Mauro baja la cabeza, y se va con la escoba por el camino, y barre."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir",
+      "to": "p6_04"
+     }
+    ]
+   },
+   "p6_04": {
+    "t": "Despedidas",
+    "txt": [
+     "Hay un momento, en todos los sitios donde se ha estado, en que se sabe que ya está. No hay anuncio. Es una tarde cualquiera, con hojas, y de repente tu cuerpo sabe que mañana no es aquí."
+    ],
+    "tam": "S",
+    "hub": {
+     "min": 2,
+     "sale": "p6_05",
+     "raices": [
+      {
+       "id": "teo",
+       "l": "Teo",
+       "to": "p6_04t"
+      },
+      {
+       "id": "lin",
+       "l": "Lin",
+       "to": "p6_04l"
+      },
+      {
+       "id": "mauro",
+       "l": "Mauro",
+       "to": "p6_04m"
+      }
+     ]
+    }
+   },
+   "p6_04l": {
+    "t": "Lin",
+    "txt": [
+     "Lin barre. Por supuesto. Barre las hojas del suelo del Bosque, que se acumulan más deprisa de lo que ella las quita, y es evidente que sabe que es inútil, y que sigue.",
+     "—Me quedo —dice, antes de que preguntes—. Vuelvo al Claro. Hay que barrer el suelo bajo el árbol hasta que llegue alguien.",
+     "—Podrías dejarlo.",
+     "—Podría. —No se detiene—. Es lo único que sé hacer sin hacer daño. Con eso me conformo. Y no es una penitencia: lo era, al principio. Ahora creo que se parece más a una casa.",
+     "Hay un silencio.",
+     "—¿Qué quieres que te diga? —pregunta, mirándote por fin—. ¿Una frase para el camino? No tengo. Las que tuve las acabo de repasar y estoy mirando una por una a ver cuál se queda. —Hace una mueca—. Las tres preguntas. Te las llevas. Quién lo dice, quién lo ha comprobado, quién gana. Y una cuarta, que añado hoy y que es mía y no está comprobada, así que ponle la piedra que quieras.",
+     "—¿Cuál?",
+     "—¿Quién te está esperando?",
+     "No lo dices en voz alta. Te llevas el papel."
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p6_04"
+     }
+    ]
+   },
+   "p6_04m": {
+    "t": "Mauro, otra vez",
+    "txt": [
+     "Barre. Al verte, no deja de barrer. Hay algo en su manera de moverse que ha cambiado: ya no pone el cuerpo en una pose; el cuerpo, sencillamente, está.",
+     "—No me vengas a decir nada —dice.",
+     "—No iba a decirte nada.",
+     "—Mejor. —Hace un montoncito de hojas con la escoba y lo mira, satisfecho, un segundo—. Mi madre decía que lo único honesto que hay en un trabajo es el resultado. Pues mira, un montón.",
+     "Se ríe de verdad. No es una risa que hayas oído nunca. Después deja de reírse y te mira con unos ojos que no son de nadie con chaqueta.",
+     "—Si hablas con alguien que tenga mi cara —dice—, díselo. Que no se vaya con lo primero que le ofrezcan.",
+     "No es una moraleja. Es un recado. Lo guardas."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p6_04"
+     }
+    ]
+   },
+   "p6_04t": {
+    "t": "Teo",
+    "txt": [
+     "Lo encuentras sentado en el escalón de su casa, con la pierna temblando. No la detiene. No la apunta. La mira, a veces, con interés.",
+     "—Me han dicho que te vas.",
+     "—Mañana.",
+     "—Yo me quedo un tiempo. Quiero ver cómo se acaban de caer las hojas. —Se rasca la nariz—. Si algún día llego a escribir algo, no será un cuaderno. Será una carta. Una cosa corta, a mi madre, que ya sé que contestará.",
+     "Te quedas a su lado. Es una de esas conversaciones donde lo mejor es el silencio, y ninguno de los dos se apresura a romperlo.",
+     "—Gracias por haberme cuidado el reloj —dice, al fin.",
+     "—Era lo único tuyo que no te ataba.",
+     "—Sí —dice Teo—. Eso también lo he pensado.",
+     "Te da la mano. La primera vez que lo hace. Es una mano normal, seca, ligera, que aprieta justo lo necesario."
+    ],
+    "tam": "M",
+    "e": {
+     "relacion": 1
+    },
+    "ch": [
+     {
+      "l": "Volver",
+      "to": "p6_04"
+     }
+    ]
+   },
+   "p6_05": {
+    "t": "La manivela",
+    "txt": [
+     "La noche antes de irte, en la cabaña que Lin ha hecho montar en el Bosque porque no concibe un sitio sin una, sacas el cargador de la mochila. Hace mucho que no lo tocabas. Lo desenrollas despacio, como cuando se desata un nudo que se hizo hace años.",
+     "Lin está sentada a la mesa. No dice nada. Te empuja la linterna con la manivela, que tiene un cable corto al lado, y se vuelve a mirar por la ventana.",
+     "Giras. Es una manivela dura, con un tirón que se nota en el hombro. Zumba. Los dedos de la mano que no gira te hormiguean un poco, porque has respirado deprisa, y los dejas, y al poco el cuerpo se asienta. Treinta vueltas. Cuarenta. En la pantalla del teléfono, tras un largo rato, aparece una línea roja, y luego un círculo, y luego la manzana, o el logo, o lo que fuera: el signo de que algo en la máquina se acuerda de ti.",
+     "Cuando se enciende, tardas en mirarlo. Pasan segundos. Cuentas, sin querer, hasta cuarenta.",
+     "Después lo miras.",
+     "Sesenta y un mensajes. Y once más, que no estaban. No tienes cobertura: lo que ves es lo que había llegado antes de apagarse. Aun así, entre los once, la fecha de ayer. No sabes cómo. Quizá un rastro del árbol, quizá un fallo. No lo investigas.",
+     "Abres el cuarenta y siete. Lo lees entero.",
+     "*Se que no contestas, y no pasa nada, solo quiero que lo sepas: me voy a otra ciudad. Me han dado el trabajo. Estoy un poco asustada y un poco contenta, y quería contártelo a ti porque a ti siempre te cuento las cosas antes que a nadie. Por si te apetece escribirme. Por si no. Sigo siendo la misma.*",
+     "Lo lees una vez. Lo lees otra. Notas el pecho. Lo notas, sin más: no te dices nada acerca de lo que es.",
+     "Después escribes."
+    ],
+    "tam": "M",
+    "pausa": {
+     "t": "Una línea para Noa",
+     "min": 0,
+     "txt": "Escribe aquí la línea que le escribirías, aunque no sepas aún si la enviarás.",
+     "cuaderno": true
+    },
+    "ch": [
+     {
+      "l": "Escribir «Estoy aquí. No estoy bien. ¿Puedo llamarte?»",
+      "to": "p6_cuaderno",
+      "e": {
+       "relacion": 1
+      }
+     },
+     {
+      "l": "Escribir «Perdona. Te cuento.»",
+      "to": "p6_cuaderno",
+      "e": {
+       "relacion": 1
+      }
+     },
+     {
+      "l": "Escribir «Hola.»",
+      "to": "p6_cuaderno",
+      "e": {
+       "relacion": 1
+      }
+     }
+    ]
+   },
+   "p6_cuaderno": {
+    "t": "Cuaderno de la parte VI y apéndice de verdad",
+    "txt": [
+     {
+      "q": [
+       "**Cuaderno · Parte VI · El Bosque que cae**",
+       "",
+       "**Apéndice de verdad.** Lo que se ha dicho en el libro, con su piedra.",
+       "",
+       "**Verde.** Respirar despacio y sin forzar por la nariz suele aflojar el cuerpo. Los síntomas que da la respiración forzada (mareo, hormigueo, desmayo) no son «señal de que funciona»: son señal de que el cuerpo está pasando un mal rato. Las señales de un maestro que aísla (no dejar preguntar; apartar de quien te quiere; culpar siempre al alumno; secreto) son reconocibles y se pueden nombrar. Una muestra pequeña, sin comparación, no demuestra casi nada.",
+       "",
+       "**Amarilla.** Movimiento lento al setenta por ciento, sin dolor. Nombrar con detalle lo que se siente. Atención sostenida sin retener el aire. Escribir los sueños. Agradecer y devolver. El cuerpo avisa, aunque tranquilo no es sinónimo de bien.",
+       "",
+       "**Roja.** Que el árbol espere o escuche. Que los sueños predigan. Que haya órganos en las emociones, y que una planta cure el ánimo. Que una flor dé visiones. Que devolver dé poderes.",
+       "",
+       "**Negra.** La respiración forzada hasta el hormigueo. El frío extremo con respiración intensa. Una noche sin dormir mirando una llama. El ejercicio del «yo» en solitario y con duelo o hundimiento. Un círculo intenso sin quien sepa cuidar. Cualquier cosa que te pida cortar con quien te quiere.",
+       "",
+       "**Sin color:** lo que se escribe una noche, en un teléfono que acaba de encenderse.",
+       "",
+       "*Cuatro preguntas, tres de Lin y una suya:* quién lo dice · quién lo ha comprobado · quién gana si lo crees · quién te está esperando.",
+       "",
+       "Esto es una historia de estudio, no consejo médico. Si algo en ti duele de verdad, habla con alguien de confianza o con un profesional. En España: **112** (urgencias) y **024** (conducta suicida, 24 horas, gratuito)."
+      ]
+     }
+    ],
+    "tam": "M",
+    "ch": [
+     {
+      "l": "Mirar el árbol",
+      "to": "p6_final"
+     }
+    ]
+   },
+   "p6_fA": {
+    "t": "Hojas verdes",
+    "txt": [
+     "La pared está tibia. Muy abajo, el roce de siempre, de tela grande que alguien arrastra sin ganas, y se hincha, y se hincha, y la corteza se mueve un milímetro contra tu mejilla.",
+     "Abres los ojos hacia arriba. En la rama más baja, a una altura que antes no habrías visto, hay hojas. Verdes. Pocas, seis o siete, con ese verde que parece mojado. No las tocas. No las cuentas. Alguien, en algún sitio, las anotará.",
+     "El árbol exhala.",
+     "Cuentas. Uno. Dos. Pierdes la cuenta.",
+     "No empiezas otra vez."
+    ],
+    "tam": "S",
+    "fin": true
+   },
+   "p6_fB": {
+    "t": "Por dentro",
+    "txt": [
+     "Cierras los ojos y el tronco, que de fuera es una pared, se abre por dentro. No hay nada que ver y lo ves. Anillos, uno dentro de otro, el pasillo tibio de tu sueño, las lámparas de los nudos. No hay mesa. No hay teléfono. No hay nadie esperando, y no es un vacío: es una sala sin deuda.",
+     "Entiendes, sin palabras, que el árbol jamás esperó. Que era quien lo miraba, desde abajo, con la cabeza echada hacia atrás, quien esperaba que dejara de ser una pared.",
+     "Cuando lo dejas de buscar, respira.",
+     "Cuentas. Uno. Dos. Pierdes la cuenta.",
+     "No empiezas otra vez."
+    ],
+    "tam": "S",
+    "fin": true
+   },
+   "p6_fC": {
+    "t": "Un nombre",
+    "txt": [
+     "Al pie del tronco, entre dos raíces, donde ayer no había nada, crece una planta de hojas anchas con una espiga fina en el centro. Te agachas. Dices su nombre en voz baja, y no te contesta, claro, y el suelo, de todas maneras, parece un poco más tuyo.",
+     "Hay un valle detrás de ti. Teo, con una carta a medio escribir. Berta, con sus lentejas. Tomasa, con una raíz. Un hombre barriendo el lado norte de algo. Una mujer a seiscientos kilómetros, con un teléfono boca abajo sobre una mesa.",
+     "No los nombras. No hace falta: están.",
+     "El árbol respira.",
+     "Cuentas. Uno. Dos. Pierdes la cuenta.",
+     "No empiezas otra vez."
+    ],
+    "tam": "S",
+    "fin": true
+   },
+   "p6_fD": {
+    "t": "Lo que hay",
+    "txt": [
+     "No has conseguido ninguna de las tres cosas que querías conseguir, y estás aquí. Sin hojas verdes. Sin ver lo que hay dentro. Sin saber a quién esperas.",
+     "Pero la corteza está tibia contra tu mejilla, y el suelo bajo los pies es el que es, y el árbol se hincha una vez y se deshincha otra, y tú estás en medio, entre la subida y la bajada, como una cosa que cabe.",
+     "Cuentas. Uno. Dos. Pierdes la cuenta.",
+     "No empiezas otra vez."
+    ],
+    "tam": "S",
+    "fin": true
+   },
+   "p6_final": {
+    "t": "Mirar el árbol",
+    "txt": [
+     "Por la mañana, antes de que nadie se levante, vuelves al Claro. Es un día largo de camino, o lo parece, y no lo cuentas.",
+     "El Claro está igual. El tronco, la tierra pisada, la cabaña de Lin con la chimenea apagada. Todavía no ha llegado nadie. Las hojas, de camino, siguieron cayendo, y aquí también ha empezado: unas pocas, rojas, sobre el círculo de tierra.",
+     "Te quedas de pie. Eres un cuerpo en un sitio, con las rodillas flojas y los pies bien puestos. En el bolsillo, un teléfono encendido. No suena. Todavía no hay cobertura. En la bandeja de salida, un mensaje dice *pendiente*, que es lo más honesto que ha dicho nunca un teléfono.",
+     "Apoyas la oreja en la corteza."
+    ],
+    "tam": "S",
+    "ch": [
+     {
+      "l": "Seguir mirando",
+      "to": "p6_fA",
+      "si": {
+       "raiz": 3,
+       "aliento": 2
+      }
+     },
+     {
+      "l": "Seguir mirando",
+      "to": "p6_fB",
+      "si": {
+       "criterio": 8,
+       "atencion": 6
+      },
+      "no": {
+       "raiz": 3,
+       "aliento": 2
+      }
+     },
+     {
+      "l": "Seguir mirando",
+      "to": "p6_fC",
+      "si": {
+       "relacion": 4
+      },
+      "no": [
+       {
+        "raiz": 3,
+        "aliento": 2
+       },
+       {
+        "criterio": 8,
+        "atencion": 6
+       }
+      ]
+     },
+     {
+      "l": "Seguir mirando",
+      "to": "p6_fD",
+      "no": [
+       {
+        "raiz": 3,
+        "aliento": 2
+       },
+       {
+        "criterio": 8,
+        "atencion": 6
+       },
+       {
+        "relacion": 4
+       }
+      ]
+     }
+    ]
+   }
+  }
  }
 ];
