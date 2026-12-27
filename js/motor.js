@@ -12,7 +12,7 @@ function aplica(o,tipo){if(!o)return;for(const k in o)S[tipo][k]=(S[tipo][k]||0)
 function go(id,ch){
   if(ch){aplica(ch.e,"r");aplica(ch.m,"m")}
   const[p,sc]=find(id);if(!sc)return;
-  if(!S.visto[id]){S.visto[id]=1;aplica(sc.e,"r")}
+  if(!S.visto[id]){S.visto[id]=1;aplica(sc.e,"r");aplica(sc.m,"m")}
   S.at=id;save();location.hash="#/e/"+id;
 }
 function inicio(){
