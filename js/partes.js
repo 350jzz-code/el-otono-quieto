@@ -377,7 +377,7 @@ window.PARTES=[
      "—Dime qué sientes —dice Lin.",
      "—Nervios.",
      "—Eso no es lo que se siente. Eso es lo que se dice después de sentirlo. Dime qué sientes.",
-     "Te sientas en el suelo. Teo se ha quedado a unos pasos, con la libreta cerrada; por una vez no te mira con los ojos del que apunta, sino con los del que espera que alguien lo haga bien porque a él no le salió.",
+     "Te sientas en el suelo. Teo se ha quedado a unos pasos, con la libreta cerrada; por una vez no te mira con los ojos del que apunta; son los del que espera que alguien lo haga bien porque a él no le salió.",
      "Buscas. No sabes qué buscar, pero el cuerpo sí; se te va la atención sola hacia abajo, un poco a la izquierda, debajo de las costillas. Ahí hay algo.",
      "—Una bola.",
      "—¿De qué tamaño?",
@@ -391,7 +391,7 @@ window.PARTES=[
      "—No. Aprieta.",
      "Lin asiente despacio. No dice «ya está», ni «bien», ni nada que lo cierre. Se agacha, recoge una piedrecita que se le ha caído del bolsillo, y se la guarda.",
      "—Eso es lo que hay —dice—. Con eso se trabaja. Nervios lo ha dicho todo el mundo.",
-     "Sigues sintiendo el nudo. Más pequeño, quizá, o más lejos; o ya no está en la nuez sino en el sitio donde estaba la nuez, que no es lo mismo. No sabrías explicarlo."
+     "Sigues sintiendo el nudo. Más pequeño, quizá, o más lejos; o se ha quedado en el sitio donde estaba la nuez, que no es lo mismo. No sabrías explicarlo."
     ],
     "tam": "M",
     "e": {
@@ -490,7 +490,7 @@ window.PARTES=[
      "—Tres tardes —dice Lin, desde atrás.",
      "—Es el precio. Tiempo a cambio de ayuda.",
      "—Tres tardes —repite Lin, sin cambiar de tono—. Es lo único que le queda a quien llega sin fuerzas.",
-     "El hombre se encoge de hombros con una gracia que ya no te llega. Te mira un momento más, y ves que en sus ojos hay otra cosa, de pronto: no enfado, sino cálculo, como quien reordena un listado. Da media vuelta. La chaqueta cambia de color con cada paso, hasta que el bosque se la traga y solo queda un destello verde, que dura un rato más de lo necesario.",
+     "El hombre se encoge de hombros con una gracia que ya no te llega. Te mira un momento más, y ves que en sus ojos hay otra cosa, de pronto: no enfado; cálculo, el de quien reordena un listado. Da media vuelta. La chaqueta cambia de color con cada paso, hasta que el bosque se la traga y solo queda un destello verde, que dura un rato más de lo necesario.",
      "Tienes la mandíbula igual de apretada que antes. Pero la sientes tuya."
     ],
     "tam": "M",
@@ -735,7 +735,7 @@ window.PARTES=[
      "*Cargar el cántaro.* *Mirar atrás sin mover los pies.* Cada una te cuesta, y cada una, a la tercera repetición, se te afloja un poco.",
      "—Mañana otras cuatro —dice el hombre.",
      "—¿Y si lo hago mal?",
-     "—Lo harás mal. —Se encoge de hombros—. Luego, menos mal. Luego, sin darte cuenta, bien. Hay un peligro, y es que lo hagas bien sin estar. Entonces es gimnasia con música de fondo. No te servirá de nada y no lo notarás. Eso lo dije yo hace años y me costó darme cuenta.",
+     "—Lo harás mal. Luego, menos mal. Luego, sin darte cuenta, bien. Hay un peligro, y es que lo hagas bien sin estar. Entonces es gimnasia con música de fondo. No te servirá de nada y no lo notarás. Eso lo dije yo hace años y me costó darme cuenta.",
      "Se queda mirando sus propias manos, que no parecen suyas."
     ],
     "tam": "L",
@@ -781,7 +781,7 @@ window.PARTES=[
    "p2_03b": {
     "t": "Pies descalzos",
     "txt": [
-     "Un tramo de galería, cuarenta pasos, donde el suelo no es tierra pisada sino una mezcla de grava, barro, tablas y piedras lisas. Lin lo llama «la calle». La gente lo cruza descalza cuando tiene el día.",
+     "Un tramo de galería, cuarenta pasos, donde el suelo es grava, barro, tablas y piedras lisas, por este orden o por el contrario. Lin lo llama «la calle». La gente lo cruza descalza cuando tiene el día.",
      "—¿Para qué? —preguntas.",
      "—Para saber por dónde pisas. Quien no sabe por dónde pisa, no sabe por dónde va.",
      "Teo, ya con las botas en la mano, mira el suelo con desconfianza.",
@@ -899,7 +899,7 @@ window.PARTES=[
        "**3.** Cuando no funciona, la culpa es tuya. Nunca del método.",
        "**4.** Lo importante es secreto, y solo quien se queda lo sabrá.",
        "",
-       "*Con una sola basta para parar. Con dos, mejor irse. Si has llegado a las cuatro, no es culpa tuya; es de quien lo ha hecho bien.*",
+       "*Con una sola basta para parar. Con dos, mejor irse. Si has llegado a las cuatro, ya estaba hecho: culpa de quien lo hizo bien.*",
        "— T. y las otras."
       ]
      },
@@ -1224,7 +1224,7 @@ window.PARTES=[
     "t": "Subir por la corteza",
     "txt": [
      "Se sale de las Galerías por otra escalera, más corta y más empinada, que acaba en una trampilla de madera hinchada por la humedad. Lin empuja con el hombro. Entra la luz y hace daño en los ojos, después de tanto aceite.",
-     "Estáis en el tronco, a su altura media. No en el Claro: más alto, mucho más. Abajo, si te asomas, el suelo es una mancha verdosa y lejana, y el bosque con sus hojas colgadas parece una alfombra que alguien dejó sin terminar. Delante, a la espalda y por todos lados, corteza. Una pared gris y rugosa que sube hasta una niebla que no es niebla; es lo que hay arriba cuando uno no ha llegado.",
+     "Estáis en el tronco, a su altura media. No en el Claro: más alto, mucho más. Abajo, si te asomas, el suelo es una mancha verdosa y lejana, y el bosque con sus hojas colgadas parece una alfombra que alguien dejó sin terminar. Delante, a la espalda y por todos lados, corteza. Una pared gris y rugosa que sube hasta una niebla que debe de ser lo que hay arriba cuando uno aún no ha llegado.",
      "El camino es una repisa. Un reborde natural, de un metro de ancho, que da la vuelta al tronco en espiral, y en el que alguien, hace tanto tiempo que ya no se sabe quién, fue poniendo pasamanos de cuerda en los tramos peores. Hay que ir despacio. Lin va delante, con la escoba atada a la mochila y la linterna colgada del cinto.",
      "Cada cuarenta segundos la repisa sube un dedo y baja otro. Las cuerdas están atadas con holgura para eso, y los primeros pasos son de marinero. En la corteza hay iniciales talladas: las recientes, a la altura de los ojos; las viejas, más arriba; las más viejas, ya fuera de alcance. Lin dice que los nombres suben un palmo por década y que nunca ha visto subir ninguno. Tampoco se ha quedado a mirar.",
      "—Aquí no hay nada que barrer —dice, aunque nadie ha preguntado—. Lo sé. Es el hábito.",
@@ -1340,7 +1340,7 @@ window.PARTES=[
     "txt": [
      "Se enreda. Pones el pie en una piedra y el agua, al girar, te devuelve la misma imagen que hace un momento: lo que dijiste, lo que no, lo que dirán, lo que viene. Se repite. A la tercera vuelta ya sabes cómo acaba y sigues dándole vueltas.",
      "El cuerpo lo marca en la barriga, a la altura del ombligo, un peso pegajoso. Un peso de comida que no ha entrado.",
-     "Cruzas lento. No porque el cauce sea difícil, sino porque a cada paso piensas en el siguiente y en los cinco que le siguen. Lin, que ha cruzado el suyo con dos zancadas, te espera sin ayudar."
+     "Cruzas lento. El cauce es fácil; a cada paso piensas en el siguiente y en los cinco que le siguen. Lin, que ha cruzado el suyo con dos zancadas, te espera sin ayudar."
     ],
     "tam": "S",
     "e": {
@@ -1419,20 +1419,15 @@ window.PARTES=[
      "—Eso —dice la barquera—. Lo que ella dice.",
      "—Y si es solo un mapa —preguntas—, ¿por qué me lo enseñas?",
      "—Porque un mapa mal usado te mete en el barro, pero sin mapa te quedas en la orilla. —Escupe al agua, con cierta delicadeza—. Hago esto. Te hago una pregunta tonta. Cuando la respondas, yo te diré si me ha servido.",
-     "Se sienta en el borde de la barca.",
-     "—¿Qué sientes?",
-     "—Cansancio.",
-     "—El cansancio es lo que queda después de una emoción. Otra vez.",
-     "—Estoy... a disgusto.",
-     "—Eso es una puerta. ¿Detrás de la puerta?",
-     "Lo piensas. Es raro: buscas dentro de la boca, de los hombros, del pecho. Se te llena la garganta de algo seco. Y entonces sale solo.",
-     "—Vergüenza.",
-     "—¿Dónde?",
-     "—En la cara. Caliente. Y en el estómago, un hueco.",
-     "—¿Y eso se parece a algún río?",
+     "Se sienta en el borde de la barca y hunde la pértiga en el agua, sin ganas.",
+     "—Dime qué sientes. Cansancio no, que el cansancio es lo que queda después.",
+     "Tardas. Buscas dentro de la boca, de los hombros, del pecho. «A disgusto», dices al fin, y ella chasquea la lengua: eso es una puerta, y le interesa lo que hay detrás. Se te llena la garganta de algo seco. Y entonces sale solo.",
+     "—Vergüenza. En la cara, caliente, y en el estómago un hueco, como el de cuando te llaman por el nombre entero.",
+     "—¿Se parece a algún río?",
      "Miras la terraza. Los seis cauces tienen los ojos clavados en ti, o eso parece. No se parece a ninguno. Se parece un poco al de la tristeza, que tiene peso, y un poco al del miedo, que se esconde. Es un afluente que no está en el mapa.",
      "—No —dices.",
-     "—Bien —dice la barquera, y sonríe por primera vez—. Es lo que quería saber. Que a veces el río no está en el mapa. Si me lo llegas a encajar, te habría echado de la barca.",
+     "La barquera sonríe por primera vez.",
+     "—Eso quería saber: que a veces el río no está en el mapa. Si me lo llegas a encajar, te habría echado de la barca.",
      "Se mete bajo la lona. Un rato después la oyes murmurar «hígado, hígado», muy bajito, con el tono de quien repasa una lista de la compra, y luego nada."
     ],
     "tam": "L",
@@ -1473,7 +1468,7 @@ window.PARTES=[
      },
      "—La columna de la derecha es la más importante —dice Rosendo—, y la gente solo lee la de la izquierda. Se llama «precauciones» y tiene que estar a la vista siempre. Si no está a la vista, la planta que vendo es otra.",
      "—¿Y si no tengo medicación?",
-     "—Entonces la planta es lo que es: un poco de agua caliente con algo dentro. —Se encoge de hombros—. Me gusta. Pero me gusta lo que hay, no lo que prometen. Tuve una vez a una señora que quería la valeriana para el duelo. Se lo dije: «la valeriana te hará dormir, el duelo seguirá ahí cuando te despiertes».",
+     "—Entonces la planta es lo que es: un poco de agua caliente con algo dentro. —Se frota el pulgar con el índice, contando monedas que no hay—. Me gusta. Pero me gusta lo que hay, no lo que prometen. Tuve una vez a una señora que quería la valeriana para el duelo. Se lo dije: «la valeriana te hará dormir, el duelo seguirá ahí cuando te despiertes».",
      "Se acaricia un frasco.",
      "—No voy a ofrecerte nada para probar. No es mi sitio. Pero la hoja es tuya, puedes mirarla cuanto quieras.",
      "Miras la columna de la derecha. La repasas con el dedo, línea a línea. Al leer *hipérico*, algo se te mueve en la memoria, una voz que decía «tómate algo, anda, y para un rato», y no sigues tirando del hilo."
@@ -1516,7 +1511,7 @@ window.PARTES=[
      "No te mueves. Sientes el corazón, que ha ganado velocidad sin decirte nada. Ninguna razón: la tabla parece firme, la cuerda no cruje.",
      "—Eso —dice una voz.",
      "Una anciana pequeña está sentada en el suelo, junto al poste del puente, tejiendo una cuerda. No la habías visto. Tiene las manos como raíces de jengibre.",
-     "—No te he dicho nada. El estómago sabe cosas antes de que las sepas tú —dice—. Se lo he oído a quien sabe. Hay gente que hace estudios con eso, que miden lo que le pasa al cuerpo antes de que uno elija, y salen cosas curiosas: el cuerpo avisa. No siempre bien. Pero avisa.",
+     "—Yo no he dicho nada. —No levanta la vista de la cuerda—. El estómago se entera antes. Lo miden con aparatos, dicen, y sale lo mismo. Avisa. No siempre bien.",
      "—¿Es mejor el de la derecha?",
      "—Prueba.",
      "Cruzas al de la derecha. El estómago no dice nada. Los pies sí: se asientan, las rodillas se aflojan, el corazón baja. Una calma limpia. Cruzas hasta la mitad sin pensar.",
@@ -1550,7 +1545,7 @@ window.PARTES=[
      "—¡Agua del Río de Todo! —dice—. El que cura lo que ningún otro cura. Un solo sorbo, y el miedo se va; el segundo, y la ira; el tercero, y la pena. Embotellada en origen, sin pasar por los otros cauces. Sin aditivos. Con garantía.",
      "Hay gente alrededor. Dos mujeres miran las botellas con una atención casi dolorosa. El hombre de la red ha dejado la red. Una botella cuesta una promesa: la de volver mañana y contar cómo ha ido.",
      "—A ti, que llevas más tiempo cargando que los demás —te dice, y no sabes cómo sabe lo que sabe—, te hago el mejor precio. Una botella. Y la tercera, gratis.",
-     "Lin está al borde de la terraza, con la escoba atada a la mochila y la linterna en la mano. Lo ha visto. Se ha quedado quieta, y no es su quietud de siempre: es la de un animal que oye un ruido conocido. Tiene los nudillos blancos sobre el asa. Baja la linterna hasta que el cono de luz le cae en los pies y la cara queda en sombra.",
+     "Lin está al borde de la terraza, con la escoba atada a la mochila y la linterna en la mano. Lo ha visto. Se ha quedado quieta como un animal que oye un ruido conocido. Tiene los nudillos blancos sobre el asa. Baja la linterna hasta que el cono de luz le cae en los pies y la cara queda en sombra.",
      "El hombre la ha visto también. Lo sabes porque, durante un segundo, la sonrisa se le olvida. Después la recupera, más ancha, y sigue hablando. Y tú no sabes por qué los dos hacen como si no se conocieran."
     ],
     "tam": "M",
@@ -1669,7 +1664,7 @@ window.PARTES=[
     "txt": [
      "Sales del agua con los pies fríos y te sientas en la orilla. No cruzas. No te dices nada. Miras el río, que mira para otro lado, y la temperatura del cuerpo va bajando como baja una sopa.",
      "Pasa mucho rato. A veces, un pensamiento: *no puedo*. A veces, el siguiente: *sí puedo, pero no hoy*. Por turnos. Sin pelear entre sí.",
-     "Te das cuenta de que no estás haciendo nada, y de que eso, esta tarde, es lo que hacía falta."
+     "Te das cuenta de que no estás haciendo nada. Tampoco lo estropeas."
     ],
     "tam": "S",
     "e": {
@@ -1772,6 +1767,8 @@ window.PARTES=[
      "Lo último que se deja atrás es la niebla. Llevas días dentro de ella y no te habías dado cuenta, igual que no se nota el ruido de una nevera hasta que se apaga. Un recodo de la repisa, un tramo de cuerda más empinado que los otros, y de pronto el aire es otro: más ligero, que se te mete en el pecho con prisa y sale despacio.",
      "Sales a la Copa.",
      "No es lo que imaginabas. Esperabas ramas, hojas; aquí arriba el árbol sigue sin hojas. Lo que hay es una meseta, un suelo ancho, ondulado, de corteza y musgo, que cabalga sobre las primeras ramas del tronco, tan gruesas que cada una es un camino. Entre ellas, huecos con viento. Y el viento: es lo primero que te recibe, de lado, con un puñado de frío que te quita el pelo de la frente.",
+     "El suelo está marcado. Por toda la corteza, más claras que el gris, hay huellas de hojas: óvalos del tamaño de una mano, miles, con su nervio y su rabito, como si cada hoja del árbol se hubiera apoyado un día y se hubiera ido dejando solo la forma. Cuando el viento pasa por encima de una, suena. Una nota baja, de botella soplada, y cada huella la suya. Andar por la Copa es pisar un teclado sin dedos.",
+     "—Esa no —dice Lin, rodeando una huella más oscura que las otras—. Es la que suena a mi madre.",
      "Aquí no hay muros. Se ve el cielo. Tiene un color de casa vieja, un blanco sucio con una luz detrás, y debajo se extiende, enorme y sin bordes, el bosque con sus hojas colgando. Desde arriba parecen un tapiz de cobre. No se mueve ninguna, ni con este viento.",
      "Das tres pasos y el cuerpo se detiene.",
      "No ha sido un mareo. Ha sido una cosa más antigua, un frío en la planta de los pies y en la parte interna de los muslos, una advertencia de animal: *no más*. Te agachas sin pensarlo. Pones las manos en el suelo. Lo que quieres es agarrarte a algo que no se mueva, y el suelo es el único sitio que no se mueve.",
@@ -1826,15 +1823,13 @@ window.PARTES=[
    "p4_02a": {
     "t": "La rama larga",
     "txt": [
-     "La rama larga es un camino de tres metros de ancho que avanza hacia el vacío, a lo largo de una pared de nubes. Sobre ella, a mitad de recorrido, una mujer está sentada con las piernas cruzadas. No se mueve. A su lado hay un hueco de la misma anchura que su cuerpo.",
-     "Te sientas en él. No te lo ha dicho.",
-     "—Se empieza por lo que respira —dice ella. Tiene una voz grave y unos ojos sin prisa—. No para cambiarlo. Para verlo. Cuando te distraigas, y te distraerás, vuelves. Es todo el trabajo: volver.",
-     "Te explica sin explicar. Primero la respiración, que ya conoces: el aire que sube, el que baja. Después el cuerpo, de abajo a arriba o como te salga, notando lo que hay: el peso del culo en la rama, la presión de los brazos, el picor detrás de una oreja. Después los sonidos, que no se buscan; llegan. El viento. Una cuerda que golpea. Un pájaro, lejos, que nunca has visto. Después, lo último, las ideas, que pasan como carros por una calle: no se corre tras ellas ni se las para; se las deja ir.",
-     "Pasan diez minutos. A los tres, la cabeza se te va a la lista de cosas sin hacer, que tienes aunque estés en un árbol. A los cinco, a una conversación de hace un año. A los siete, a un coche que no existe. Vuelves. Vuelves. A veces es tan fácil como volver a la respiración, y a veces vuelves a algo que ni siquiera es la respiración, sino el hecho de que has vuelto.",
-     "Cuando se acaba, la mujer abre los ojos.",
-     "—Hay quien dice —empieza— que si lo haces diez años, aparecen cosas: luces, presencias, conocimientos. Lo dicen con mucha seguridad. Yo llevo mucho más que diez años y no las he visto. Si las vieras, no sabrías si son tuyas o de lo que has leído. Hay otra gente que sí las ve, y lo respeto, pero no me atrevería a ponerlas en ninguna piedra que no fuera la roja.",
-     "—¿Y entonces?",
-     "—Entonces te sentarás aquí un rato cada día y notarás cómo respiras. A mí me da para ir tirando. —Mira las nubes—. A veces ni eso."
+     "La rama larga es un camino de tres metros de ancho que avanza hacia el vacío, a lo largo de una pared de nubes. A mitad de recorrido, una mujer sentada con las piernas cruzadas y una lata de galletas abierta en el regazo. En la lata hay lentejas secas. A su lado, un hueco de la anchura de un cuerpo.",
+     "Te sientas en él. Nadie te lo ha dicho.",
+     "—Yo empecé contando —dice, sin abrir los ojos. La voz es grave y va a su paso, con un rodeo en cada frase—. Contaba hasta diez y siempre perdía el nueve, que mi hermana, la de la cabra, decía que el nueve es un número con dos caras. Bueno. Cuando te vayas, que te irás, y vuelvas, que volverás, pasas una lenteja de la lata a la mano. Y ya.",
+     "Cierras los ojos. El aire sube y baja, y a veces no hace ninguna de las dos cosas. Luego el peso del culo en la rama, el picor detrás de una oreja. Una cuerda que golpea. Un pájaro que no conoces. Las ideas llegan como carros por una calle, y ni se corre tras ellas ni se las para.",
+     "A los tres minutos te has ido: la lista de lo que tienes pendiente, que aquí también la traes. A los cinco, una conversación de hace un año, entera, con sus pausas. A los siete, un coche que no existe. Cada vez que vuelves coges una lenteja y la cambias de lata a palma. Al acabar el rato tienes once en la mano, redondas y frías. Once veces te fuiste, y once te diste cuenta.",
+     "La mujer abre los ojos y te las quita con dos dedos para devolverlas a la lata.",
+     "—Un vecino mío veía luces, a los diez años. Yo llevo dos mil lentejas y no he visto nada, y no me quejo, el caldo sale igual. Si las ves, a la roja con ellas. —Tapa la lata—. Mañana vuelves y las contamos otra vez."
     ],
     "tam": "L",
     "e": {
@@ -1862,7 +1857,7 @@ window.PARTES=[
      "—Es muy sencillo —dice la figura, con una voz tranquila y firme—. Haces lo que te digo con la respiración. Muchas veces. Y luego entras. Dentro, el cuerpo hace el resto. Cuando salgas, no volverás a tener miedo.",
      "Lo que le pide al chico es respirar a un ritmo que aquí no se cuenta, muchas veces seguidas, y luego meterse en un agua que quita el aliento.",
      "Lin está a tu lado. Ni siquiera se ha movido.",
-     "—La Mirada del Frío —dice, en voz baja—. Hay quien la practica con cuidado, con gente, con límites. Algo hay: estudios pequeños, resultados modestos. Y hay quien ve a un chico delgado, lo mete en un agua helada y lo deja solo. No es una cosa ni la otra: es las dos. Hoy, aquí, es la segunda.",
+     "—La Mirada del Frío —dice, en voz baja—. Hay quien la practica con cuidado, con gente, con límites. Algo hay: estudios pequeños, resultados modestos. Y hay quien ve a un chico delgado, lo mete en un agua helada y lo deja solo. Hoy, aquí, es lo segundo.",
      "El chico respira. Las manos le tiemblan y se le ponen pálidas. Mira el agua con una cara que reconoces, la tuya del primer día en el Claro, con otro nombre. Da un paso hacia el borde."
     ],
     "tam": "L",
@@ -1891,17 +1886,18 @@ window.PARTES=[
     "t": "Detenerlo",
     "txt": [
      "—Espera.",
-     "Es una voz que te sale más fuerte de lo que esperabas. El chico no se gira. La figura sí.",
-     "—No interrumpas. Se rompe el ritmo.",
+     "Sale más fuerte de lo que esperabas. El chico no se gira. La figura sí.",
+     "—No interrumpas. Se rompe el ritmo, y luego hay que empezar otra vez desde el principio, y las rondas se cuentan, y yo ya llevaba setenta.",
      "—Pues que se rompa.",
-     "Te has puesto entre el chico y el agua sin saber cómo, con los brazos un poco abiertos y las rodillas flojas. A través de la suela notas el hielo del borde. Miras a la figura: tiene las botas secas, y las manos.",
-     "—Hoy tú no has entrado —dices.",
-     "—No hace falta que entre yo.",
+     "Te has puesto entre el chico y el agua sin saber cómo, con los brazos un poco abiertos y las rodillas flojas. A través de la suela notas el hielo del borde. La figura tiene las botas secas, y las manos.",
+     "—Hoy tú no has entrado.",
+     "—No hace falta que entre yo. Entré muchas veces, hace años, y tengo la piel como un pellejo y no he vuelto a tener miedo de nada. De nada. Eso es lo que se busca.",
+     "Le tiembla un poco la manta. No contestas.",
      "Te vuelves hacia el chico. Cuesta más que lo otro.",
-     "—No tiene por qué entrar hoy. Ni solo. Ni así.",
-     "El chico ha dejado de respirar de esa manera. Mira el agua con una cara a la que el color vuelve a ratos.",
+     "—Hoy no. Ni solo.",
+     "El chico ha dejado de respirar de esa manera. Tiene la cara a la que el color vuelve a ratos.",
      "—¿Y tú quién eres? —dice la figura.",
-     "—Alguien que llegó aquí con la mandíbula apretada, como él.",
+     "—Alguien con la mandíbula apretada, como él.",
      "El chico se sienta en la orilla y se echa sobre los hombros la ropa que había dejado. La figura recoge sus cosas, que son pocas, sin una palabra, y se va por la rama con un paso medido que no es de huida, aunque lo parece.",
      "—Gracias —dice el chico. Y luego, más bajo—: No sé por qué iba a hacerlo.",
      "Te quedas un momento sin saber qué hacer con las manos. Lin pasa a tu lado y te las coge un segundo, una sola vez, y las suelta."
@@ -2044,7 +2040,7 @@ window.PARTES=[
      "—No sé.",
      "—Vale también.",
      "La figura sigue de espaldas. Cuando habla, lo hace con el mismo tono seco, y por primera vez te parece cansada.",
-     "—Es un buen ejercicio. Lo digo yo, que lo vendo. Pero se me olvida avisar de que desmonta cosas: hay gente que lo hace sin nadie al lado y se queda sin suelo durante semanas. No es para todos, ni para todos los días. Que no se lo hagan a nadie solo.",
+     "—Es un buen ejercicio. Lo vendo yo y lo digo yo. Más de uno, según mis cuentas, que no son de fiar, se ha quedado sin suelo unas semanas por hacerlo sin nadie al lado. Que no se lo hagan a nadie solo.",
      "Lo dice una sola vez. No la vuelves a oír."
     ],
     "tam": "L",
@@ -2062,7 +2058,7 @@ window.PARTES=[
     "t": "Todavía no",
     "txt": [
      "Lin asiente, como si hubiera sabido la respuesta antes de que la dieras.",
-     "—Vale. Otro día. Si no es hoy, es otro. Esto no tiene prisa, y la pregunta tampoco se va a ir a ningún sitio.",
+     "—Vale. Otro día. Esto no tiene prisa, y la pregunta tampoco se va a ir a ningún sitio.",
      "No te lo reprocha. Pone una piedra pequeña en el saliente, para saber dónde ha quedado. Te coge del codo con dos dedos, y volvéis por la rama."
     ],
     "tam": "S",
@@ -2083,6 +2079,7 @@ window.PARTES=[
      "Te toca la sien con un dedo, un segundo. El dedo está frío.",
      "—Una sola noche. Y lo que huyes, lo ves. No tienes que aguantarlo más.",
      "No ha dicho nada que pueda salir mal. Y ha dicho justo lo que no podías oír sin encogerte. *Lo que lleva meses detrás.* Esta vez ha acertado más que nunca.",
+     "De noche las huellas de hojas se encienden por dentro, de un verde de luciérnaga, y el suelo se llena de manos pequeñas abiertas. El hombre las pisa todas con cuidado de no pisar ninguna; conoce el sitio y no es de aquí.",
      "Detrás de ti, desde un poco lejos, Lin no dice nada. Tiene el rostro hacia otro lado. Ha empezado a barrer una piedra."
     ],
     "tam": "M",
@@ -2294,13 +2291,13 @@ window.PARTES=[
     "t": "La Biblioteca",
     "txt": [
      "Se baja de la Copa por el otro lado, que es más suave, y en dos días se llega a la Horquilla: el sitio donde el tronco, ya delgado, se parte en dos brazos y entre ellos queda un valle de corteza que el viento no alcanza. Allí hay un pueblo. Casas de tabla pegadas a las ramas, pasarelas, tendederos, un mercado bajo toldos en la rama de la izquierda. Y en la de la derecha, hueca, la Biblioteca.",
-     "No es un edificio. Es el interior de una rama que alguien vació hace siglos y llenó de estantes, desde el suelo hasta una bóveda que se pierde en la penumbra. Huele a papel viejo y a savia. Las lámparas son de cera, y las escaleras de mano llegan hasta alturas que dan un poco de vértigo, y eso, tras la Copa, ya casi te hace gracia.",
+     "No es un edificio. Es el interior de una rama que alguien vació hace siglos y llenó de estantes, desde el suelo hasta una bóveda que se pierde en la penumbra. Huele a papel viejo y a savia. Las lámparas son de cera y alumbran solo donde miras: el estante que tienes delante se enciende, y el resto, cuando apartas los ojos, se apaga sin ruido, y el pasillo vuelve a ser un lomo cerrado. Nadie camina de frente. Los habituales andan con una mano rozando los lomos, para saber por dónde pasaron. Las escaleras de mano llegan hasta alturas que dan un poco de vértigo, y eso, tras la Copa, ya casi te hace gracia.",
      "Los libros tienen todos una cosa en común: el lomo lleva un sello. Un círculo de tinta, del tamaño de una moneda, y dentro tres posibles palabras. *Leído entero.* *Un tramo.* *Solo la ficha.*",
      "Lo ves con una claridad que te sorprende, desde la puerta. Un estante entero de sellos azules, de *entero*: los menos. Una pared gris de *un tramo*. Y a lo largo de toda la nave, mucho más abajo, una estantería interminable de *solo la ficha*, libros que alguien ha citado sin abrir y de los que se sabe solo lo que dice la ficha.",
      "Los de *solo la ficha* no tocan la madera: flotan un dedo por encima y se balancean cuando alguien pasa. Los *leídos enteros* pesan tanto que el estante se ha combado bajo ellos y cruje cuando entra el viento.",
      "—Aquí no se miente —dice una voz, a la altura de tu codo—. Se dice cuánto se ha leído.",
      "Es un hombre bajo, con las mangas remangadas y los dedos manchados de tinta. Tiene en la mano un sello grande, de madera, y una almohadilla. No dice su nombre. Los de los sellos, explica, no tienen nombre, tienen sello.",
-     "—Hay que decir cuánto sabes —añade—. No cuánto parece.",
+     "—Se dice cuánto sabes —añade—. Cuánto parece que sabes se ve solo.",
      "Lin se queda en la puerta, apoyada en la escoba. Desde que llegaste no la habías visto detenerse ante ningún sitio.",
      "—Yo espero fuera —dice—. Aquí dentro me cuesta."
     ],
@@ -2353,21 +2350,19 @@ window.PARTES=[
    "p5_02a": {
     "t": "Fuentes",
     "txt": [
-     "Sobre la puerta de la Biblioteca hay una frase grabada en piedra, en letras grandes y desgastadas. La has leído al entrar sin leerla. Ahora el del sello te las señala.",
-     "—Esa. ¿Cuántas veces la has oído?",
+     "Sobre la puerta, grabada en piedra, hay una frase de letras gastadas. La habías leído al entrar sin leerla. El del sello te la señala con el sello.",
      "*SOLO USAMOS UNA DÉCIMA PARTE DE LA MENTE.*",
-     "—Muchas —dices—. Siempre. En todas partes.",
+     "—¿Cuántas veces la has oído?",
+     "—Siempre. En todas partes.",
      "—¿Es cierta?",
      "—No sé.",
-     "—Bien. Vamos a ver.",
-     "Te lleva por la nave. Ya de entrada, sin esfuerzo, abre una escalera y sube, y te hace subir. Hay una pared entera de libros que repiten la frase, con sus autores, sus años, sus prólogos entusiastas. En cada uno, el sello de su lomo: *solo la ficha*, *solo la ficha*, *solo la ficha*. Ninguno, ninguno, ha sido leído hasta el final.",
-     "—Cada libro cita a otro libro —dice—. Y el otro, a otro. Se hace una cadena. Y si la sigues de verdad, como yo, tardas semanas. Llegas, al final, a una frase suelta de un hombre de hace mucho que dijo algo parecido en una conferencia, y que nadie ha podido volver a encontrar. Esa es la fuente.",
-     "—Entonces...",
-     "—Entonces nadie lo ha comprobado. Se ha repetido. Que es distinto.",
-     "Te enseña la ficha del libro más viejo de la cadena. Es una tarjeta amarilla, escrita a mano, con una frase en tinta azul: *No consta fuente primaria.* Debajo, la firma de alguien que la escribió hace mucho y que, por lo visto, tampoco lo creía.",
-     "Te quedas un rato mirando la tarjeta. Es una cosa tan pequeña que podría perderse.",
-     "—Yo me paso el día así —dice el del sello—. Lo mío es una forma de cuidar. Mis colegas, los de otras Miradas, dicen que soy un aguafiestas. Y tienen razón en una cosa. Se me da bien dudar. Tan bien, que a veces no he querido nada sin prueba. Ni a una persona, ni una idea, ni un día.",
-     "Cierra la tarjeta. Pone el sello en el libro del que has hablado. Es el primero de la pared que lo tiene bien puesto: *solo la ficha*."
+     "—Hilo —dice él, y se saca una madeja del delantal.",
+     "Cada ficha va atada con un hilo al libro que cita. Cogéis la punta del libro más reciente y camináis: pasillo, escalera, otro pasillo, el hilo tenso entre las manos, por debajo de lectores que no levantan la cabeza. Tres libros, doce, treinta. Los hilos cambian de color, del rojo al pardo, y huelen a más viejo en cada tramo. En todos los lomos, *solo la ficha*. Ninguno se ha abierto del todo; las cubiertas ni se han arrugado. A las dos horas se te han cansado las piernas. A él no.",
+     "El hilo acaba en un cajón bajo. Dentro, una tarjeta amarilla escrita a mano, con tinta azul: *No consta fuente primaria.* Debajo, una firma, y se nota que quien la puso tampoco se lo creía.",
+     "—Se ha repetido —dice—. Eso es otra cosa que haberse comprobado.",
+     "Te quedas mirando la tarjeta. Es tan pequeña que podría perderse en un bolsillo, y por eso, supones, la guardan en un cajón bajo.",
+     "—Se me da bien dudar —añade, sin quejarse—. A veces he dudado de gente a la que quería.",
+     "Cierra el cajón con la rodilla. Estampa el sello en el último libro de la cadena, que aún no lo tenía: *solo la ficha*, bien puesto."
     ],
     "tam": "L",
     "e": {
@@ -2481,14 +2476,13 @@ window.PARTES=[
      "El del sello, que se ha quedado a tu lado con las manos a la espalda, pregunta sin levantar la voz.",
      "—¿Cuántas lo probaron en total?",
      "—Doce.",
-     "—¿Doce, y a doce les fue bien? ¿O cuántas empezaron, y doce llegaron al final?",
-     "La mujer duda.",
-     "—Empezaron... bastantes más.",
-     "—¿Y los que no continuaron?",
+     "—¿Doce, y a doce les fue bien? ¿O empezaron más, y doce llegaron al final?",
+     "La mujer mira la pizarra como si fuera a contestar por ella.",
+     "—Bueno, empezaron bastantes más, claro, siempre empieza más gente de la que acaba, es lo normal, pero los que se quedaron, esos...",
+     "—¿Y los que se fueron?",
      "—Se fueron.",
      "—¿Por qué?",
      "—Quizá no estaban preparados.",
-     "—¿Y qué les pasó a quienes no lo probaron?",
      "—¿A cuántos les fue bien sin hacer nada? —preguntas tú. Sale solo, y te sorprende oírlo en tu voz, en voz alta, delante de alguien que sonreía.",
      "La mujer ya no sonríe como antes. No es hostilidad; es la incomodidad de no haberse hecho nunca esas preguntas. A ti te sube un calor a la cara. Has apagado a alguien, y no se ve manera de hacerlo sin apagar.",
      "—No lo sé —dice.",
@@ -2905,7 +2899,7 @@ window.PARTES=[
      "Una de las facilitadoras te ve y se acerca. Es una mujer de mediana edad, de voz serena, con unas gafas colgadas del cuello.",
      "—Antes de nada tengo que preguntarte unas cosas —dice—. Tu salud. Si hay embarazo, problemas del corazón o de la tensión, epilepsia, algún episodio de los que dejan huella en la cabeza, ideas de hacerte daño. Y si tienes miedo, o si hace poco te ha ocurrido algo muy fuerte.",
      "Contestas. A algunas dices que no. A otras dices que sí, más o menos. Ella apunta, escucha y levanta la vista.",
-     "—Hay gente a la que no le recomiendo hoy el círculo —dice, con mucha claridad—. No porque sea malo, sino porque no es el momento, o porque hace falta antes otra cosa. Y nadie está obligado. Si no entras, no pasa nada. Y no se te dirá que es porque no estás «preparado».",
+     "—Hay gente a la que no le recomiendo hoy el círculo —dice, con mucha claridad—. A veces no es el momento, y a veces hace falta antes otra cosa; el círculo sigue siendo el mismo. Y nadie está obligado. Si no entras, no pasa nada. Y no se te dirá que es porque no estás «preparado».",
      "Hay una pausa.",
      "—Esto no se hace solo, ni en casa, ni con un vídeo, ni sin alguien que sepa. Esta es una Mirada que tiene su límite en el cuidado, que es lo que cuesta. Y no promete nada. Hay quien sale como si hubiera dormido; hay quien sale igual; y a algunos les remueve, y por eso estamos nosotros.",
      "Lin da un paso hacia el círculo. Te mira. Sin pedirte nada."
